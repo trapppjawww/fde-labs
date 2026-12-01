@@ -28,7 +28,8 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [c2](labs/c2) | C2 Datasets that matter | `c2-v1` | ready |
 | [c3](labs/c3) | C3 Evaluators you can trust | `c3-v1` | ready |
 | [a5](labs/a5) | A5 Retrieval and agentic search | `a5-v1` | ready |
-| d2–d3 | rest of Stage 1 | – | later phase |
+| [d2](labs/d2) | D2 Security and guardrails (+ L.9 sandboxes) | `d2-v1` | ready |
+| d3 | rest of Stage 1 | – | later phase |
 | f1–f4 | Field craft (parallel) | – | format TBD |
 
 ## Run a lab locally
