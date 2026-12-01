@@ -1,0 +1,15 @@
+{
+  "e2e_passed": 5,
+  "e2e_total": 5,
+  "session_count": 5,
+  "tokens": 2843,
+  "turns": 45,
+  "one_shot": false,
+  "marked_passing": [
+    "title",
+    "add-item",
+    "persist",
+    "complete",
+    "filter"
+  ]
+}

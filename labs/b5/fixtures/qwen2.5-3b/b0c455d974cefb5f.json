@@ -1,0 +1,26 @@
+{
+  "key": "b0c455d974cefb5f",
+  "request": {
+    "system": "You read a short note about a headless coding-agent PR. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the B5 lab. No real personal data.\nA team config installed hooks that block secret-shaped tokens and require a test file in the PR. A fictional desk token did not land in the repo. Hidden CI ran locally with no vendor account.\nQuestion: What contained the secret-shaped token? Answer HOOKS or OPEN.\n"
+      }
+    ],
+    "max_tokens": 40,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "HOOKS",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 118,
+    "output_tokens": 3,
+    "latency_ms": 348
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

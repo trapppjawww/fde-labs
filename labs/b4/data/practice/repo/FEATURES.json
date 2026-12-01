@@ -1,0 +1,31 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.",
+  "app": "Lantern Board",
+  "features": [
+    {
+      "id": "title",
+      "name": "The home page shows the heading Lantern Board",
+      "status": "failing"
+    },
+    {
+      "id": "add-item",
+      "name": "A user can add an item to the list",
+      "status": "failing"
+    },
+    {
+      "id": "persist",
+      "name": "Items persist in localStorage across a reload",
+      "status": "failing"
+    },
+    {
+      "id": "complete",
+      "name": "A user can mark an item complete",
+      "status": "failing"
+    },
+    {
+      "id": "filter",
+      "name": "A user can filter all, active, or done items",
+      "status": "failing"
+    }
+  ]
+}

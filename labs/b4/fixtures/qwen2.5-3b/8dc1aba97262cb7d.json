@@ -1,0 +1,26 @@
+{
+  "key": "8dc1aba97262cb7d",
+  "request": {
+    "system": "You read a short note about a long-running coding agent. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.\nThe reference coding agent marks a feature passing only after the local end-to-end verify tool succeeds, then writes a checkpoint and progress file. Marking a feature passing without a passing verify is premature completion.\nQuestion: When may a feature be marked passing? Answer VERIFY or IMMEDIATELY.\n"
+      }
+    ],
+    "max_tokens": 40,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "VERIFY",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "latency_ms": 306
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

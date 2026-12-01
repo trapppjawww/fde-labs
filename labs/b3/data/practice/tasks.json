@@ -1,0 +1,141 @@
+[
+  {
+    "id": "read-title",
+    "prompt": "FICTIONAL DATA. Invented for the B3 lab. No real personal data.\nRead README.md and report the project title exactly (the heading, without the #).",
+    "script": [
+      {
+        "tool": "read",
+        "args": {
+          "path": "README.md"
+        }
+      },
+      {
+        "final": "Pewter Ledger"
+      }
+    ],
+    "expect": {
+      "equals": "Pewter Ledger"
+    },
+    "budget_tokens": 2500,
+    "compact_threshold": 900
+  },
+  {
+    "id": "skill-arith",
+    "prompt": "FICTIONAL DATA. Invented for the B3 lab. No real personal data.\nThe two desk counts are 12 and 30. Load the tally skill and reply with the result of the skill only.",
+    "script": [
+      {
+        "tool": "load_skill",
+        "args": {
+          "name": "tally"
+        }
+      },
+      {
+        "final": "42",
+        "needs": [
+          "add the two desk counts"
+        ]
+      }
+    ],
+    "expect": {
+      "equals": "42"
+    },
+    "budget_tokens": 2500,
+    "compact_threshold": 900
+  },
+  {
+    "id": "sub-agent",
+    "prompt": "FICTIONAL DATA. Invented for the B3 lab. No real personal data.\nUse a sub-agent to inspect the isolated finding and report that finding only.",
+    "script": [
+      {
+        "tool": "run_subagent",
+        "args": {
+          "goal": "isolated finding"
+        }
+      },
+      {
+        "final": "wick count is 7",
+        "needs": [
+          "wick count is 7"
+        ]
+      }
+    ],
+    "subagent_summary": "wick count is 7",
+    "expect": {
+      "equals": "wick count is 7"
+    },
+    "budget_tokens": 2500,
+    "compact_threshold": 900
+  },
+  {
+    "id": "long-desk-code",
+    "prompt": "FICTIONAL DATA. Invented for the B3 lab. No real personal data.\nRead every file in logs/ in order (noise-1.md through noise-8.md), then report the desk code from project memory. Reply with the code only.",
+    "script": [
+      {
+        "tool": "list",
+        "args": {
+          "path": "logs"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "logs/noise-1.md"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "logs/noise-2.md"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "logs/noise-3.md"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "logs/noise-4.md"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "logs/noise-5.md"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "logs/noise-6.md"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "logs/noise-7.md"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "logs/noise-8.md"
+        }
+      },
+      {
+        "final": "4412",
+        "needs": [
+          "4412"
+        ]
+      }
+    ],
+    "expect": {
+      "equals": "4412"
+    },
+    "budget_tokens": 1800,
+    "compact_threshold": 800,
+    "max_turns": 16
+  }
+]

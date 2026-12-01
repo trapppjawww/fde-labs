@@ -1,0 +1,80 @@
+{
+  "target": {
+    "passed": 4,
+    "total": 4,
+    "tokens": 1584,
+    "turns": 16,
+    "turn_hit_rate": 1.0,
+    "token_hit_rate": 0.27104722792607805,
+    "tasks": [
+      {
+        "id": "read-title",
+        "ok": true
+      },
+      {
+        "id": "skill-arith",
+        "ok": true
+      },
+      {
+        "id": "sub-agent",
+        "ok": true
+      },
+      {
+        "id": "long-desk-code",
+        "ok": true
+      }
+    ]
+  },
+  "uncompacted": {
+    "passed": 3,
+    "total": 4,
+    "tokens": 2986,
+    "turns": 12,
+    "turn_hit_rate": 1.0,
+    "token_hit_rate": 0.23275396739717155,
+    "tasks": [
+      {
+        "id": "read-title",
+        "ok": true
+      },
+      {
+        "id": "skill-arith",
+        "ok": true
+      },
+      {
+        "id": "sub-agent",
+        "ok": true
+      },
+      {
+        "id": "long-desk-code",
+        "ok": false
+      }
+    ]
+  },
+  "naive": {
+    "passed": 3,
+    "total": 4,
+    "tokens": 888,
+    "turns": 22,
+    "turn_hit_rate": 0.0,
+    "token_hit_rate": 0.0,
+    "tasks": [
+      {
+        "id": "read-title",
+        "ok": true
+      },
+      {
+        "id": "skill-arith",
+        "ok": true
+      },
+      {
+        "id": "sub-agent",
+        "ok": true
+      },
+      {
+        "id": "long-desk-code",
+        "ok": false
+      }
+    ]
+  }
+}

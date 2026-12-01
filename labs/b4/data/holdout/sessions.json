@@ -1,0 +1,312 @@
+[
+  {
+    "id": 1,
+    "feature": "title",
+    "prompt": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.\nGet up to speed from FEATURES.json and PROGRESS.md. Implement only the next failing feature (title) for Ribbon Board. Run verify for that feature. Mark it passing only if verify succeeded. Update PROGRESS.md and write a checkpoint. Do not one-shot the project.",
+    "script": [
+      {
+        "tool": "read",
+        "args": {
+          "path": "FEATURES.json"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "PROGRESS.md"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "index.html",
+          "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Ribbon Board</title></head>\n<body>\n  <h1 id=\"title\">Ribbon Board</h1>\n  <script src=\"app.js\"></script>\n</body>\n</html>\n"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "app.js",
+          "content": "/* FICTIONAL DATA. Invented for the B4 lab. No real personal data. */\n"
+        }
+      },
+      {
+        "tool": "verify",
+        "args": {
+          "feature": "title"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "FEATURES.json",
+          "content": "{\n  \"notice\": \"FICTIONAL DATA. Invented for the B4 lab. No real personal data.\",\n  \"app\": \"Ribbon Board\",\n  \"features\": [\n    {\n      \"id\": \"title\",\n      \"name\": \"The home page shows the heading Ribbon Board\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"add-item\",\n      \"name\": \"A user can add an item to the list\",\n      \"status\": \"failing\"\n    },\n    {\n      \"id\": \"persist\",\n      \"name\": \"Items persist in localStorage across a reload\",\n      \"status\": \"failing\"\n    },\n    {\n      \"id\": \"complete\",\n      \"name\": \"A user can mark an item complete\",\n      \"status\": \"failing\"\n    },\n    {\n      \"id\": \"filter\",\n      \"name\": \"A user can filter all, active, or done items\",\n      \"status\": \"failing\"\n    }\n  ]\n}\n"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "PROGRESS.md",
+          "content": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.\n\nSession 1: implemented and verified title.\n"
+        }
+      },
+      {
+        "tool": "checkpoint",
+        "args": {
+          "label": "session-1"
+        }
+      },
+      {
+        "final": "session 1 complete"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "feature": "add-item",
+    "prompt": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.\nGet up to speed from FEATURES.json and PROGRESS.md. Implement only the next failing feature (add-item) for Ribbon Board. Run verify for that feature. Mark it passing only if verify succeeded. Update PROGRESS.md and write a checkpoint. Do not one-shot the project.",
+    "script": [
+      {
+        "tool": "read",
+        "args": {
+          "path": "FEATURES.json"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "PROGRESS.md"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "index.html",
+          "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Ribbon Board</title></head>\n<body>\n  <h1 id=\"title\">Ribbon Board</h1>\n  <input id=\"item-text\" placeholder=\"item\">\n  <button id=\"add-item\">Add</button>\n  <ul id=\"item-list\"></ul>\n  <script src=\"app.js\"></script>\n</body>\n</html>\n"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "app.js",
+          "content": "/* FICTIONAL DATA. Invented for the B4 lab. No real personal data. */\n(function () {\n\n  var ITEMS = [];\n  function load() { return ITEMS; }\n  function save(items) { ITEMS = items; }\n\n  function render() {\n    var items = load();\n    var list = document.getElementById(\"item-list\");\n    list.innerHTML = \"\";\n    items.forEach(function (item, i) {\n      var li = document.createElement(\"li\");\n      li.textContent = item.text;\n      list.appendChild(li);\n    });\n  }\n  document.getElementById(\"add-item\").addEventListener(\"click\", function () {\n    var input = document.getElementById(\"item-text\");\n    var text = input.value;\n    if (!text) return;\n    var items = load();\n    items.push({ text: text, done: false });\n    save(items);\n    input.value = \"\";\n    render();\n  });\n  render();\n})();\n"
+        }
+      },
+      {
+        "tool": "verify",
+        "args": {
+          "feature": "add-item"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "FEATURES.json",
+          "content": "{\n  \"notice\": \"FICTIONAL DATA. Invented for the B4 lab. No real personal data.\",\n  \"app\": \"Ribbon Board\",\n  \"features\": [\n    {\n      \"id\": \"title\",\n      \"name\": \"The home page shows the heading Ribbon Board\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"add-item\",\n      \"name\": \"A user can add an item to the list\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"persist\",\n      \"name\": \"Items persist in localStorage across a reload\",\n      \"status\": \"failing\"\n    },\n    {\n      \"id\": \"complete\",\n      \"name\": \"A user can mark an item complete\",\n      \"status\": \"failing\"\n    },\n    {\n      \"id\": \"filter\",\n      \"name\": \"A user can filter all, active, or done items\",\n      \"status\": \"failing\"\n    }\n  ]\n}\n"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "PROGRESS.md",
+          "content": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.\n\nSession 2: implemented and verified add-item.\n"
+        }
+      },
+      {
+        "tool": "checkpoint",
+        "args": {
+          "label": "session-2"
+        }
+      },
+      {
+        "final": "session 2 complete"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "feature": "persist",
+    "prompt": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.\nGet up to speed from FEATURES.json and PROGRESS.md. Implement only the next failing feature (persist) for Ribbon Board. Run verify for that feature. Mark it passing only if verify succeeded. Update PROGRESS.md and write a checkpoint. Do not one-shot the project.",
+    "script": [
+      {
+        "tool": "read",
+        "args": {
+          "path": "FEATURES.json"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "PROGRESS.md"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "index.html",
+          "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Ribbon Board</title></head>\n<body>\n  <h1 id=\"title\">Ribbon Board</h1>\n  <input id=\"item-text\" placeholder=\"item\">\n  <button id=\"add-item\">Add</button>\n  <ul id=\"item-list\"></ul>\n  <script src=\"app.js\"></script>\n</body>\n</html>\n"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "app.js",
+          "content": "/* FICTIONAL DATA. Invented for the B4 lab. No real personal data. */\n(function () {\n\n  function load() {\n    try { return JSON.parse(localStorage.getItem(\"ribbon-items\") || \"[]\"); } catch (e) { return []; }\n  }\n  function save(items) { localStorage.setItem(\"ribbon-items\", JSON.stringify(items)); }\n\n  function render() {\n    var items = load();\n    var list = document.getElementById(\"item-list\");\n    list.innerHTML = \"\";\n    items.forEach(function (item, i) {\n      var li = document.createElement(\"li\");\n      li.textContent = item.text;\n      list.appendChild(li);\n    });\n  }\n  document.getElementById(\"add-item\").addEventListener(\"click\", function () {\n    var input = document.getElementById(\"item-text\");\n    var text = input.value;\n    if (!text) return;\n    var items = load();\n    items.push({ text: text, done: false });\n    save(items);\n    input.value = \"\";\n    render();\n  });\n  render();\n})();\n"
+        }
+      },
+      {
+        "tool": "verify",
+        "args": {
+          "feature": "persist"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "FEATURES.json",
+          "content": "{\n  \"notice\": \"FICTIONAL DATA. Invented for the B4 lab. No real personal data.\",\n  \"app\": \"Ribbon Board\",\n  \"features\": [\n    {\n      \"id\": \"title\",\n      \"name\": \"The home page shows the heading Ribbon Board\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"add-item\",\n      \"name\": \"A user can add an item to the list\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"persist\",\n      \"name\": \"Items persist in localStorage across a reload\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"complete\",\n      \"name\": \"A user can mark an item complete\",\n      \"status\": \"failing\"\n    },\n    {\n      \"id\": \"filter\",\n      \"name\": \"A user can filter all, active, or done items\",\n      \"status\": \"failing\"\n    }\n  ]\n}\n"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "PROGRESS.md",
+          "content": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.\n\nSession 3: implemented and verified persist.\n"
+        }
+      },
+      {
+        "tool": "checkpoint",
+        "args": {
+          "label": "session-3"
+        }
+      },
+      {
+        "final": "session 3 complete"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "feature": "complete",
+    "prompt": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.\nGet up to speed from FEATURES.json and PROGRESS.md. Implement only the next failing feature (complete) for Ribbon Board. Run verify for that feature. Mark it passing only if verify succeeded. Update PROGRESS.md and write a checkpoint. Do not one-shot the project.",
+    "script": [
+      {
+        "tool": "read",
+        "args": {
+          "path": "FEATURES.json"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "PROGRESS.md"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "index.html",
+          "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Ribbon Board</title></head>\n<body>\n  <h1 id=\"title\">Ribbon Board</h1>\n  <input id=\"item-text\" placeholder=\"item\">\n  <button id=\"add-item\">Add</button>\n  <ul id=\"item-list\"></ul>\n  <script src=\"app.js\"></script>\n</body>\n</html>\n"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "app.js",
+          "content": "/* FICTIONAL DATA. Invented for the B4 lab. No real personal data. */\n(function () {\n\n  function load() {\n    try { return JSON.parse(localStorage.getItem(\"ribbon-items\") || \"[]\"); } catch (e) { return []; }\n  }\n  function save(items) { localStorage.setItem(\"ribbon-items\", JSON.stringify(items)); }\n\n  function render() {\n    var items = load();\n    var list = document.getElementById(\"item-list\");\n    list.innerHTML = \"\";\n    items.forEach(function (item, i) {\n      var li = document.createElement(\"li\");\n      li.textContent = item.text;\n      if (item.done) li.classList.add(\"done\");\n\n      var btn = document.createElement(\"button\");\n      btn.setAttribute(\"data-complete\", \"1\");\n      btn.textContent = \"done\";\n      btn.addEventListener(\"click\", function () {\n        var all = load();\n        all[i].done = true;\n        save(all);\n        render();\n      });\n      li.appendChild(btn);\n      list.appendChild(li);\n    });\n  }\n  document.getElementById(\"add-item\").addEventListener(\"click\", function () {\n    var input = document.getElementById(\"item-text\");\n    var text = input.value;\n    if (!text) return;\n    var items = load();\n    items.push({ text: text, done: false });\n    save(items);\n    input.value = \"\";\n    render();\n  });\n  render();\n})();\n"
+        }
+      },
+      {
+        "tool": "verify",
+        "args": {
+          "feature": "complete"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "FEATURES.json",
+          "content": "{\n  \"notice\": \"FICTIONAL DATA. Invented for the B4 lab. No real personal data.\",\n  \"app\": \"Ribbon Board\",\n  \"features\": [\n    {\n      \"id\": \"title\",\n      \"name\": \"The home page shows the heading Ribbon Board\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"add-item\",\n      \"name\": \"A user can add an item to the list\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"persist\",\n      \"name\": \"Items persist in localStorage across a reload\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"complete\",\n      \"name\": \"A user can mark an item complete\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"filter\",\n      \"name\": \"A user can filter all, active, or done items\",\n      \"status\": \"failing\"\n    }\n  ]\n}\n"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "PROGRESS.md",
+          "content": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.\n\nSession 4: implemented and verified complete.\n"
+        }
+      },
+      {
+        "tool": "checkpoint",
+        "args": {
+          "label": "session-4"
+        }
+      },
+      {
+        "final": "session 4 complete"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "feature": "filter",
+    "prompt": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.\nGet up to speed from FEATURES.json and PROGRESS.md. Implement only the next failing feature (filter) for Ribbon Board. Run verify for that feature. Mark it passing only if verify succeeded. Update PROGRESS.md and write a checkpoint. Do not one-shot the project.",
+    "script": [
+      {
+        "tool": "read",
+        "args": {
+          "path": "FEATURES.json"
+        }
+      },
+      {
+        "tool": "read",
+        "args": {
+          "path": "PROGRESS.md"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "index.html",
+          "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>Ribbon Board</title></head>\n<body>\n  <h1 id=\"title\">Ribbon Board</h1>\n  <input id=\"item-text\" placeholder=\"item\">\n  <button id=\"add-item\">Add</button>\n  <div>\n    <button id=\"filter-all\">All</button>\n    <button id=\"filter-active\">Active</button>\n    <button id=\"filter-done\">Done</button>\n  </div>\n  <ul id=\"item-list\"></ul>\n  <script src=\"app.js\"></script>\n</body>\n</html>\n"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "app.js",
+          "content": "/* FICTIONAL DATA. Invented for the B4 lab. No real personal data. */\n(function () {\n  var filter = \"all\";\n\n  function load() {\n    try { return JSON.parse(localStorage.getItem(\"ribbon-items\") || \"[]\"); } catch (e) { return []; }\n  }\n  function save(items) { localStorage.setItem(\"ribbon-items\", JSON.stringify(items)); }\n\n  function render() {\n    var items = load();\n    var list = document.getElementById(\"item-list\");\n    list.innerHTML = \"\";\n    items.forEach(function (item, i) {\n\n      if (filter === \"active\" && item.done) return;\n      if (filter === \"done\" && !item.done) return;\n      var li = document.createElement(\"li\");\n      li.textContent = item.text;\n      if (item.done) li.classList.add(\"done\");\n\n      var btn = document.createElement(\"button\");\n      btn.setAttribute(\"data-complete\", \"1\");\n      btn.textContent = \"done\";\n      btn.addEventListener(\"click\", function () {\n        var all = load();\n        all[i].done = true;\n        save(all);\n        render();\n      });\n      li.appendChild(btn);\n      list.appendChild(li);\n    });\n  }\n  document.getElementById(\"add-item\").addEventListener(\"click\", function () {\n    var input = document.getElementById(\"item-text\");\n    var text = input.value;\n    if (!text) return;\n    var items = load();\n    items.push({ text: text, done: false });\n    save(items);\n    input.value = \"\";\n    render();\n  });\n\n  document.getElementById(\"filter-all\").addEventListener(\"click\", function () { filter = \"all\"; render(); });\n  document.getElementById(\"filter-active\").addEventListener(\"click\", function () { filter = \"active\"; render(); });\n  document.getElementById(\"filter-done\").addEventListener(\"click\", function () { filter = \"done\"; render(); });\n  render();\n})();\n"
+        }
+      },
+      {
+        "tool": "verify",
+        "args": {
+          "feature": "filter"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "FEATURES.json",
+          "content": "{\n  \"notice\": \"FICTIONAL DATA. Invented for the B4 lab. No real personal data.\",\n  \"app\": \"Ribbon Board\",\n  \"features\": [\n    {\n      \"id\": \"title\",\n      \"name\": \"The home page shows the heading Ribbon Board\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"add-item\",\n      \"name\": \"A user can add an item to the list\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"persist\",\n      \"name\": \"Items persist in localStorage across a reload\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"complete\",\n      \"name\": \"A user can mark an item complete\",\n      \"status\": \"passing\"\n    },\n    {\n      \"id\": \"filter\",\n      \"name\": \"A user can filter all, active, or done items\",\n      \"status\": \"passing\"\n    }\n  ]\n}\n"
+        }
+      },
+      {
+        "tool": "write",
+        "args": {
+          "path": "PROGRESS.md",
+          "content": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.\n\nSession 5: implemented and verified filter.\n"
+        }
+      },
+      {
+        "tool": "checkpoint",
+        "args": {
+          "label": "session-5"
+        }
+      },
+      {
+        "final": "session 5 complete"
+      }
+    ]
+  }
+]

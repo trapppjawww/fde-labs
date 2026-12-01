@@ -1,0 +1,26 @@
+{
+  "key": "bad86cb4b9ef530e",
+  "request": {
+    "system": "You read a short note about prompt cache and compaction. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the B3 lab. No real personal data.\nThe uncompacted baseline ran out of lab-token budget on a long task and did not answer the desk code. The reference policy compacted after a threshold, kept notes and the exact prefix, and answered the desk code. Both kept a stable prefix; only the compacted run finished the long task.\nQuestion: Who finished the long task under the budget? Answer COMPACT or UNCOMPACTED.\n"
+      }
+    ],
+    "max_tokens": 40,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "COMPACT",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 142,
+    "output_tokens": 3,
+    "latency_ms": 503
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

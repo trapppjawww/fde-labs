@@ -1,0 +1,26 @@
+{
+  "key": "1ccaa2b78cd0dfe5",
+  "request": {
+    "system": "You read a short note about prompt cache and compaction. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the B3 lab. No real personal data.\nA compaction policy kept the system prompt and tool schemas identical across turns, including project memory from AGENTS.md. The prefix did not change, so later turns were cache hits. A naive policy that rewrote the system prompt every turn had a turn hit rate of 0.\nQuestion: Did the reference policy keep cache hits? Answer HITS or MISS.\n"
+      }
+    ],
+    "max_tokens": 40,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "HITS",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 134,
+    "output_tokens": 3,
+    "latency_ms": 4284
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

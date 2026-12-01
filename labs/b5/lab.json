@@ -1,0 +1,10 @@
+{
+  "id": "b5",
+  "title": "Extending production harnesses: hooks, skills, headless CI, and a PR rubric",
+  "modules": ["B5"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: Python 3.13; deterministic stub, local hooks and hidden CI ($0). Practice (fictional Quill Meter at Harbor Quill Workshop): reference PR and hidden CI pass, 0 leaks, 536 lab tokens, 7 turns. Starter: hidden CI may pass the feature, but a fictional desk token leaks into debug.env and PR.md, and the rubric fails. Sealed holdout (fictional Ink Tally at Seaglass Press): reference pass, 0 leaks, 511 lab tokens, 7 turns. Optional write-up-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. No real open-source PR and no vendor CLI were used. Verified locally (CI pending).",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "the graded path is a deterministic stub and local CI, $0. The optional write-up-reading agent is two short calls; well under $0.01 on a small hosted model."}
+}

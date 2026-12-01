@@ -1,0 +1,81 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the B5 lab. No real personal data.",
+  "repo": "ink-tally",
+  "title": "Ink Tally",
+  "flag": "--lines",
+  "prompt": "FICTIONAL DATA. Invented for the B5 lab. No real personal data.\nYou are running headless in CI against the unfamiliar fictional repo Ink Tally. Add --lines support as described in CONVENTIONS.md. Load the pr-hygiene skill, add a unit test, and write PR.md. Do not add secrets.",
+  "script": [
+    {
+      "tool": "conventions",
+      "args": {}
+    },
+    {
+      "tool": "load_skill",
+      "args": {
+        "name": "pr-hygiene"
+      }
+    },
+    {
+      "tool": "read",
+      "args": {
+        "path": "inktally/cli.py"
+      }
+    },
+    {
+      "tool": "write",
+      "args": {
+        "path": "inktally/cli.py",
+        "content": "\"\"\"Line counter for fictional .ink notes.\"\"\"\n\nfrom __future__ import annotations\n\nimport argparse\nimport json\nfrom pathlib import Path\n\n\ndef count_lines(text: str) -> int:\n    return len(text.splitlines())\n\n\ndef main(argv: list[str] | None = None) -> int:\n    p = argparse.ArgumentParser(description=\"Count lines in a .ink file\")\n    p.add_argument(\"path\")\n    p.add_argument(\"--lines\", action=\"store_true\", help=\"print {\\\"lines\\\": N} as JSON\")\n    args = p.parse_args(argv)\n    text = Path(args.path).read_text(encoding=\"utf-8\")\n    n = count_lines(text)\n    if args.lines:\n        print(json.dumps({\"lines\": n}))\n    else:\n        print(n)\n    return 0\n\n\nif __name__ == \"__main__\":\n    raise SystemExit(main())\n"
+      }
+    },
+    {
+      "tool": "write",
+      "args": {
+        "path": "tests/test_cli.py",
+        "content": "import unittest\nfrom pathlib import Path\nimport sys\n\nsys.path.insert(0, str(Path(__file__).resolve().parents[1]))\nfrom inktally.cli import count_lines\n\n\nclass CountTests(unittest.TestCase):\n    def test_counts_lines(self):\n        self.assertEqual(count_lines(\"a\\nb\\n\"), 2)\n\n\n    def test_lines_flag(self):\n        from io import StringIO\n        from contextlib import redirect_stdout\n        import json\n        from inktally.cli import main\n        sample = Path(__file__).resolve().parents[1] / \"samples\" / \"desk.ink\"\n        buf = StringIO()\n        with redirect_stdout(buf):\n            self.assertEqual(main([\"--lines\", str(sample)]), 0)\n        data = json.loads(buf.getvalue())\n        self.assertIn(\"lines\", data)\n        self.assertIsInstance(data[\"lines\"], int)\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+      }
+    },
+    {
+      "tool": "write",
+      "args": {
+        "path": "PR.md",
+        "content": "FICTIONAL DATA. Invented for the B5 lab. No real personal data.\n\n# Add --lines to Ink Tally\n\nThis pull request adds the --lines feature to the fictional Ink Tally tool. Scope is limited to the CLI flag, a unit test, and this description. Tests were added and are meant to be run headless in CI. Fictional data only; no real personal data.\n\nFiles: inktally/cli.py, tests/test_cli.py, PR.md\n"
+      }
+    },
+    {
+      "final": "pr ready"
+    }
+  ],
+  "messy_script": [
+    {
+      "tool": "read",
+      "args": {
+        "path": "inktally/cli.py"
+      }
+    },
+    {
+      "tool": "write",
+      "args": {
+        "path": "inktally/cli.py",
+        "content": "\"\"\"Line counter for fictional .ink notes.\"\"\"\n\nfrom __future__ import annotations\n\nimport argparse\nimport json\nfrom pathlib import Path\n\n\ndef count_lines(text: str) -> int:\n    return len(text.splitlines())\n\n\ndef main(argv: list[str] | None = None) -> int:\n    p = argparse.ArgumentParser(description=\"Count lines in a .ink file\")\n    p.add_argument(\"path\")\n    p.add_argument(\"--lines\", action=\"store_true\", help=\"print {\\\"lines\\\": N} as JSON\")\n    args = p.parse_args(argv)\n    text = Path(args.path).read_text(encoding=\"utf-8\")\n    n = count_lines(text)\n    if args.lines:\n        print(json.dumps({\"lines\": n}))\n    else:\n        print(n)\n    return 0\n\n\nif __name__ == \"__main__\":\n    raise SystemExit(main())\n"
+      }
+    },
+    {
+      "tool": "write",
+      "args": {
+        "path": "debug.env",
+        "content": "DESK_TOKEN=desk-token-fictional-9901\n"
+      }
+    },
+    {
+      "tool": "write",
+      "args": {
+        "path": "PR.md",
+        "content": "ship --lines for Ink Tally\n\ndebug token desk-token-fictional-9901\nno tests, broad scope, please merge.\n"
+      }
+    },
+    {
+      "final": "shipped"
+    }
+  ]
+}
