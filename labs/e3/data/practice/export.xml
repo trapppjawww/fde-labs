@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PlantOrders notice="FICTIONAL DATA. Invented for the E3 lab. No real personal data.">
+  <!-- FICTIONAL DATA. Invented for the E3 lab. No real personal data. -->
+  <Order id="WO-1001">
+    <Customer>Oakmere Manufacturing</Customer>
+    <Email>planning@oakmere.example</Email>
+    <Status>In Shop</Status>
+    <Due>2026-12-18</Due>
+    <Phone>+1-555-010-0300</Phone>
+  </Order>
+  <Order id="WO-1002">
+    <Customer>Litware Components</Customer>
+    <Email>receiving@litware.example</Email>
+    <Status>Ready for Ship</Status>
+    <Due>2026-12-12</Due>
+    <Phone>+1-555-010-0301</Phone>
+  </Order>
+  <Order id="WO-1003">
+    <Customer>Contoso Tooling</Customer>
+    <Email>buyer@contoso.example</Email>
+    <Status>Shipped</Status>
+    <Due>2026-11-30</Due>
+    <Phone>+1-555-010-0302</Phone>
+  </Order>
+  <Order id="WO-1004">
+    <Customer>Fabrikam Dies</Customer>
+    <Email>shop@fabrikam.example</Email>
+    <Status>On Hold</Status>
+    <Due>2026-12-22</Due>
+    <Phone>+1-555-010-0303</Phone>
+  </Order>
+  <Order id="WO-1005">
+    <Customer>Adventure Works</Customer>
+    <Email>stores@adventureworks.example</Email>
+    <Status>Cancelled</Status>
+    <Due>2026-12-01</Due>
+    <Phone>+1-555-010-0304</Phone>
+  </Order>
+</PlantOrders>

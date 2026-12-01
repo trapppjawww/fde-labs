@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WORK_PACK notice="FICTIONAL DATA. Invented for the E3 lab. No real personal data.">
+  <!-- FICTIONAL DATA. Invented for the E3 lab. No real personal data. -->
+  <WO wo_num="WO-2001" mail="scheduler@northshore.example" phone="+1-555-010-0400">
+    <ACCT>Northshore Fabrication LLC</ACCT>
+    <STATE>IN_SHOP</STATE>
+    <PROMISE_DATE>20261220</PROMISE_DATE>
+  </WO>
+  <WO wo_num="WO-2002" mail="yard@blueharbor.example" phone="+1-555-010-0401">
+    <ACCT>Blue Harbor Metals</ACCT>
+    <STATE>READY_FOR_SHIP</STATE>
+    <PROMISE_DATE>20261215</PROMISE_DATE>
+  </WO>
+  <WO wo_num="WO-2003" mail="dock@umbrellasupplies.example" phone="+1-555-010-0402">
+    <ACCT>Umbrella Supplies</ACCT>
+    <STATE>SHIPPED</STATE>
+    <PROMISE_DATE>20261128</PROMISE_DATE>
+  </WO>
+  <WO wo_num="WO-2004" mail="receiving@waynefoods.example" phone="+1-555-010-0403">
+    <ACCT>Wayne Foods</ACCT>
+    <STATE>ON_HOLD</STATE>
+    <PROMISE_DATE>20261224</PROMISE_DATE>
+  </WO>
+  <WO wo_num="WO-2005" mail="parts@piedpiper.example" phone="+1-555-010-0404">
+    <ACCT>Pied Piper Parts</ACCT>
+    <STATE>CANCELLED</STATE>
+    <PROMISE_DATE>20261203</PROMISE_DATE>
+  </WO>
+</WORK_PACK>

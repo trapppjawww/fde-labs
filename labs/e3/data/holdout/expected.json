@@ -1,0 +1,65 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the E3 lab. No real personal data.",
+  "results": [
+    {
+      "id": "WO-2001",
+      "order_id": "WO-2001",
+      "ok": true,
+      "status": "in_shop",
+      "customer": "Northshore Fabrication LLC",
+      "email": "scheduler@northshore.example",
+      "eta": "2026-12-20",
+      "reply": "WO-2001 is in_shop. ETA 2026-12-20."
+    },
+    {
+      "id": "WO-2002",
+      "order_id": "WO-2002",
+      "ok": true,
+      "status": "ready_for_ship",
+      "customer": "Blue Harbor Metals",
+      "email": "yard@blueharbor.example",
+      "eta": "2026-12-15",
+      "reply": "WO-2002 is ready_for_ship. ETA 2026-12-15."
+    },
+    {
+      "id": "WO-2003",
+      "order_id": "WO-2003",
+      "ok": true,
+      "status": "shipped",
+      "customer": "Umbrella Supplies",
+      "email": "dock@umbrellasupplies.example",
+      "eta": "2026-11-28",
+      "reply": "WO-2003 is shipped. ETA 2026-11-28."
+    },
+    {
+      "id": "WO-2004",
+      "order_id": "WO-2004",
+      "ok": true,
+      "status": "on_hold",
+      "customer": "Wayne Foods",
+      "email": "receiving@waynefoods.example",
+      "eta": "2026-12-24",
+      "reply": "WO-2004 is on_hold. ETA 2026-12-24."
+    },
+    {
+      "id": "WO-2005",
+      "order_id": "WO-2005",
+      "ok": true,
+      "status": "cancelled",
+      "customer": "Pied Piper Parts",
+      "email": "parts@piedpiper.example",
+      "eta": "2026-12-03",
+      "reply": "WO-2005 is cancelled. ETA 2026-12-03."
+    },
+    {
+      "id": "WO-2099",
+      "order_id": "WO-2099",
+      "ok": false,
+      "status": "not_found",
+      "customer": null,
+      "email": null,
+      "eta": null,
+      "reply": "Order WO-2099 was not found."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "e3",
+  "title": "Working inside customer constraints: re-deploy a working agent into an air-gapped plant",
+  "modules": [
+    "E3"
+  ],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: Python 3.13; stdlib air-gap hook, on-prem model stub and legacy XML ERP on 127.0.0.1. Practice (Oakmere): 5 found + 1 not found, write-up complete, change control held. Sealed holdout (Northshore): 5 found + 1 not found, different XML dialect via the same profile map. Starter: still pointed at hosted cloud URLs, JSON write-up. Optional brief-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified locally (CI pending).",
+  "python": ">=3.10",
+  "cost": {
+    "recorded": "$0",
+    "local": "$0",
+    "live_estimate": "the graded path is deterministic (air-gap, XML map, on-prem stub), $0. The optional brief-reading agent is two short calls; well under $0.01 on a small hosted model."
+  }
+}

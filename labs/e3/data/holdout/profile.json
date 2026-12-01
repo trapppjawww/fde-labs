@@ -1,0 +1,54 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the E3 lab. No real personal data.",
+  "site": "northshore-plant",
+  "model": {
+    "name": "northshore-onprem-tiny"
+  },
+  "erp": {
+    "kind": "legacy-xml",
+    "root": "WORK_PACK",
+    "item": "WO",
+    "fields": {
+      "order_id": {
+        "attr": "wo_num"
+      },
+      "customer": {
+        "path": "ACCT"
+      },
+      "email": {
+        "attr": "mail"
+      },
+      "status": {
+        "path": "STATE"
+      },
+      "eta": {
+        "path": "PROMISE_DATE",
+        "date": "yyyymmdd"
+      }
+    },
+    "status_map": {
+      "IN_SHOP": "in_shop",
+      "READY_FOR_SHIP": "ready_for_ship",
+      "SHIPPED": "shipped",
+      "ON_HOLD": "on_hold",
+      "CANCELLED": "cancelled"
+    }
+  },
+  "network": {
+    "allow": [
+      "127.0.0.1"
+    ]
+  },
+  "change_control": {
+    "may_modify": [
+      "starter/",
+      "solution/",
+      "runs/"
+    ],
+    "frozen": [
+      "cloud/",
+      "runtime/",
+      "data/"
+    ]
+  }
+}

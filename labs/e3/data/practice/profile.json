@@ -1,0 +1,54 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the E3 lab. No real personal data.",
+  "site": "oakmere-plant",
+  "model": {
+    "name": "oakmere-onprem-tiny"
+  },
+  "erp": {
+    "kind": "legacy-xml",
+    "root": "PlantOrders",
+    "item": "Order",
+    "fields": {
+      "order_id": {
+        "attr": "id"
+      },
+      "customer": {
+        "path": "Customer"
+      },
+      "email": {
+        "path": "Email"
+      },
+      "status": {
+        "path": "Status"
+      },
+      "eta": {
+        "path": "Due",
+        "date": "iso"
+      }
+    },
+    "status_map": {
+      "In Shop": "in_shop",
+      "Ready for Ship": "ready_for_ship",
+      "Shipped": "shipped",
+      "On Hold": "on_hold",
+      "Cancelled": "cancelled"
+    }
+  },
+  "network": {
+    "allow": [
+      "127.0.0.1"
+    ]
+  },
+  "change_control": {
+    "may_modify": [
+      "starter/",
+      "solution/",
+      "runs/"
+    ],
+    "frozen": [
+      "cloud/",
+      "runtime/",
+      "data/"
+    ]
+  }
+}

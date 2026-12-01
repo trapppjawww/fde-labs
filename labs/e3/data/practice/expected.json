@@ -1,0 +1,65 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the E3 lab. No real personal data.",
+  "results": [
+    {
+      "id": "WO-1001",
+      "order_id": "WO-1001",
+      "ok": true,
+      "status": "in_shop",
+      "customer": "Oakmere Manufacturing",
+      "email": "planning@oakmere.example",
+      "eta": "2026-12-18",
+      "reply": "WO-1001 is in_shop. ETA 2026-12-18."
+    },
+    {
+      "id": "WO-1002",
+      "order_id": "WO-1002",
+      "ok": true,
+      "status": "ready_for_ship",
+      "customer": "Litware Components",
+      "email": "receiving@litware.example",
+      "eta": "2026-12-12",
+      "reply": "WO-1002 is ready_for_ship. ETA 2026-12-12."
+    },
+    {
+      "id": "WO-1003",
+      "order_id": "WO-1003",
+      "ok": true,
+      "status": "shipped",
+      "customer": "Contoso Tooling",
+      "email": "buyer@contoso.example",
+      "eta": "2026-11-30",
+      "reply": "WO-1003 is shipped. ETA 2026-11-30."
+    },
+    {
+      "id": "WO-1004",
+      "order_id": "WO-1004",
+      "ok": true,
+      "status": "on_hold",
+      "customer": "Fabrikam Dies",
+      "email": "shop@fabrikam.example",
+      "eta": "2026-12-22",
+      "reply": "WO-1004 is on_hold. ETA 2026-12-22."
+    },
+    {
+      "id": "WO-1005",
+      "order_id": "WO-1005",
+      "ok": true,
+      "status": "cancelled",
+      "customer": "Adventure Works",
+      "email": "stores@adventureworks.example",
+      "eta": "2026-12-01",
+      "reply": "WO-1005 is cancelled. ETA 2026-12-01."
+    },
+    {
+      "id": "WO-1099",
+      "order_id": "WO-1099",
+      "ok": false,
+      "status": "not_found",
+      "customer": null,
+      "email": null,
+      "eta": null,
+      "reply": "Order WO-1099 was not found."
+    }
+  ]
+}
