@@ -1,0 +1,27 @@
+{
+  "key": "8a6875dfa5494c34",
+  "request": {
+    "system": "You are a concise Initech support demo. Answer only from the facts in this config.\nFacts:\n- hours: 10:00-14:00 Pacific, Monday to Friday\n- returns: 30 days with a receipt",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are you open Friday, and what are the store hours?"
+      }
+    ],
+    "max_tokens": 120,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "Yes, open Friday. Hours: 10:00–14:00 Pacific, Monday to Friday.",
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "provider": "openrouter",
+    "input_tokens": 88,
+    "output_tokens": 79,
+    "latency_ms": 1051,
+    "reasoning_tokens": 57
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

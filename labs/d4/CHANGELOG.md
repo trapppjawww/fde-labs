@@ -2,6 +2,9 @@
 
 Last verified: 2026-12-01, on GitHub Actions in recorded mode (Python 3.10 and 3.12): https://github.com/trapppjawww/fde-labs/actions/runs/46768712961.
 
+## Unreleased
+- Hosted `:free` reference fixture set `ernie-5.5-flash-preview-free` recorded on OpenRouter `baidu/ernie-5.5-flash-preview:free` (2026-12-01, $0). Official gold remains `qwen2.5-3b`.
+
 ## v1 — 2026-12-01
 
 - First version: cut the billed cost of a 24-case support eval by 50% with no score drop.

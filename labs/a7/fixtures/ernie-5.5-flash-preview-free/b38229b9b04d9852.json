@@ -1,0 +1,27 @@
+{
+  "key": "b38229b9b04d9852",
+  "request": {
+    "system": "You read a short comparison of a single agent and a multi-agent team. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nA three-slice research brief was run two ways on a deterministic lab clock (lab-ms, not box wall time).\nSingle agent: 3/3 quality, 1536 lab tokens, 1536 lab-ms.\nOrchestrator plus parallel sub-agents with artifacts: 3/3 quality, 1698 lab tokens, 635 lab-ms.\nQuestion: Which strategy was faster on the lab clock? Answer TEAM or SINGLE.\n"
+      }
+    ],
+    "max_tokens": 40,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "",
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "provider": "openrouter",
+    "input_tokens": 172,
+    "output_tokens": 40,
+    "latency_ms": 730,
+    "reasoning_tokens": 40
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

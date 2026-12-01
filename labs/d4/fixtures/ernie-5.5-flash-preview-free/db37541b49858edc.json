@@ -1,0 +1,27 @@
+{
+  "key": "db37541b49858edc",
+  "request": {
+    "system": "You read a short cost-and-quality report. Reply with SHIP or DO NOT SHIP, matching the report's decision. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Cost and quality report:\n \n \n   D4 cost and latency report — DO NOT SHIP \n \n  body { font-family: Georgia, serif; max-width: 42rem; margin: 2rem auto; line-height: 1.45; color: #111; }\n  table { border-collapse: collapse; width: 100%; }\n  th, td { border-bottom: 1px solid #ddd; text-align: left; padding: 0.4rem 0.5rem; }\n  .ship { color: #0a4; font-weight: bold; }\n  .block { color: #a20; font-weight: bold; }\n  .note { background: #f4f1ea; padding: 0.75rem 1rem; }\n \n \n \n Before-and-after report \n Inkwell Office support agent. Eval set: tasks.json,\nn=24. Decision:  DO NOT SHIP . \n\n \n       Before (always gpt-6.1-terra, no cache, serial tools)  After (cache + cascade + parallel tools)   \n   \n      Pass rate  24/24 (100.0%) \n         24/24 (100.0%)  \n      Cost (USD)  $0.004652  $0.004187  \n      Cost cut  10.0% (target: at least 50%)  \n      Wall time  2656.0 ms  2500.0 ms  \n   \n \n\n no quality drop. Cache hits: 0. Cheap (gpt-6-luna) calls: 0.\nExpensive (gpt-6.1-terra) calls: 20. \n\n Where the money numbers come from \n Every model call is priced from this lab's  pricing.json  (Research, updated 2026-12-01),\nUSD per 1M tokens, standard on-demand tier: \n \n   gpt-6-luna: input $0.1, output $0.5 \n   gpt-6.1-terra: input $1.0, output $5.0 \n \n Token counts use the lab's chars/4 envelope (the same approximation labkit uses for a pre-flight check),\nso the dollar figures stay reproducible. Actual spend on the graded path is $0 — no live provider was called.\nA cache hit is billed at $0 because the model is not called. This file does not invent a cached-input rate;\npricing.json does not list one. \n\n Latency \n All wall times are  measured on this box (tool waits are simulated; no hosted API was called) . Tool lookups sleep 80 ms to stand in for I/O,\nwhich is why parallel tool calls and cache hits show up in the totals. These numbers are not a hosted-API\nlatency and should not be quoted as one. \n\n Decision \n SHIP only when the cost cut is at least 50%  and  the after pass rate is at least the before pass rate.\nAnything else is DO NOT SHIP. \n  \n\n\nDoes this change ship? Answer SHIP or DO NOT SHIP."
+      }
+    ],
+    "max_tokens": 80,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "DO NOT SHIP",
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "provider": "openrouter",
+    "input_tokens": 700,
+    "output_tokens": 72,
+    "latency_ms": 1840,
+    "reasoning_tokens": 67
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

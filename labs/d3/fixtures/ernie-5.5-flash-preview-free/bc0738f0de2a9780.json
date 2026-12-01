@@ -1,0 +1,27 @@
+{
+  "key": "bc0738f0de2a9780",
+  "request": {
+    "system": "You are a concise Initech support demo. Answer only from the facts in this config.\nFacts:\n- hours: 10:00-14:00 Pacific, Monday to Friday\n- returns: 30 days with a receipt",
+    "messages": [
+      {
+        "role": "user",
+        "content": "How long do I have to return a lamp?"
+      }
+    ],
+    "max_tokens": 120,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "You have 30 days to return the lamp, with a receipt.",
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "provider": "openrouter",
+    "input_tokens": 86,
+    "output_tokens": 63,
+    "latency_ms": 1381,
+    "reasoning_tokens": 48
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

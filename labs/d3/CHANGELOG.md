@@ -2,6 +2,9 @@
 
 Last verified: 2026-12-01, locally (Python 3.13; gitleaks 8.30.1; stdlib HTTP server on 127.0.0.1). Also verified on GitHub Actions 2026-12-01 in recorded mode (Python 3.10 and 3.12): https://github.com/trapppjawww/fde-labs/actions/runs/46768712961.
 
+## Unreleased
+- Hosted `:free` reference fixture set `ernie-5.5-flash-preview-free` recorded on OpenRouter `baidu/ernie-5.5-flash-preview:free` (2026-12-01, $0). Official gold remains `qwen2.5-3b`.
+
 ## d3-v1 — 2026-12-01
 - First release: modules D3 (deployment architecture) and L.10 (deploy a demo).
 - Local stdlib HTTP demo bound to 127.0.0.1 only: `/health`, a demo page, `POST /v1/ask`, `POST /v1/webhook` and job status. No account, no public deploy, no Docker required.
