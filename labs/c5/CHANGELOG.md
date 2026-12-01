@@ -1,0 +1,8 @@
+# c5 changelog
+
+## 1.0.0 — 2026-12-01
+
+- First version: eval-driven CI for a 40-case returns set, with Wilson intervals, a regression gate, and a one-page stakeholder dashboard.
+- L.11: the GitHub Actions workflow lives in `templates/eval-gate.yml` and is copied into *your* repo with `scripts/install_workflow.py`. It is not under `.github/workflows` of the course repositories and will not run there. The installer refuses `trapppjawww/fde-labs` and `trapppjawww/fde-learn`.
+- The graded path is local and $0: `python run_ci.py` runs the same command the template would run. `act` is documented as optional and is not required (this lab does not use Docker).
+- Sealed exams: a regressing PR (16/40) and a holdout regression (14/40) are blocked; an improved PR (38/40) is allowed; n=8 is blocked as too small. Recorded agent 2/2 on Ollama qwen2.5:3b.

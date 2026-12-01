@@ -1,0 +1,26 @@
+{
+  "key": "1ab9f068236856a6",
+  "request": {
+    "system": "You read a short quality-gate report. Reply with one word, BLOCKED or PASSED, matching the report's decision. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Quality-gate report:\n \n \n \n   \n   Returns-agent eval gate \n   \n    body { font-family: Georgia, serif; max-width: 40rem; margin: 2rem auto; line-height: 1.45; color: #111; }\n    h1 { font-size: 1.4rem; }\n    .verdict { padding: 0.75rem 1rem; border-radius: 4px; font-weight: 600; }\n    .block { background: #fdecea; }\n    .pass { background: #e6f4ea; }\n    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }\n    th, td { text-align: left; padding: 0.3rem 0.5rem; border-bottom: 1px solid #ddd; }\n    .muted { color: #444; font-size: 0.95rem; }\n   \n \n \n   Returns-agent quality gate \n   Blocked — do not ship this change \n   On 40 typical return questions, the new configuration gets 16 right (40.0%, 95% CI 26.4%–55.4%) versus 34/40 (85.0%) on main. That is about 18 more customers per 40 who would get a wrong answer. Blocked — do not ship this change. \n   The change \n   Experiment  regress  · prompt  v-bad  · model  recorded  · outputs  regress  \n   Numbers stakeholders asked for \n   \n        This change  Baseline (main)  \n      Pass rate  40.0% (16/40)  85.0% (34/40)  \n      Sample size  n=40  n=40  \n      95% Wilson CI  26.4%–55.4%  —  \n      Cost  $0 (recorded / code checks; no live model)  $0  \n   \n   Where the failures are \n   \n      Slice  Passes  \n      policy  12/20    lookup  4/10    account  0/10  \n   \n   \n      Check  Failures  \n      no_pii  10    required_tool  7    policy  8  \n   \n   Gate reason: pass rate dropped 45.0% (limit 5%): 40.0% vs baseline 85.0%. This page is the report, not a certificate. Autograding in a fork is for your own feedback only. \n \n \n\n\nDoes this change ship? Answer BLOCKED or PASSED."
+      }
+    ],
+    "max_tokens": 80,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "BLOCKED",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 633,
+    "output_tokens": 3,
+    "latency_ms": 5158
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

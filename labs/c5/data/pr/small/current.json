@@ -1,0 +1,13 @@
+{
+  "id": "small",
+  "model": "recorded",
+  "prompt": "v1",
+  "outputs": "baseline",
+  "cases": "data/cases.jsonl",
+  "gate": {
+    "metric": "pass_rate",
+    "max_drop": 0.05,
+    "min_samples": 30
+  },
+  "limit": 8
+}

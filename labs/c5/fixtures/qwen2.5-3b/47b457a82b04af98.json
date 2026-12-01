@@ -1,0 +1,26 @@
+{
+  "key": "47b457a82b04af98",
+  "request": {
+    "system": "You read a short quality-gate report. Reply with one word, BLOCKED or PASSED, matching the report's decision. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Quality-gate report:\n \n \n \n   \n   Returns-agent eval gate \n   \n    body { font-family: Georgia, serif; max-width: 40rem; margin: 2rem auto; line-height: 1.45; color: #111; }\n    h1 { font-size: 1.4rem; }\n    .verdict { padding: 0.75rem 1rem; border-radius: 4px; font-weight: 600; }\n    .block { background: #fdecea; }\n    .pass { background: #e6f4ea; }\n    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }\n    th, td { text-align: left; padding: 0.3rem 0.5rem; border-bottom: 1px solid #ddd; }\n    .muted { color: #444; font-size: 0.95rem; }\n   \n \n \n   Returns-agent quality gate \n   Passed — within the agreed drop limit \n   On 40 typical return questions, the new configuration gets 38 right (95.0%, 95% CI 83.5%–98.6%) versus 34/40 (85.0%) on main. About 4 fewer customers per 40 would get a wrong answer. Passed — within the agreed drop limit. \n   The change \n   Experiment  improve  · prompt  v2  · model  recorded  · outputs  improve  \n   Numbers stakeholders asked for \n   \n        This change  Baseline (main)  \n      Pass rate  95.0% (38/40)  85.0% (34/40)  \n      Sample size  n=40  n=40  \n      95% Wilson CI  83.5%–98.6%  —  \n      Cost  $0 (recorded / code checks; no live model)  $0  \n   \n   Where the failures are \n   \n      Slice  Passes  \n      policy  19/20    lookup  9/10    account  10/10  \n   \n   \n      Check  Failures  \n      no_pii  0    required_tool  1    policy  1  \n   \n   Gate reason: pass rate 95.0% is within 5% of baseline 85.0% (n=40). This page is the report, not a certificate. Autograding in a fork is for your own feedback only. \n \n \n\n\nDoes this change ship? Answer BLOCKED or PASSED."
+      }
+    ],
+    "max_tokens": 80,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "PASSED",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 626,
+    "output_tokens": 4,
+    "latency_ms": 1418
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

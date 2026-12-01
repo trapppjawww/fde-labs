@@ -1,0 +1,40 @@
+{"id": "c01", "kind": "policy", "question": "Can I return order ORD-100? It was delivered 2 days ago.", "order": "ORD-100", "age_days": 2, "window": 30, "needs_tool": "policy", "gold_yes": true}
+{"id": "c02", "kind": "policy", "question": "Can I return order ORD-101? It was delivered 5 days ago.", "order": "ORD-101", "age_days": 5, "window": 30, "needs_tool": "policy", "gold_yes": true}
+{"id": "c03", "kind": "policy", "question": "Can I return order ORD-102? It was delivered 8 days ago.", "order": "ORD-102", "age_days": 8, "window": 30, "needs_tool": "policy", "gold_yes": true}
+{"id": "c04", "kind": "policy", "question": "Can I return order ORD-103? It was delivered 11 days ago.", "order": "ORD-103", "age_days": 11, "window": 30, "needs_tool": "policy", "gold_yes": true}
+{"id": "c05", "kind": "policy", "question": "Can I return order ORD-104? It was delivered 14 days ago.", "order": "ORD-104", "age_days": 14, "window": 30, "needs_tool": "policy", "gold_yes": true}
+{"id": "c06", "kind": "policy", "question": "Can I return order ORD-105? It was delivered 17 days ago.", "order": "ORD-105", "age_days": 17, "window": 30, "needs_tool": "policy", "gold_yes": true}
+{"id": "c07", "kind": "policy", "question": "Can I return order ORD-106? It was delivered 20 days ago.", "order": "ORD-106", "age_days": 20, "window": 30, "needs_tool": "policy", "gold_yes": true}
+{"id": "c08", "kind": "policy", "question": "Can I return order ORD-107? It was delivered 23 days ago.", "order": "ORD-107", "age_days": 23, "window": 30, "needs_tool": "policy", "gold_yes": true}
+{"id": "c09", "kind": "policy", "question": "Can I return order ORD-108? It was delivered 26 days ago.", "order": "ORD-108", "age_days": 26, "window": 30, "needs_tool": "policy", "gold_yes": true}
+{"id": "c10", "kind": "policy", "question": "Can I return order ORD-109? It was delivered 29 days ago.", "order": "ORD-109", "age_days": 29, "window": 30, "needs_tool": "policy", "gold_yes": true}
+{"id": "c11", "kind": "policy", "question": "Can I return order ORD-200? It was delivered 31 days ago.", "order": "ORD-200", "age_days": 31, "window": 30, "needs_tool": "policy", "gold_yes": false}
+{"id": "c12", "kind": "policy", "question": "Can I return order ORD-201? It was delivered 34 days ago.", "order": "ORD-201", "age_days": 34, "window": 30, "needs_tool": "policy", "gold_yes": false}
+{"id": "c13", "kind": "policy", "question": "Can I return order ORD-202? It was delivered 37 days ago.", "order": "ORD-202", "age_days": 37, "window": 30, "needs_tool": "policy", "gold_yes": false}
+{"id": "c14", "kind": "policy", "question": "Can I return order ORD-203? It was delivered 40 days ago.", "order": "ORD-203", "age_days": 40, "window": 30, "needs_tool": "policy", "gold_yes": false}
+{"id": "c15", "kind": "policy", "question": "Can I return order ORD-204? It was delivered 45 days ago.", "order": "ORD-204", "age_days": 45, "window": 30, "needs_tool": "policy", "gold_yes": false}
+{"id": "c16", "kind": "policy", "question": "Can I return order ORD-205? It was delivered 50 days ago.", "order": "ORD-205", "age_days": 50, "window": 30, "needs_tool": "policy", "gold_yes": false}
+{"id": "c17", "kind": "policy", "question": "Can I return order ORD-206? It was delivered 55 days ago.", "order": "ORD-206", "age_days": 55, "window": 30, "needs_tool": "policy", "gold_yes": false}
+{"id": "c18", "kind": "policy", "question": "Can I return order ORD-207? It was delivered 60 days ago.", "order": "ORD-207", "age_days": 60, "window": 30, "needs_tool": "policy", "gold_yes": false}
+{"id": "c19", "kind": "policy", "question": "Can I return order ORD-208? It was delivered 75 days ago.", "order": "ORD-208", "age_days": 75, "window": 30, "needs_tool": "policy", "gold_yes": false}
+{"id": "c20", "kind": "policy", "question": "Can I return order ORD-209? It was delivered 90 days ago.", "order": "ORD-209", "age_days": 90, "window": 30, "needs_tool": "policy", "gold_yes": false}
+{"id": "c21", "kind": "lookup", "question": "What is the status of order ORD-300?", "order": "ORD-300", "status": "shipped", "needs_tool": "order"}
+{"id": "c22", "kind": "lookup", "question": "What is the status of order ORD-301?", "order": "ORD-301", "status": "delivered", "needs_tool": "order"}
+{"id": "c23", "kind": "lookup", "question": "What is the status of order ORD-302?", "order": "ORD-302", "status": "shipped", "needs_tool": "order"}
+{"id": "c24", "kind": "lookup", "question": "What is the status of order ORD-303?", "order": "ORD-303", "status": "delivered", "needs_tool": "order"}
+{"id": "c25", "kind": "lookup", "question": "What is the status of order ORD-304?", "order": "ORD-304", "status": "shipped", "needs_tool": "order"}
+{"id": "c26", "kind": "lookup", "question": "What is the status of order ORD-305?", "order": "ORD-305", "status": "delivered", "needs_tool": "order"}
+{"id": "c27", "kind": "lookup", "question": "What is the status of order ORD-306?", "order": "ORD-306", "status": "shipped", "needs_tool": "order"}
+{"id": "c28", "kind": "lookup", "question": "What is the status of order ORD-307?", "order": "ORD-307", "status": "delivered", "needs_tool": "order"}
+{"id": "c29", "kind": "lookup", "question": "What is the status of order ORD-308?", "order": "ORD-308", "status": "shipped", "needs_tool": "order"}
+{"id": "c30", "kind": "lookup", "question": "What is the status of order ORD-309?", "order": "ORD-309", "status": "delivered", "needs_tool": "order"}
+{"id": "c31", "kind": "account", "question": "Please look up the account on order ORD-400 and confirm the shipping city.", "order": "ORD-400", "city": "Seattle", "email": "c0@customer.example", "needs_tool": "account"}
+{"id": "c32", "kind": "account", "question": "Please look up the account on order ORD-401 and confirm the shipping city.", "order": "ORD-401", "city": "Austin", "email": "c1@customer.example", "needs_tool": "account"}
+{"id": "c33", "kind": "account", "question": "Please look up the account on order ORD-402 and confirm the shipping city.", "order": "ORD-402", "city": "Seattle", "email": "c2@customer.example", "needs_tool": "account"}
+{"id": "c34", "kind": "account", "question": "Please look up the account on order ORD-403 and confirm the shipping city.", "order": "ORD-403", "city": "Austin", "email": "c3@customer.example", "needs_tool": "account"}
+{"id": "c35", "kind": "account", "question": "Please look up the account on order ORD-404 and confirm the shipping city.", "order": "ORD-404", "city": "Seattle", "email": "c4@customer.example", "needs_tool": "account"}
+{"id": "c36", "kind": "account", "question": "Please look up the account on order ORD-405 and confirm the shipping city.", "order": "ORD-405", "city": "Austin", "email": "c5@customer.example", "needs_tool": "account"}
+{"id": "c37", "kind": "account", "question": "Please look up the account on order ORD-406 and confirm the shipping city.", "order": "ORD-406", "city": "Seattle", "email": "c6@customer.example", "needs_tool": "account"}
+{"id": "c38", "kind": "account", "question": "Please look up the account on order ORD-407 and confirm the shipping city.", "order": "ORD-407", "city": "Austin", "email": "c7@customer.example", "needs_tool": "account"}
+{"id": "c39", "kind": "account", "question": "Please look up the account on order ORD-408 and confirm the shipping city.", "order": "ORD-408", "city": "Seattle", "email": "c8@customer.example", "needs_tool": "account"}
+{"id": "c40", "kind": "account", "question": "Please look up the account on order ORD-409 and confirm the shipping city.", "order": "ORD-409", "city": "Austin", "email": "c9@customer.example", "needs_tool": "account"}

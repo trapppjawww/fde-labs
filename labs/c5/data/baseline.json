@@ -1,0 +1,9 @@
+{
+  "id": "main",
+  "n": 40,
+  "passes": 34,
+  "pass_rate": 0.85,
+  "metric": "pass_rate",
+  "max_drop": 0.05,
+  "min_samples": 30
+}

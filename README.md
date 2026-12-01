@@ -31,6 +31,7 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [d2](labs/d2) | D2 Security and guardrails (+ L.9 sandboxes) | `d2-v1` | ready |
 | [d3](labs/d3) | D3 Deployment architecture (+ L.10 deploy a demo) | `d3-v1` | ready |
 | [a3](labs/a3) | A3 Model Context Protocol (MCP) | `a3-v1` | ready |
+| [c5](labs/c5) | C5 Eval-driven development and CI (+ L.11) | `c5-v1` | ready |
 | f1–f4 | Field craft (parallel) | – | format TBD |
 
 ## Run a lab locally

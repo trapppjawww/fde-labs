@@ -1,0 +1,12 @@
+{
+  "id": "holdout-bad",
+  "model": "recorded",
+  "prompt": "v-holdout-bad",
+  "outputs": "holdout_bad",
+  "cases": "data/cases.jsonl",
+  "gate": {
+    "metric": "pass_rate",
+    "max_drop": 0.05,
+    "min_samples": 30
+  }
+}

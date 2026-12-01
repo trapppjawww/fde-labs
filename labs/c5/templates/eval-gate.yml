@@ -1,0 +1,47 @@
+# Eval regression gate for YOUR copy of this lab.
+#
+# Install (in a clone or fork that you own, never in trapppjawww/fde-labs
+# or trapppjawww/fde-learn):
+#   python scripts/install_workflow.py
+# That copies this file to .github/workflows/eval-gate.yml in that repo.
+# The course repositories do not ship this file under .github/workflows
+# and do not run it. The graded path is local and $0:
+#   python run_ci.py --config experiments/current.json
+#
+# Recorded mode is the default: no keys, no live model, $0. If you later opt
+# into a live model on YOUR fork, put the key in a repository secret and
+# change LAB_PROVIDER; never commit a key. Autograding in your fork is for
+# your own feedback only — it is not a credential and is not reported to us.
+#
+# Optional: if you have Docker, `act` can run this file locally too. It is
+# not required; this lab is graded on run_ci.py.
+
+name: eval-gate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eval-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  LAB_PROVIDER: recorded
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run eval gate and write the stakeholder dashboard
+        run: python run_ci.py --config experiments/current.json --baseline data/baseline.json --dashboard runs/dashboard.html

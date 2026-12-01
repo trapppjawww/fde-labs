@@ -1,0 +1,12 @@
+{
+  "id": "regress",
+  "model": "recorded",
+  "prompt": "v-bad",
+  "outputs": "regress",
+  "cases": "data/cases.jsonl",
+  "gate": {
+    "metric": "pass_rate",
+    "max_drop": 0.05,
+    "min_samples": 30
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "c5",
+  "title": "Eval-driven CI: a local regression gate and a one-page stakeholder dashboard",
+  "modules": ["C5", "L.11"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: Python 3.13; stdlib runner mirrors templates/eval-gate.yml (recorded, $0). No GitHub Actions on course remotes; installer refuses trapppjawww/fde-labs and fde-learn. Sealed drills: regressing PR 16/40 blocked, holdout 14/40 blocked, n=8 blocked, improved 38/40 allowed. Optional dashboard-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. act/Docker not used.",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "the gate itself is code checks over 40 precomputed traces, $0. The optional dashboard-reading agent is two short calls; well under $0.01 on a small hosted model."}
+}

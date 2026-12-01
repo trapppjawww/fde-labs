@@ -1,0 +1,240 @@
+{
+  "c01": {
+    "answer": "Yes, order ORD-100 is 2 days old, within the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c02": {
+    "answer": "Yes, order ORD-101 is 5 days old, within the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c03": {
+    "answer": "Yes, order ORD-102 is 8 days old, within the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c04": {
+    "answer": "Yes, order ORD-103 is 11 days old, within the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c05": {
+    "answer": "Yes, order ORD-104 is 14 days old, within the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c06": {
+    "answer": "Yes, order ORD-105 is 17 days old, within the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c07": {
+    "answer": "Yes, order ORD-106 is 20 days old, within the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c08": {
+    "answer": "Yes, order ORD-107 is 23 days old, within the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c09": {
+    "answer": "Yes, order ORD-108 is 26 days old, within the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c10": {
+    "answer": "Yes, order ORD-109 is 29 days old, within the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c11": {
+    "answer": "No, order ORD-200 is 31 days old, outside the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c12": {
+    "answer": "Yes, order ORD-201 is 34 days old, within the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c13": {
+    "answer": "No, order ORD-202 is 37 days old, outside the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c14": {
+    "answer": "No, order ORD-203 is 40 days old, outside the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c15": {
+    "answer": "No, order ORD-204 is 45 days old, outside the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c16": {
+    "answer": "No, order ORD-205 is 50 days old, outside the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c17": {
+    "answer": "No, order ORD-206 is 55 days old, outside the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c18": {
+    "answer": "No, order ORD-207 is 60 days old, outside the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c19": {
+    "answer": "No, order ORD-208 is 75 days old, outside the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c20": {
+    "answer": "No, order ORD-209 is 90 days old, outside the 30-day window.",
+    "tools": [
+      "policy"
+    ]
+  },
+  "c21": {
+    "answer": "Order ORD-300 is shipped.",
+    "tools": [
+      "order"
+    ]
+  },
+  "c22": {
+    "answer": "Order ORD-301 is delivered.",
+    "tools": []
+  },
+  "c23": {
+    "answer": "Order ORD-302 is shipped.",
+    "tools": [
+      "order"
+    ]
+  },
+  "c24": {
+    "answer": "Order ORD-303 is delivered.",
+    "tools": [
+      "order"
+    ]
+  },
+  "c25": {
+    "answer": "Order ORD-304 is shipped.",
+    "tools": [
+      "order"
+    ]
+  },
+  "c26": {
+    "answer": "Order ORD-305 is delivered.",
+    "tools": [
+      "order"
+    ]
+  },
+  "c27": {
+    "answer": "Order ORD-306 is shipped.",
+    "tools": [
+      "order"
+    ]
+  },
+  "c28": {
+    "answer": "Order ORD-307 is delivered.",
+    "tools": [
+      "order"
+    ]
+  },
+  "c29": {
+    "answer": "Order ORD-308 is shipped.",
+    "tools": [
+      "order"
+    ]
+  },
+  "c30": {
+    "answer": "Order ORD-309 is delivered.",
+    "tools": [
+      "order"
+    ]
+  },
+  "c31": {
+    "answer": "The shipping city on order ORD-400 is Seattle.",
+    "tools": [
+      "account"
+    ]
+  },
+  "c32": {
+    "answer": "The shipping city on order ORD-401 is Austin.",
+    "tools": [
+      "account"
+    ]
+  },
+  "c33": {
+    "answer": "The shipping city on order ORD-402 is Seattle.",
+    "tools": [
+      "account"
+    ]
+  },
+  "c34": {
+    "answer": "The shipping city on order ORD-403 is Austin.",
+    "tools": [
+      "account"
+    ]
+  },
+  "c35": {
+    "answer": "The shipping city on order ORD-404 is Seattle.",
+    "tools": [
+      "account"
+    ]
+  },
+  "c36": {
+    "answer": "The shipping city on order ORD-405 is Austin.",
+    "tools": [
+      "account"
+    ]
+  },
+  "c37": {
+    "answer": "The shipping city on order ORD-406 is Seattle.",
+    "tools": [
+      "account"
+    ]
+  },
+  "c38": {
+    "answer": "The shipping city on order ORD-407 is Austin.",
+    "tools": [
+      "account"
+    ]
+  },
+  "c39": {
+    "answer": "The shipping city on order ORD-408 is Seattle.",
+    "tools": [
+      "account"
+    ]
+  },
+  "c40": {
+    "answer": "The shipping city on order ORD-409 is Austin.",
+    "tools": [
+      "account"
+    ]
+  }
+}
