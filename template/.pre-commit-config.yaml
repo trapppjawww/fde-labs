@@ -1,0 +1,9 @@
+# Optional but recommended: scan every commit for secrets before it is made.
+#   pip install pre-commit && pre-commit install
+# No pre-commit? Use the plain git hook instead: bash scripts/install-hook.sh
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks
+        args: ["--config", ".gitleaks.toml"]

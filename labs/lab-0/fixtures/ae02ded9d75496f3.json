@@ -1,0 +1,25 @@
+{
+  "key": "ae02ded9d75496f3",
+  "request": {
+    "system": "You are a concise assistant for a course on agent engineering.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In two sentences, explain what a forward deployed engineer does."
+      }
+    ],
+    "max_tokens": 200
+  },
+  "response": {
+    "text": "A forward deployed engineer (FDE) works directly with a customer, often on site, to find the real problem and build, integrate and deploy software (today, often LLM agents) inside the customer's own systems and data. They own the outcome end to end and carry what they learn in the field back to the product team.",
+    "model": "recorded-seed",
+    "provider": "recorded",
+    "input_tokens": 34,
+    "output_tokens": 62,
+    "latency_ms": 0
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "hand-authored seed recording: no live model call was made to create it. Replace it with a real recording by running a live or local provider with LAB_RECORD=1."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "_note": "USD per 1M tokens. Prices change: copy your model's input/output price from your provider's pricing page and add an entry keyed by the exact model id you put in LAB_MODEL. Unknown models show cost 'unknown'. Local models (ollama, lmstudio) are always $0.",
+  "_updated": "2026-12-01",
+  "models": {
+    "recorded-seed": {"input_per_mtok": 0.0, "output_per_mtok": 0.0},
+    "EXAMPLE-small-model": {"input_per_mtok": 0.10, "output_per_mtok": 0.50},
+    "EXAMPLE-mid-model": {"input_per_mtok": 2.00, "output_per_mtok": 10.00}
+  }
+}

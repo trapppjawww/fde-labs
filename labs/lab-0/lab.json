@@ -1,0 +1,10 @@
+{
+  "id": "lab-0",
+  "title": "L-min: protect, drill, first run",
+  "modules": ["L.1", "L.2", "L.3", "L.4"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "recorded mode; Python 3.10 and 3.12; gitleaks 8.30.1",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "under $0.01 for one call on a small model"}
+}

@@ -1,0 +1,55 @@
+# lab-0 · L-min: protect, drill, first run
+
+Pairs with the **L-min** module on the course site (L.1–L.4). About 1–2 hours.
+**$0 by default:** recorded mode needs no key, no card and no network.
+
+| | |
+|---|---|
+| Version | `lab-0-v1` |
+| Last verified | 2026-12-01 (see [CHANGELOG.md](CHANGELOG.md)) |
+| Needs | Python 3.10+, git. Optional: gitleaks or pre-commit, Docker/Codespaces, Ollama |
+| Cost | $0 recorded or local; a live call on a small model is well under $0.01 |
+
+## Quick start (recorded mode, no key)
+
+```bash
+cp .env.example .env      # .env is gitignored; LAB_PROVIDER=recorded by default
+python run.py             # one recorded call, logged to runs/runs.jsonl
+python check.py --ci      # the checks CI runs
+```
+
+## The L-min steps
+
+1. **L.1 Protect** – get your own copy (fork / template / `scripts/new-from-lab.sh`), turn on the
+   GitHub protections you have, install the hook (`pre-commit install` or
+   `bash scripts/install-hook.sh`), and tick what's on in [SETUP_RECORD.md](SETUP_RECORD.md).
+2. **L.2 Leak drill** – `python drill.py plant`, try to commit the file on a throwaway branch (the scan
+   should block it), then `python drill.py finish` and follow [RUNBOOK.md](RUNBOOK.md).
+3. **L.3 Route** – pick the $0 route (recorded / Ollama / free tier) **or** create one
+   project-scoped key with an expiry and a hard spend cap. Key goes in `.env` only. Tick your route.
+4. **L.4 First run** – `python run.py` (recorded counts; live or local is better) and read the
+   model, tokens and cost it logs.
+
+Then: `python check.py` (learner mode) should show every line as PASS.
+
+## Providers (thin adapter in `labkit/`)
+
+| `LAB_PROVIDER` | Key in `.env` | Notes |
+|---|---|---|
+| `recorded` | none | Replays `fixtures/*.json`. Default. $0. |
+| `ollama` / `lmstudio` | none | Local, OpenAI-compatible (`localhost:11434/v1`, `localhost:1234/v1`). $0. |
+| `openrouter` | `OPENROUTER_API_KEY` | `:free` models available (tight daily limits). |
+| `gemini` | `GEMINI_API_KEY` | OpenAI-compatible endpoint; free tier not offered in EEA/CH/UK. |
+| `openai` | `OPENAI_API_KEY` | Chat Completions. |
+| `anthropic` | `ANTHROPIC_API_KEY` | Messages API. |
+
+Set `LAB_MODEL` to a model id your account can use. Add its prices to `pricing.json` to see cost.
+`LAB_MAX_USD_PER_RUN` refuses a call whose worst case exceeds it. `LAB_RECORD=1` saves a live
+response as a new fixture (fixtures never contain keys).
+
+## Files
+
+- `run.py` – first run · `check.py` – harness · `drill.py` – leak drill
+- `labkit/` – vendored adapter (source of truth is the repo-root `labkit/`; don't edit here)
+- `fixtures/` – recordings · `pricing.json` – editable price table · `runs/` – your local log (gitignored)
+- `.gitignore`, `.env.example`, `.gitleaks.toml`, `.pre-commit-config.yaml`, `.devcontainer/`
