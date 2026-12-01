@@ -1,0 +1,48 @@
+{
+ "format": "a2-reference/1",
+ "model": "qwen2.5:3b (Ollama 0.40.19, Q4_K_M, OLLAMA_CONTEXT_LENGTH=8192, temperature 0)",
+ "recorded": "2026-12-01",
+ "note": "Local model only, $0. Replay with: LAB_PROVIDER=recorded python eval.py --target solution --tasks dev|holdout",
+ "results": {
+  "dev": {
+   "bad": {
+    "tools": 15,
+    "tool_def_tokens": 662,
+    "success_pct": 8.3,
+    "calls_per_task": 1.83,
+    "error_pct": 68.2,
+    "crashes": 0,
+    "input_tokens_per_task": 2753
+   },
+   "yours": {
+    "tools": 6,
+    "tool_def_tokens": 1028,
+    "success_pct": 83.3,
+    "calls_per_task": 1.08,
+    "error_pct": 15.4,
+    "crashes": 0,
+    "input_tokens_per_task": 2579
+   }
+  },
+  "holdout": {
+   "bad": {
+    "tools": 15,
+    "tool_def_tokens": 662,
+    "success_pct": 0.0,
+    "calls_per_task": 1.58,
+    "error_pct": 63.2,
+    "crashes": 0,
+    "input_tokens_per_task": 2219
+   },
+   "yours": {
+    "tools": 6,
+    "tool_def_tokens": 1028,
+    "success_pct": 66.7,
+    "calls_per_task": 1.0,
+    "error_pct": 16.7,
+    "crashes": 0,
+    "input_tokens_per_task": 2445
+   }
+  }
+ }
+}

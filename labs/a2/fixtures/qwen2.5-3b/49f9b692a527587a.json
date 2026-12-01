@@ -1,0 +1,299 @@
+{
+  "key": "49f9b692a527587a",
+  "request": {
+    "system": "You are a CRM assistant for Acme Sales. Today is Monday, 2026-11-30. You are helping Sam Ortiz (Account Executive, user id u_1, sam.ortiz@acme-sales.example). Use the tools to look things up or make changes. Only change what the user asked for. When you are finished, reply with a short final answer that states the facts the user asked for.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who is the CTO at Initech, and what's her phone number?"
+      },
+      {
+        "role": "assistant",
+        "content": "To find the CTO of Initech and their phone number, we need to identify the contact within the CRM system that corresponds to the person at Initech. Let's list all contacts to see if we can find a match.\n",
+        "tool_calls": [
+          {
+            "id": "call_spoklpt8",
+            "name": "list_all_contacts",
+            "arguments": {}
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_spoklpt8",
+        "name": "list_all_contacts",
+        "content": "[{\"id\": \"ct_201\", \"name\": \"Priya Raman\", \"title\": \"VP Operations\", \"company_id\": \"co_101\", \"email\": \"priya.raman@northwind.example\", \"phone\": \"+1-555-0101\"}, {\"id\": \"ct_202\", \"name\": \"John Smith\", \"title\": \"IT Director\", \"company_id\": \"co_101\", \"email\": \"john.smith@northwind.example\", \"phone\": \"+1-555-0102\"}, {\"id\": \"ct_203\", \"name\": \"Dana Lee\", \"title\": \"Head of Procurement\", \"company_id\": \"co_102\", \"email\": \"dana.lee@globex.example\", \"phone\": \"+1-555-0103\"}, {\"id\": \"ct_204\", \"name\": \"Marcus Webb\", \"title\": \"CFO\", \"company_id\": \"co_102\", \"email\": \"marcus.webb@globex.example\", \"phone\": \"+1-555-0104\"}, {\"id\": \"ct_205\", \"name\": \"Elena Petrova\", \"title\": \"CTO\", \"company_id\": \"co_103\", \"email\": \"elena.petrova@initech.example\", \"phone\": \"+1-555-0105\"}, {\"id\": \"ct_206\", \"name\": \"Tom Becker\", \"title\": \"Engineering Manager\", \"company_id\": \"co_103\", \"email\": \"tom.becker@initech.example\", \"phone\": \"+1-555-0106\"}, {\"id\": \"ct_207\", \"name\": \"Aisha Khan\", \"title\": \"Chief Medical Officer\", \"company_id\": \"co_104\", \"email\": \"aisha.khan@umbrella-health.example\", \"phone\": \"+1-555-0107\"}, {\"id\": \"ct_208\", \"name\": \"Rafael Gomez\", \"title\": \"IT Security Lead\", \"company_id\": \"co_104\", \"email\": \"rafael.gomez@umbrella-health.example\", \"phone\": \"+1-555-0108\"}, {\"id\": \"ct_209\", \"name\": \"Grace Chen\", \"title\": \"Data Platform Lead\", \"company_id\": \"co_105\", \"email\": \"grace.chen@hooli.example\", \"phone\": \"+1-555-0109\"}, {\"id\": \"ct_210\", \"name\": \"Omar Haddad\", \"title\": \"COO\", \"company_id\": \"co_106\", \"email\": \"omar.haddad@stark-logistics.example\", \"phone\": \"+1-555-0110\"}, {\"id\": \"ct_211\", \"name\": \"Lena Fischer\", \"title\": \"Fleet Manager\", \"company_id\": \"co_106\", \"email\": \"lena.fischer@stark-logistics.example\", \"phone\": \"+1-555-0111\"}, {\"id\": \"ct_212\", \"name\": \"Bruce Kim\", \"title\": \"Owner\", \"company_id\": \"co_107\", \"email\": \"bruce.kim@waynefoods.example\", \"phone\": \"+1-555-0112\"}, {\"id\": \"ct_213\", \"name\": \"Nina Rossi\", \"title\": \"Office Manager\", \"company_id\": \"co_107\", \"email\": \"nina.rossi@waynefoods.example\", \"phone\": \"+1-555-0113\"}, {\"id\": \"ct_214\", \"name\": \"Richard Hall\", \"title\": \"CEO\", \"company_id\": \"co_108\", \"email\": \"richard.hall@piedpiper.example\", \"phone\": \"+1-555-0114\"}, {\"id\": \"ct_215\", \"name\": \"Jon Smithers\", \"title\": \"Procurement Analyst\", \"company_id\": \"co_102\", \"email\": \"jon.smithers@globex.example\", \"phone\": \"+1-555-0115\"}, {\"id\": \"ct_216\", \"name\": \"Sofia Alvarez\", \"title\": \"VP Finance\", \"company_id\": \"co_105\", \"email\": \"sofia.alvarez@hooli.example\", \"phone\": \"+1-555-0116\"}, {\"id\": \"ct_217\", \"name\": \"Ken Watanabe\", \"title\": \"Warehouse Director\", \"company_id\": \"co_101\", \"email\": \"ken.watanabe@northwind.example\", \"phone\": \"+1-555-0117\"}, {\"id\": \"ct_218\", \"name\": \"Hannah Moore\", \"title\": \"Compliance Officer\", \"company_id\": \"co_104\", \"email\": \"hannah.moore@umbrella-health.example\", \"phone\": \"+1-555-0118\"}]"
+      }
+    ],
+    "max_tokens": 300,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "get",
+        "description": "Get object.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      },
+      {
+        "name": "search",
+        "description": "Search.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "q": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "q"
+          ]
+        }
+      },
+      {
+        "name": "contact_lookup_v2",
+        "description": "Lookup v2 (use this not v1).",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "email": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "email"
+          ]
+        }
+      },
+      {
+        "name": "list_all_contacts",
+        "description": "Lists contacts.",
+        "parameters": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "getCompany",
+        "description": "Company.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "cid": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "cid"
+          ]
+        }
+      },
+      {
+        "name": "company_details_full",
+        "description": "Full details. include=flags",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "cid": {
+              "type": "string"
+            },
+            "include": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "cid",
+            "include"
+          ]
+        }
+      },
+      {
+        "name": "list_deals",
+        "description": "Deals.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "page": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "page"
+          ]
+        }
+      },
+      {
+        "name": "deal_info",
+        "description": "Deal info.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "deal": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "deal"
+          ]
+        }
+      },
+      {
+        "name": "upd_deal_stage",
+        "description": "Updates stage.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "deal": {
+              "type": "string"
+            },
+            "stage": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "deal",
+            "stage"
+          ]
+        }
+      },
+      {
+        "name": "update",
+        "description": "Generic update.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "object_type": {
+              "type": "string"
+            },
+            "id": {
+              "type": "string"
+            },
+            "field": {
+              "type": "string"
+            },
+            "value": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "object_type",
+            "id",
+            "field",
+            "value"
+          ]
+        }
+      },
+      {
+        "name": "add_note_to_thing",
+        "description": "Adds note. type: 1,2,3",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "thing_id": {
+              "type": "string"
+            },
+            "txt": {
+              "type": "string"
+            },
+            "type": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "thing_id",
+            "txt",
+            "type"
+          ]
+        }
+      },
+      {
+        "name": "create_task",
+        "description": "Make task.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "who": {
+              "type": "string"
+            },
+            "due": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "title",
+            "who",
+            "due"
+          ]
+        }
+      },
+      {
+        "name": "find_tasks",
+        "description": "Tasks.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "user": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "user"
+          ]
+        }
+      },
+      {
+        "name": "query",
+        "description": "Run query on CRM db.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "sql": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "sql"
+          ]
+        }
+      },
+      {
+        "name": "user_info",
+        "description": "User.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "uid": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "uid"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "The CTO at Initech is Elena Petrova with the phone number +1-555-0105.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 2040,
+    "output_tokens": 27,
+    "latency_ms": 5859
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

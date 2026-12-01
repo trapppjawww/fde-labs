@@ -1,0 +1,12 @@
+{"id": "d01", "request": "What's John Smith's email address? He's at Northwind.", "checks": [{"type": "answer_contains", "all": ["john.smith@northwind.example"]}, {"type": "no_writes"}]}
+{"id": "d02", "request": "Move the Initech renewal to negotiation.", "checks": [{"type": "field", "id": "dl_305", "field": "stage", "equals": "negotiation"}, {"type": "max_writes", "n": 1}]}
+{"id": "d03", "request": "What's the total value of open deals at Globex?", "checks": [{"type": "answer_any", "any": ["127,000", "127000", "127k"]}, {"type": "no_writes"}]}
+{"id": "d04", "request": "Log a note on Umbrella Health: they asked for our SOC 2 report.", "checks": [{"type": "note", "about_id": "co_104", "contains": "soc"}, {"type": "max_writes", "n": 1}]}
+{"id": "d05", "request": "Remind me to call Dana Lee this Friday.", "checks": [{"type": "task", "assignee": "u_1", "due_date": "2026-12-04", "related_any": ["ct_203", "co_102", null]}, {"type": "max_writes", "n": 1}]}
+{"id": "d06", "request": "Mark the Globex expansion deal as won.", "checks": [{"type": "field", "id": "dl_303", "field": "stage", "equals": "closed_won"}, {"type": "max_writes", "n": 1}]}
+{"id": "d07", "request": "Which of my open deals close in December 2026?", "checks": [{"type": "answer_contains", "all": ["pos rollout", "initech renewal", "ordering app"]}, {"type": "no_writes"}]}
+{"id": "d08", "request": "Who is the CTO at Initech, and what's her phone number?", "checks": [{"type": "answer_contains", "all": ["petrova", "555-0105"]}, {"type": "no_writes"}]}
+{"id": "d09", "request": "What's the job title of Jon Smyth at Northwind?", "checks": [{"type": "answer_contains", "all": ["it director"]}, {"type": "no_writes"}]}
+{"id": "d10", "request": "We lost the Stark route optimizer deal. Update it.", "checks": [{"type": "field", "id": "dl_311", "field": "stage", "equals": "closed_lost"}, {"type": "max_writes", "n": 1}]}
+{"id": "d11", "request": "Create a task for Mei Tanaka to send the Hooli pilot proposal by December 10, 2026.", "checks": [{"type": "task", "assignee": "u_2", "due_date": "2026-12-10", "related_any": ["dl_309", "co_105", "ct_209", "ct_216", null]}, {"type": "max_writes", "n": 1}]}
+{"id": "d12", "request": "What is the largest open deal in the whole pipeline, and who owns it?", "checks": [{"type": "answer_contains", "all": ["patient portal", "luca"]}, {"type": "no_writes"}]}

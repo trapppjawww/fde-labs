@@ -21,7 +21,8 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [t0-3](labs/t0-3) | 0.3 Engineering baseline check | `t0-3-v2` | ready |
 | [l-6](labs/l-6) | L.6 Budget guardrails in your code | `l-6-v2` | ready |
 | [a1](labs/a1) | A1 Workflows vs agents (+ L.7 local models) | `a1-v2` | ready |
-| a2, e1, … | Stage 1 | – | later phase |
+| [a2](labs/a2) | A2 Tool design (+ L.5 devcontainer) | `a2-v1` | ready |
+| e1, … | Stage 1 | – | later phase |
 
 ## Run a lab locally
 
@@ -33,8 +34,8 @@ python check.py        # learner-mode harness
 python -m unittest discover -s tests
 ```
 
-Or open the repo in the devcontainer / a Codespace (`.devcontainer/`), which installs pinned
-gitleaks + pre-commit and creates key-free `.env` files.
+Or open the repo in the devcontainer / a Codespace (`.devcontainer/`, image pinned by digest), which installs
+pinned, checksum-verified gitleaks + pre-commit and creates key-free `.env` files.
 
 ## Use one lab as a template
 

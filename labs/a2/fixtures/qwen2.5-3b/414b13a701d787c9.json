@@ -1,0 +1,219 @@
+{
+  "key": "414b13a701d787c9",
+  "request": {
+    "system": "You are a CRM assistant for Acme Sales. Today is Monday, 2026-11-30. You are helping Sam Ortiz (Account Executive, user id u_1, sam.ortiz@acme-sales.example). Use the tools to look things up or make changes. Only change what the user asked for. When you are finished, reply with a short final answer that states the facts the user asked for.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who is the CTO at Initech, and what's her phone number?"
+      }
+    ],
+    "max_tokens": 300,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "crm_find_contacts",
+        "description": "Find people in the CRM by name, company and/or job title. Spelling can be approximate. Returns one line per person: id | name | title | company | email | phone. Use it for any question about a person's email, phone or title.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Full or partial person name, e.g. 'Dana Lee' or 'Smith'."
+            },
+            "company": {
+              "type": "string",
+              "description": "Company name or domain, e.g. 'Globex'."
+            },
+            "title": {
+              "type": "string",
+              "description": "Words from the job title, e.g. 'CTO' or 'security'."
+            },
+            "limit": {
+              "type": "integer",
+              "description": "Max people to return (default 5, max 20)."
+            }
+          }
+        }
+      },
+      {
+        "name": "crm_get_account",
+        "description": "One-call overview of a company: owner, contacts, open deals with stage, amount and close date, the total open pipeline, and the latest notes. Use it before acting on anything at a company.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company name or domain, e.g. 'Initech'."
+            }
+          },
+          "required": [
+            "company"
+          ]
+        }
+      },
+      {
+        "name": "crm_find_deals",
+        "description": "Search deals across the pipeline with filters, sorted and totalled. Returns one line per deal (id | name | company | stage | amount | close date | owner) plus the count and sum of all matches. Use it for pipeline questions (largest, closing soon, owned by someone, value per company).",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company name or domain."
+            },
+            "owner": {
+              "type": "string",
+              "description": "Sales rep name or email, or 'me' for the current user."
+            },
+            "stage": {
+              "type": "string",
+              "enum": [
+                "open",
+                "prospecting",
+                "qualified",
+                "proposal",
+                "negotiation",
+                "closed_won",
+                "closed_lost"
+              ],
+              "description": "'open' = not closed (default). Or one exact stage."
+            },
+            "closing_from": {
+              "type": "string",
+              "description": "Earliest close date, YYYY-MM-DD (inclusive)."
+            },
+            "closing_to": {
+              "type": "string",
+              "description": "Latest close date, YYYY-MM-DD (inclusive)."
+            },
+            "sort": {
+              "type": "string",
+              "enum": [
+                "amount_desc",
+                "close_date"
+              ],
+              "description": "Default amount_desc."
+            },
+            "limit": {
+              "type": "integer",
+              "description": "Max deals to list (default 10). Totals always cover all matches."
+            }
+          }
+        }
+      },
+      {
+        "name": "crm_update_deal_stage",
+        "description": "Move one deal to a new pipeline stage. Identify the deal by its id (dl_...) or its name. Use closed_won when a deal is won and closed_lost when it is lost.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "deal": {
+              "type": "string",
+              "description": "The deal's name as the user said it, e.g. 'Initech renewal', or an id (dl_...) you got from another tool."
+            },
+            "stage": {
+              "type": "string",
+              "enum": [
+                "prospecting",
+                "qualified",
+                "proposal",
+                "negotiation",
+                "closed_won",
+                "closed_lost"
+              ],
+              "description": "The new stage."
+            }
+          },
+          "required": [
+            "deal",
+            "stage"
+          ]
+        }
+      },
+      {
+        "name": "crm_add_note",
+        "description": "Attach a short note to a contact, company or deal, found by name or id.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "about": {
+              "type": "string",
+              "enum": [
+                "contact",
+                "company",
+                "deal"
+              ],
+              "description": "What the note is about."
+            },
+            "name": {
+              "type": "string",
+              "description": "Name or id of that contact, company or deal."
+            },
+            "text": {
+              "type": "string",
+              "description": "The note, one or two sentences."
+            }
+          },
+          "required": [
+            "about",
+            "name",
+            "text"
+          ]
+        }
+      },
+      {
+        "name": "crm_create_task",
+        "description": "Create a to-do for a sales rep, optionally linked to a contact, company or deal. Pass relative due dates the way the user said them; the tool resolves them and echoes the weekday.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "description": "What to do, e.g. 'Call Dana Lee about pricing'."
+            },
+            "due_date": {
+              "type": "string",
+              "description": "YYYY-MM-DD, or one of: 'today', 'tomorrow', 'in 3 days', 'in 2 weeks', 'this friday'. The tool works out the date."
+            },
+            "assignee": {
+              "type": "string",
+              "description": "Rep name or email, or 'me' (default)."
+            },
+            "related_to": {
+              "type": "string",
+              "description": "Optional contact, company or deal name or id."
+            }
+          },
+          "required": [
+            "title",
+            "due_date"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 1158,
+    "output_tokens": 35,
+    "latency_ms": 1711,
+    "tool_calls": [
+      {
+        "id": "call_4br1nsll",
+        "name": "crm_find_contacts",
+        "arguments": {
+          "name": "CTO",
+          "title": "Initech",
+          "limit": 1
+        }
+      }
+    ]
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

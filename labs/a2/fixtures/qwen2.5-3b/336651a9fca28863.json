@@ -1,0 +1,293 @@
+{
+  "key": "336651a9fca28863",
+  "request": {
+    "system": "You are a CRM assistant for Acme Sales. Today is Monday, 2026-11-30. You are helping Sam Ortiz (Account Executive, user id u_1, sam.ortiz@acme-sales.example). Use the tools to look things up or make changes. Only change what the user asked for. When you are finished, reply with a short final answer that states the facts the user asked for.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Log a note on Umbrella Health: they asked for our SOC 2 report."
+      }
+    ],
+    "max_tokens": 300,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "get",
+        "description": "Get object.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        }
+      },
+      {
+        "name": "search",
+        "description": "Search.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "q": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "q"
+          ]
+        }
+      },
+      {
+        "name": "contact_lookup_v2",
+        "description": "Lookup v2 (use this not v1).",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "email": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "email"
+          ]
+        }
+      },
+      {
+        "name": "list_all_contacts",
+        "description": "Lists contacts.",
+        "parameters": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "getCompany",
+        "description": "Company.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "cid": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "cid"
+          ]
+        }
+      },
+      {
+        "name": "company_details_full",
+        "description": "Full details. include=flags",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "cid": {
+              "type": "string"
+            },
+            "include": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "cid",
+            "include"
+          ]
+        }
+      },
+      {
+        "name": "list_deals",
+        "description": "Deals.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "page": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "page"
+          ]
+        }
+      },
+      {
+        "name": "deal_info",
+        "description": "Deal info.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "deal": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "deal"
+          ]
+        }
+      },
+      {
+        "name": "upd_deal_stage",
+        "description": "Updates stage.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "deal": {
+              "type": "string"
+            },
+            "stage": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "deal",
+            "stage"
+          ]
+        }
+      },
+      {
+        "name": "update",
+        "description": "Generic update.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "object_type": {
+              "type": "string"
+            },
+            "id": {
+              "type": "string"
+            },
+            "field": {
+              "type": "string"
+            },
+            "value": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "object_type",
+            "id",
+            "field",
+            "value"
+          ]
+        }
+      },
+      {
+        "name": "add_note_to_thing",
+        "description": "Adds note. type: 1,2,3",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "thing_id": {
+              "type": "string"
+            },
+            "txt": {
+              "type": "string"
+            },
+            "type": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "thing_id",
+            "txt",
+            "type"
+          ]
+        }
+      },
+      {
+        "name": "create_task",
+        "description": "Make task.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "who": {
+              "type": "string"
+            },
+            "due": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "title",
+            "who",
+            "due"
+          ]
+        }
+      },
+      {
+        "name": "find_tasks",
+        "description": "Tasks.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "user": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "user"
+          ]
+        }
+      },
+      {
+        "name": "query",
+        "description": "Run query on CRM db.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "sql": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "sql"
+          ]
+        }
+      },
+      {
+        "name": "user_info",
+        "description": "User.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "uid": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "uid"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 803,
+    "output_tokens": 46,
+    "latency_ms": 2336,
+    "tool_calls": [
+      {
+        "id": "call_tp599s76",
+        "name": "add_note_to_thing",
+        "arguments": {
+          "thing_id": "Umbrella Health",
+          "txt": "they asked for our SOC 2 report",
+          "type": 1
+        }
+      }
+    ]
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

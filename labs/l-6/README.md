@@ -6,7 +6,7 @@ $0.01 hard limit, and a real-model run is recorded from Ollama.
 
 | | |
 |---|---|
-| Version | `l-6-v1` |
+| Version | `l-6-v2` |
 | Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
 | Time | ~45 min |
 | Cost | $0 (mock provider, recorded or local). Live: one guarded run is under $0.005 on gpt-6.1-terra |

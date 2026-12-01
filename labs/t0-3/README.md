@@ -7,7 +7,7 @@ injects 429s, 5xx, timeouts and bad bodies. No key, no network, $0.
 
 | | |
 |---|---|
-| Version | `t0-3-v1` |
+| Version | `t0-3-v2` |
 | Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
 | Time | 90 min target |
 | Cost | $0 |

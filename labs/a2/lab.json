@@ -1,0 +1,10 @@
+{
+  "id": "a2",
+  "title": "Tool design: consolidate a bad 15-tool CRM set and measure tool-call correctness",
+  "modules": ["A2", "L.5"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: recorded mode, Python 3.13; devcontainer rebuilt from scratch (Python 3.12 image pinned by digest); recordings made on Ollama qwen2.5:3b (local, $0)",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "about 70 calls for both tool sets on 24 tasks: roughly $0.02 on gpt-6-luna at low effort"}
+}

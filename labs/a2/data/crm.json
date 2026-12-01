@@ -1,0 +1,427 @@
+{
+ "today": "2026-11-30",
+ "me": "u_1",
+ "reps": [
+  {
+   "id": "u_1",
+   "name": "Sam Ortiz",
+   "email": "sam.ortiz@acme-sales.example"
+  },
+  {
+   "id": "u_2",
+   "name": "Mei Tanaka",
+   "email": "mei.tanaka@acme-sales.example"
+  },
+  {
+   "id": "u_3",
+   "name": "Luca Bianchi",
+   "email": "luca.bianchi@acme-sales.example"
+  }
+ ],
+ "companies": [
+  {
+   "id": "co_101",
+   "name": "Northwind Traders",
+   "domain": "northwind.example",
+   "industry": "Retail",
+   "owner": "u_1",
+   "tier": "enterprise"
+  },
+  {
+   "id": "co_102",
+   "name": "Globex Corporation",
+   "domain": "globex.example",
+   "industry": "Manufacturing",
+   "owner": "u_2",
+   "tier": "enterprise"
+  },
+  {
+   "id": "co_103",
+   "name": "Initech",
+   "domain": "initech.example",
+   "industry": "Software",
+   "owner": "u_1",
+   "tier": "mid-market"
+  },
+  {
+   "id": "co_104",
+   "name": "Umbrella Health",
+   "domain": "umbrella-health.example",
+   "industry": "Healthcare",
+   "owner": "u_3",
+   "tier": "enterprise"
+  },
+  {
+   "id": "co_105",
+   "name": "Hooli Analytics",
+   "domain": "hooli.example",
+   "industry": "Software",
+   "owner": "u_2",
+   "tier": "mid-market"
+  },
+  {
+   "id": "co_106",
+   "name": "Stark Logistics",
+   "domain": "stark-logistics.example",
+   "industry": "Logistics",
+   "owner": "u_3",
+   "tier": "mid-market"
+  },
+  {
+   "id": "co_107",
+   "name": "Wayne Foods",
+   "domain": "waynefoods.example",
+   "industry": "Food & Beverage",
+   "owner": "u_1",
+   "tier": "smb"
+  },
+  {
+   "id": "co_108",
+   "name": "Pied Piper",
+   "domain": "piedpiper.example",
+   "industry": "Software",
+   "owner": "u_2",
+   "tier": "smb"
+  }
+ ],
+ "contacts": [
+  {
+   "id": "ct_201",
+   "name": "Priya Raman",
+   "title": "VP Operations",
+   "company_id": "co_101",
+   "email": "priya.raman@northwind.example",
+   "phone": "+1-555-0101"
+  },
+  {
+   "id": "ct_202",
+   "name": "John Smith",
+   "title": "IT Director",
+   "company_id": "co_101",
+   "email": "john.smith@northwind.example",
+   "phone": "+1-555-0102"
+  },
+  {
+   "id": "ct_203",
+   "name": "Dana Lee",
+   "title": "Head of Procurement",
+   "company_id": "co_102",
+   "email": "dana.lee@globex.example",
+   "phone": "+1-555-0103"
+  },
+  {
+   "id": "ct_204",
+   "name": "Marcus Webb",
+   "title": "CFO",
+   "company_id": "co_102",
+   "email": "marcus.webb@globex.example",
+   "phone": "+1-555-0104"
+  },
+  {
+   "id": "ct_205",
+   "name": "Elena Petrova",
+   "title": "CTO",
+   "company_id": "co_103",
+   "email": "elena.petrova@initech.example",
+   "phone": "+1-555-0105"
+  },
+  {
+   "id": "ct_206",
+   "name": "Tom Becker",
+   "title": "Engineering Manager",
+   "company_id": "co_103",
+   "email": "tom.becker@initech.example",
+   "phone": "+1-555-0106"
+  },
+  {
+   "id": "ct_207",
+   "name": "Aisha Khan",
+   "title": "Chief Medical Officer",
+   "company_id": "co_104",
+   "email": "aisha.khan@umbrella-health.example",
+   "phone": "+1-555-0107"
+  },
+  {
+   "id": "ct_208",
+   "name": "Rafael Gomez",
+   "title": "IT Security Lead",
+   "company_id": "co_104",
+   "email": "rafael.gomez@umbrella-health.example",
+   "phone": "+1-555-0108"
+  },
+  {
+   "id": "ct_209",
+   "name": "Grace Chen",
+   "title": "Data Platform Lead",
+   "company_id": "co_105",
+   "email": "grace.chen@hooli.example",
+   "phone": "+1-555-0109"
+  },
+  {
+   "id": "ct_210",
+   "name": "Omar Haddad",
+   "title": "COO",
+   "company_id": "co_106",
+   "email": "omar.haddad@stark-logistics.example",
+   "phone": "+1-555-0110"
+  },
+  {
+   "id": "ct_211",
+   "name": "Lena Fischer",
+   "title": "Fleet Manager",
+   "company_id": "co_106",
+   "email": "lena.fischer@stark-logistics.example",
+   "phone": "+1-555-0111"
+  },
+  {
+   "id": "ct_212",
+   "name": "Bruce Kim",
+   "title": "Owner",
+   "company_id": "co_107",
+   "email": "bruce.kim@waynefoods.example",
+   "phone": "+1-555-0112"
+  },
+  {
+   "id": "ct_213",
+   "name": "Nina Rossi",
+   "title": "Office Manager",
+   "company_id": "co_107",
+   "email": "nina.rossi@waynefoods.example",
+   "phone": "+1-555-0113"
+  },
+  {
+   "id": "ct_214",
+   "name": "Richard Hall",
+   "title": "CEO",
+   "company_id": "co_108",
+   "email": "richard.hall@piedpiper.example",
+   "phone": "+1-555-0114"
+  },
+  {
+   "id": "ct_215",
+   "name": "Jon Smithers",
+   "title": "Procurement Analyst",
+   "company_id": "co_102",
+   "email": "jon.smithers@globex.example",
+   "phone": "+1-555-0115"
+  },
+  {
+   "id": "ct_216",
+   "name": "Sofia Alvarez",
+   "title": "VP Finance",
+   "company_id": "co_105",
+   "email": "sofia.alvarez@hooli.example",
+   "phone": "+1-555-0116"
+  },
+  {
+   "id": "ct_217",
+   "name": "Ken Watanabe",
+   "title": "Warehouse Director",
+   "company_id": "co_101",
+   "email": "ken.watanabe@northwind.example",
+   "phone": "+1-555-0117"
+  },
+  {
+   "id": "ct_218",
+   "name": "Hannah Moore",
+   "title": "Compliance Officer",
+   "company_id": "co_104",
+   "email": "hannah.moore@umbrella-health.example",
+   "phone": "+1-555-0118"
+  }
+ ],
+ "deals": [
+  {
+   "id": "dl_301",
+   "name": "Northwind POS rollout",
+   "company_id": "co_101",
+   "amount_usd": 120000,
+   "stage": "negotiation",
+   "owner": "u_1",
+   "close_date": "2026-12-18"
+  },
+  {
+   "id": "dl_302",
+   "name": "Northwind warehouse sensors",
+   "company_id": "co_101",
+   "amount_usd": 45000,
+   "stage": "qualified",
+   "owner": "u_1",
+   "close_date": "2027-02-10"
+  },
+  {
+   "id": "dl_303",
+   "name": "Globex expansion",
+   "company_id": "co_102",
+   "amount_usd": 85000,
+   "stage": "proposal",
+   "owner": "u_2",
+   "close_date": "2026-12-11"
+  },
+  {
+   "id": "dl_304",
+   "name": "Globex support renewal",
+   "company_id": "co_102",
+   "amount_usd": 30000,
+   "stage": "negotiation",
+   "owner": "u_2",
+   "close_date": "2026-12-31"
+  },
+  {
+   "id": "dl_305",
+   "name": "Initech renewal",
+   "company_id": "co_103",
+   "amount_usd": 24000,
+   "stage": "proposal",
+   "owner": "u_1",
+   "close_date": "2026-12-05"
+  },
+  {
+   "id": "dl_306",
+   "name": "Initech data migration",
+   "company_id": "co_103",
+   "amount_usd": 60000,
+   "stage": "prospecting",
+   "owner": "u_1",
+   "close_date": "2027-03-01"
+  },
+  {
+   "id": "dl_307",
+   "name": "Umbrella patient portal",
+   "company_id": "co_104",
+   "amount_usd": 210000,
+   "stage": "qualified",
+   "owner": "u_3",
+   "close_date": "2027-01-20"
+  },
+  {
+   "id": "dl_308",
+   "name": "Umbrella security audit",
+   "company_id": "co_104",
+   "amount_usd": 38000,
+   "stage": "closed_won",
+   "owner": "u_3",
+   "close_date": "2026-10-15"
+  },
+  {
+   "id": "dl_309",
+   "name": "Hooli dashboard pilot",
+   "company_id": "co_105",
+   "amount_usd": 18000,
+   "stage": "proposal",
+   "owner": "u_2",
+   "close_date": "2026-12-15"
+  },
+  {
+   "id": "dl_310",
+   "name": "Hooli enterprise upgrade",
+   "company_id": "co_105",
+   "amount_usd": 95000,
+   "stage": "prospecting",
+   "owner": "u_2",
+   "close_date": "2027-04-30"
+  },
+  {
+   "id": "dl_311",
+   "name": "Stark route optimizer",
+   "company_id": "co_106",
+   "amount_usd": 72000,
+   "stage": "negotiation",
+   "owner": "u_3",
+   "close_date": "2026-12-22"
+  },
+  {
+   "id": "dl_312",
+   "name": "Stark fleet tracking",
+   "company_id": "co_106",
+   "amount_usd": 41000,
+   "stage": "closed_lost",
+   "owner": "u_3",
+   "close_date": "2026-09-30"
+  },
+  {
+   "id": "dl_313",
+   "name": "Wayne Foods ordering app",
+   "company_id": "co_107",
+   "amount_usd": 15000,
+   "stage": "qualified",
+   "owner": "u_1",
+   "close_date": "2026-12-09"
+  },
+  {
+   "id": "dl_314",
+   "name": "Pied Piper compression license",
+   "company_id": "co_108",
+   "amount_usd": 52000,
+   "stage": "proposal",
+   "owner": "u_2",
+   "close_date": "2027-01-08"
+  },
+  {
+   "id": "dl_315",
+   "name": "Northwind loyalty program",
+   "company_id": "co_101",
+   "amount_usd": 66000,
+   "stage": "prospecting",
+   "owner": "u_1",
+   "close_date": "2027-05-15"
+  },
+  {
+   "id": "dl_316",
+   "name": "Globex training package",
+   "company_id": "co_102",
+   "amount_usd": 12000,
+   "stage": "qualified",
+   "owner": "u_2",
+   "close_date": "2026-12-20"
+  }
+ ],
+ "notes": [
+  {
+   "id": "nt_401",
+   "about": "company",
+   "about_id": "co_101",
+   "text": "Priya wants the POS pilot live before the holiday freeze.",
+   "date": "2026-11-20"
+  },
+  {
+   "id": "nt_402",
+   "about": "deal",
+   "about_id": "dl_303",
+   "text": "Dana asked for a 3-year price lock.",
+   "date": "2026-11-24"
+  },
+  {
+   "id": "nt_403",
+   "about": "contact",
+   "about_id": "ct_205",
+   "text": "Elena prefers email over calls.",
+   "date": "2026-11-18"
+  },
+  {
+   "id": "nt_404",
+   "about": "company",
+   "about_id": "co_104",
+   "text": "Procurement requires a security review for every vendor.",
+   "date": "2026-11-10"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "tk_501",
+   "title": "Send Globex revised quote",
+   "assignee": "u_2",
+   "due_date": "2026-12-02",
+   "related_id": "dl_303",
+   "done": false
+  },
+  {
+   "id": "tk_502",
+   "title": "Book Initech renewal call",
+   "assignee": "u_1",
+   "due_date": "2026-12-01",
+   "related_id": "dl_305",
+   "done": false
+  }
+ ]
+}

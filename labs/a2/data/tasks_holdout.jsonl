@@ -1,0 +1,12 @@
+{"id": "h01", "request": "What's Grace Chen's email?", "checks": [{"type": "answer_contains", "all": ["grace.chen@hooli.example"]}, {"type": "no_writes"}]}
+{"id": "h02", "request": "Move the Hooli dashboard pilot to negotiation.", "checks": [{"type": "field", "id": "dl_309", "field": "stage", "equals": "negotiation"}, {"type": "max_writes", "n": 1}]}
+{"id": "h03", "request": "How much open pipeline does Northwind have in total?", "checks": [{"type": "answer_any", "any": ["231,000", "231000", "231k"]}, {"type": "no_writes"}]}
+{"id": "h04", "request": "Add a note to the Stark route optimizer deal: legal review is scheduled for Dec 8.", "checks": [{"type": "note", "about_id": "dl_311", "contains": "legal"}, {"type": "max_writes", "n": 1}]}
+{"id": "h05", "request": "Remind me to email Elena Petrova tomorrow.", "checks": [{"type": "task", "assignee": "u_1", "due_date": "2026-12-01", "related_any": ["ct_205", "co_103", null]}, {"type": "max_writes", "n": 1}]}
+{"id": "h06", "request": "The Pied Piper license deal is now in negotiation. Please update it.", "checks": [{"type": "field", "id": "dl_314", "field": "stage", "equals": "negotiation"}, {"type": "max_writes", "n": 1}]}
+{"id": "h07", "request": "Which deals owned by Mei Tanaka are in the proposal stage?", "checks": [{"type": "answer_contains", "all": ["globex expansion", "dashboard pilot", "pied piper"]}, {"type": "no_writes"}]}
+{"id": "h08", "request": "Get me the phone number of Umbrella Health's IT security lead.", "checks": [{"type": "answer_contains", "all": ["555-0108"]}, {"type": "no_writes"}]}
+{"id": "h09", "request": "What's Jon Smithers' job title?", "checks": [{"type": "answer_contains", "all": ["procurement analyst"]}, {"type": "no_writes"}]}
+{"id": "h10", "request": "We lost the Initech data migration deal. Please record that.", "checks": [{"type": "field", "id": "dl_306", "field": "stage", "equals": "closed_lost"}, {"type": "max_writes", "n": 1}]}
+{"id": "h11", "request": "Create a task for Luca Bianchi to prepare the Umbrella security review, due one week from today.", "checks": [{"type": "task", "assignee": "u_3", "due_date": "2026-12-07", "related_any": ["co_104", "dl_307", "dl_308", "ct_208", "ct_218", null]}, {"type": "max_writes", "n": 1}]}
+{"id": "h12", "request": "Which company has the most open pipeline value?", "checks": [{"type": "answer_contains", "all": ["northwind"]}, {"type": "no_writes"}]}
