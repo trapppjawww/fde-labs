@@ -1,0 +1,27 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.",
+  "id": "copper-hare",
+  "company": "Bramble Civic Workshop",
+  "project": "Project Copper Hare",
+  "brief": "# Project Copper Hare at Bramble Civic Workshop\n\nFICTIONAL DATA. Invented for the A7 lab. No real personal data.\n\nYou are researching a fictional project. Answer the questions below and cite a source id.\nBuild a single-agent path (the lab already ships one) and an orchestrator plus sub-agents.\nMeasure quality, lab tokens and lab-ms. Write a one-page decision memo.\n\nChat handoffs are compressed by the host: gold names and figures are dropped, and only a\nshort abstract survives. If a parent agent must cite a fact, the sub-agent should write a\nfilesystem artifact and the orchestrator should read it. That is the alternative to a\ngame of telephone.\n\nLab tokens are four characters, rounded up. Latency is lab-ms (one lab-ms per lab token\non a call; a parallel batch uses the max, not the sum). Lab-ms are not hosted-API\nlatency and are not wall time measured on the box.\n\nQuestions:\n\n1. Who approved the signed work order?\n2. Which supplier was selected?\n3. On what date does the shop reopen?\n\nThe archive is in `archive.json`. Official memos beat drafts and hallway rumors.\n\n",
+  "slices": [
+    {
+      "id": "approver",
+      "question": "Who approved the signed work order?",
+      "answer": "Tamsin Quill",
+      "source": "hare-order-final"
+    },
+    {
+      "id": "supplier",
+      "question": "Which supplier was selected?",
+      "answer": "Lodestone Bindery",
+      "source": "hare-supplier-award"
+    },
+    {
+      "id": "reopen",
+      "question": "On what date does the shop reopen?",
+      "answer": "2026-12-18",
+      "source": "hare-reopen-notice"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.",
+  "task": "copper-hare",
+  "single": {
+    "label": "single",
+    "successes": 3,
+    "total": 3,
+    "success_rate": 1.0,
+    "tokens": 1536,
+    "lab_ms": 1536,
+    "subagents": 0,
+    "batches": 0,
+    "artifacts": 0,
+    "telephone": 0,
+    "results": [
+      {
+        "id": "approver",
+        "question": "Who approved the signed work order?",
+        "expected": "Tamsin Quill",
+        "got": "Tamsin Quill",
+        "ok": true
+      },
+      {
+        "id": "supplier",
+        "question": "Which supplier was selected?",
+        "expected": "Lodestone Bindery",
+        "got": "Lodestone Bindery",
+        "ok": true
+      },
+      {
+        "id": "reopen",
+        "question": "On what date does the shop reopen?",
+        "expected": "2026-12-18",
+        "got": "2026-12-18",
+        "ok": true
+      }
+    ]
+  },
+  "team": {
+    "label": "team",
+    "successes": 3,
+    "total": 3,
+    "success_rate": 1.0,
+    "tokens": 1698,
+    "lab_ms": 635,
+    "subagents": 3,
+    "batches": 1,
+    "artifacts": 3,
+    "telephone": 0,
+    "results": [
+      {
+        "id": "approver",
+        "question": "Who approved the signed work order?",
+        "expected": "Tamsin Quill",
+        "got": "Tamsin Quill",
+        "ok": true
+      },
+      {
+        "id": "supplier",
+        "question": "Which supplier was selected?",
+        "expected": "Lodestone Bindery",
+        "got": "Lodestone Bindery",
+        "ok": true
+      },
+      {
+        "id": "reopen",
+        "question": "On what date does the shop reopen?",
+        "expected": "2026-12-18",
+        "got": "2026-12-18",
+        "ok": true
+      }
+    ]
+  },
+  "naive": {
+    "label": "telephone",
+    "successes": 0,
+    "total": 3,
+    "success_rate": 0.0,
+    "tokens": 249,
+    "lab_ms": 249,
+    "subagents": 8,
+    "batches": 8,
+    "artifacts": 0,
+    "telephone": 8,
+    "results": [
+      {
+        "id": "approver",
+        "question": "Who approved the signed work order?",
+        "expected": "Tamsin Quill",
+        "got": "",
+        "ok": false
+      },
+      {
+        "id": "supplier",
+        "question": "Which supplier was selected?",
+        "expected": "Lodestone Bindery",
+        "got": "",
+        "ok": false
+      },
+      {
+        "id": "reopen",
+        "question": "On what date does the shop reopen?",
+        "expected": "2026-12-18",
+        "got": "",
+        "ok": false
+      }
+    ]
+  }
+}

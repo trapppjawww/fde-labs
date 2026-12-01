@@ -37,6 +37,7 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [e3](labs/e3) | E3 Working inside customer constraints (fictional plant only) | `e3-v1` | ready |
 | [a4](labs/a4) | A4 Context engineering (fictional archive only) | `a4-v1` | ready |
 | [a6](labs/a6) | A6 Memory, state and durability (fictional desk only) | `a6-v1` | ready |
+| [a7](labs/a7) | A7 Multi-agent systems (fictional research only) | `a7-v1` | ready |
 | f1–f4 | Field craft (parallel) | – | format TBD |
 
 ## Run a lab locally

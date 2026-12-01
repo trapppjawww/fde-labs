@@ -1,0 +1,53 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.",
+  "docs": [
+    {
+      "id": "fen-order-draft",
+      "title": "Work order draft (do not use for sign-off)",
+      "teaser": "A working draft. Not the signed approval.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nProject Glass Fen draft, prepared by Ionie Brack (ionie.brack@red-kettle-foundry.example, +1-555-010-0410). This draft is not signed."
+    },
+    {
+      "id": "fen-order-final",
+      "title": "Signed work order (approval)",
+      "teaser": "The signed work order. Open the body for the approver.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nProject Glass Fen signed work order. Approved by Corin Vale, foundry lead (corin.vale@red-kettle-foundry.example, +1-555-010-0411)."
+    },
+    {
+      "id": "fen-order-faq",
+      "title": "Work order process FAQ",
+      "teaser": "Generic process notes. Long on purpose.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nFoundry process FAQ. It does not name an approver, a supplier, or a reopen date. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. "
+    },
+    {
+      "id": "fen-supplier-award",
+      "title": "Supplier award (selected)",
+      "teaser": "The supplier award memo. Open the body for the selected shop.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nThe selected supplier for Project Glass Fen is Ashwhisk Kilns. Contact: bids@ashwhisk-kilns.example, +1-555-010-0414."
+    },
+    {
+      "id": "fen-supplier-gossip",
+      "title": "Supplier hallway notes",
+      "teaser": "Hallway notes. Not an award.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nA rumor that Nettleforge would win the bid. This is not a selection."
+    },
+    {
+      "id": "fen-reopen-notice",
+      "title": "Shop reopen notice",
+      "teaser": "A reopen notice. Open the body for the date.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nThe shop was closed for a flue repair. The shop reopens on 2026-11-27."
+    },
+    {
+      "id": "fen-weekly-1",
+      "title": "Weekly notes, week 36",
+      "teaser": "Routine weekly notes. No decision in the teaser.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nSand delivery late. No work-order or supplier decision here."
+    },
+    {
+      "id": "kettle-directory",
+      "title": "Foundry directory",
+      "teaser": "Staff list for the foundry. Details live in the body.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nIonie Brack, planner, ionie.brack@red-kettle-foundry.example, +1-555-010-0410. A desk list, not a record of who approved a work order."
+    }
+  ]
+}

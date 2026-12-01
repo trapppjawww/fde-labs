@@ -1,0 +1,109 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.",
+  "task": "glass-fen",
+  "single": {
+    "label": "single",
+    "successes": 3,
+    "total": 3,
+    "success_rate": 1.0,
+    "tokens": 1520,
+    "lab_ms": 1520,
+    "subagents": 0,
+    "batches": 0,
+    "artifacts": 0,
+    "telephone": 0,
+    "results": [
+      {
+        "id": "approver",
+        "question": "Who approved the signed work order?",
+        "expected": "Corin Vale",
+        "got": "Corin Vale",
+        "ok": true
+      },
+      {
+        "id": "supplier",
+        "question": "Which supplier was selected?",
+        "expected": "Ashwhisk Kilns",
+        "got": "Ashwhisk Kilns",
+        "ok": true
+      },
+      {
+        "id": "reopen",
+        "question": "On what date does the shop reopen?",
+        "expected": "2026-11-27",
+        "got": "2026-11-27",
+        "ok": true
+      }
+    ]
+  },
+  "team": {
+    "label": "team",
+    "successes": 3,
+    "total": 3,
+    "success_rate": 1.0,
+    "tokens": 1680,
+    "lab_ms": 631,
+    "subagents": 3,
+    "batches": 1,
+    "artifacts": 3,
+    "telephone": 0,
+    "results": [
+      {
+        "id": "approver",
+        "question": "Who approved the signed work order?",
+        "expected": "Corin Vale",
+        "got": "Corin Vale",
+        "ok": true
+      },
+      {
+        "id": "supplier",
+        "question": "Which supplier was selected?",
+        "expected": "Ashwhisk Kilns",
+        "got": "Ashwhisk Kilns",
+        "ok": true
+      },
+      {
+        "id": "reopen",
+        "question": "On what date does the shop reopen?",
+        "expected": "2026-11-27",
+        "got": "2026-11-27",
+        "ok": true
+      }
+    ]
+  },
+  "naive": {
+    "label": "telephone",
+    "successes": 0,
+    "total": 3,
+    "success_rate": 0.0,
+    "tokens": 244,
+    "lab_ms": 244,
+    "subagents": 8,
+    "batches": 8,
+    "artifacts": 0,
+    "telephone": 8,
+    "results": [
+      {
+        "id": "approver",
+        "question": "Who approved the signed work order?",
+        "expected": "Corin Vale",
+        "got": "",
+        "ok": false
+      },
+      {
+        "id": "supplier",
+        "question": "Which supplier was selected?",
+        "expected": "Ashwhisk Kilns",
+        "got": "",
+        "ok": false
+      },
+      {
+        "id": "reopen",
+        "question": "On what date does the shop reopen?",
+        "expected": "2026-11-27",
+        "got": "",
+        "ok": false
+      }
+    ]
+  }
+}

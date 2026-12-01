@@ -1,0 +1,16 @@
+{
+  "id": "a7",
+  "title": "Multi-agent systems: single agent vs orchestrator plus sub-agents, measured",
+  "modules": [
+    "A7"
+  ],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: Python 3.13; deterministic stub and lab clock (1 lab-ms per lab token; parallel batches use max, not sum). Practice (Project Copper Hare): team 3/3 in 1698 lab tokens, 635 lab-ms; official single agent 3/3 in 1536 lab tokens, 1536 lab-ms (1.11× tokens, lower lab-ms); naive telephone fan-out 0/3 in 249 lab tokens. Sealed holdout (Project Glass Fen): team 3/3 in 1680, 631 lab-ms; single 3/3 in 1520, 1520 lab-ms; naive 0/3 in 244. Starter: serial telephone, JSON report. Optional report-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified locally (CI pending).",
+  "python": ">=3.10",
+  "cost": {
+    "recorded": "$0",
+    "local": "$0",
+    "live_estimate": "the graded path is a deterministic stub and lab clock, $0. The optional report-reading agent is two short calls; well under $0.01 on a small hosted model."
+  }
+}

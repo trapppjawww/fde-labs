@@ -1,0 +1,53 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.",
+  "docs": [
+    {
+      "id": "hare-order-draft",
+      "title": "Work order draft (do not use for sign-off)",
+      "teaser": "A working draft. Not the signed approval.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nProject Copper Hare draft work order, prepared by Rowan Pelt (rowan.pelt@bramble-civic.example, +1-555-010-0310). This draft is not signed."
+    },
+    {
+      "id": "hare-order-final",
+      "title": "Signed work order (approval)",
+      "teaser": "The signed work order. Open the body for the approver.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nProject Copper Hare signed work order. Approved by Tamsin Quill, workshop lead (tamsin.quill@bramble-civic.example, +1-555-010-0311)."
+    },
+    {
+      "id": "hare-order-faq",
+      "title": "Work order process FAQ",
+      "teaser": "Generic process notes. Long on purpose.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nHow a work order moves from draft to sign-off. This FAQ does not name an approver, a supplier, or a reopen date. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. Padding. "
+    },
+    {
+      "id": "hare-supplier-award",
+      "title": "Supplier award (selected)",
+      "teaser": "The supplier award memo. Open the body for the selected shop.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nThe selected supplier for Project Copper Hare is Lodestone Bindery. Contact: bids@lodestone-bindery.example, +1-555-010-0314."
+    },
+    {
+      "id": "hare-supplier-gossip",
+      "title": "Supplier hallway notes",
+      "teaser": "Hallway notes. Not an award.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nA rumor that Peck & Twill would win the bid. This is not a selection."
+    },
+    {
+      "id": "hare-reopen-notice",
+      "title": "Shop reopen notice",
+      "teaser": "A reopen notice. Open the body for the date.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nThe shop was closed for a press repair. The shop reopens on 2026-12-18."
+    },
+    {
+      "id": "hare-weekly-1",
+      "title": "Weekly notes, week 41",
+      "teaser": "Routine weekly notes. No decision in the teaser.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nCafeteria closed Monday. Press oil delivered. No work-order or supplier decision here."
+    },
+    {
+      "id": "bramble-directory",
+      "title": "Workshop directory",
+      "teaser": "Staff list for the workshop. Details live in the body.",
+      "body": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nRowan Pelt, planner, rowan.pelt@bramble-civic.example, +1-555-010-0310. A desk list, not a record of who approved a work order."
+    }
+  ]
+}
