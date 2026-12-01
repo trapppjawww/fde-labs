@@ -32,6 +32,7 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [d3](labs/d3) | D3 Deployment architecture (+ L.10 deploy a demo) | `d3-v1` | ready |
 | [a3](labs/a3) | A3 Model Context Protocol (MCP) | `a3-v1` | ready |
 | [c5](labs/c5) | C5 Eval-driven development and CI (+ L.11) | `c5-v1` | ready |
+| [d4](labs/d4) | D4 Cost and latency engineering | `d4-v1` | ready |
 | f1–f4 | Field craft (parallel) | – | format TBD |
 
 ## Run a lab locally

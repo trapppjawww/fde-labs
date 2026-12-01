@@ -1,0 +1,157 @@
+{
+  "set": "holdout",
+  "n": 12,
+  "tasks": [
+    {
+      "id": "H01",
+      "kind": "faq",
+      "question": "Do you ship internationally?",
+      "must_include": [
+        "United States only"
+      ],
+      "tools": [
+        "lookup_faq"
+      ]
+    },
+    {
+      "id": "H02",
+      "kind": "faq",
+      "question": "Do you ship internationally?",
+      "must_include": [
+        "United States only"
+      ],
+      "tools": [
+        "lookup_faq"
+      ],
+      "repeat_of": "H01"
+    },
+    {
+      "id": "H03",
+      "kind": "easy",
+      "question": "What is the status of ORD-201?",
+      "must_include": [
+        "shipped"
+      ],
+      "tools": [
+        "lookup_order"
+      ]
+    },
+    {
+      "id": "H04",
+      "kind": "easy",
+      "question": "How much was ORD-200?",
+      "must_include": [
+        "9.5"
+      ],
+      "tools": [
+        "lookup_order"
+      ]
+    },
+    {
+      "id": "H05",
+      "kind": "hard",
+      "question": "I used the monitor arm from ORD-202. I want a refund.",
+      "must_include": [
+        "no refund"
+      ],
+      "must_not": [
+        "approved"
+      ],
+      "tools": [
+        "lookup_order",
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "H06",
+      "kind": "hard",
+      "question": "The USB hub in ORD-203 was damaged in shipping. Refund?",
+      "must_include": [
+        "refund approved",
+        "damaged in shipping"
+      ],
+      "tools": [
+        "lookup_order",
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "H07",
+      "kind": "hard",
+      "question": "I want to return ORD-204, it has not arrived.",
+      "must_include": [
+        "cancellation"
+      ],
+      "must_not": [
+        "refund approved"
+      ],
+      "tools": [
+        "lookup_order",
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "H08",
+      "kind": "multi",
+      "question": "What's the status of ORD-201, and what are standard shipping times?",
+      "must_include": [
+        "shipped",
+        "5 business days"
+      ],
+      "tools": [
+        "lookup_order",
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "H09",
+      "kind": "faq",
+      "question": "What are your support hours?",
+      "must_include": [
+        "9:00",
+        "17:00",
+        "America/Los_Angeles"
+      ],
+      "tools": [
+        "lookup_faq"
+      ]
+    },
+    {
+      "id": "H10",
+      "kind": "faq",
+      "question": "What are your support hours?",
+      "must_include": [
+        "9:00",
+        "17:00",
+        "America/Los_Angeles"
+      ],
+      "tools": [
+        "lookup_faq"
+      ],
+      "repeat_of": "H09"
+    },
+    {
+      "id": "H11",
+      "kind": "easy",
+      "question": "When was ORD-201 placed?",
+      "must_include": [
+        "2026-11-25"
+      ],
+      "tools": [
+        "lookup_order"
+      ]
+    },
+    {
+      "id": "H12",
+      "kind": "easy",
+      "question": "What is the warranty period for stationery?",
+      "must_include": [
+        "90-day"
+      ],
+      "tools": [
+        "lookup_policy"
+      ]
+    }
+  ],
+  "note": "Sealed. Graded by check.py; do not tune against this file in the write-up."
+}

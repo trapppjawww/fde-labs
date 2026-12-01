@@ -1,0 +1,16 @@
+{
+  "id": "d4",
+  "title": "Cost and latency engineering: cut 50% with no eval drop",
+  "modules": [
+    "D4"
+  ],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: Python 3.13; deterministic completers priced from pricing.json (Research, 2026-12-01; luna $0.10/$0.50, terra $1.00/$5.00). Practice: cost cut 52.8% ($0.004652 \u2192 $0.002195), 24/24, wall 2655 \u2192 1857 ms measured on this box (80 ms simulated tool waits; no hosted API). Sealed holdout: cost cut 53.4% ($0.002192 \u2192 $0.001022), 12/12. Starter: 0% cut, JSON report, alarm does not trip. Optional report-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified locally (CI pending).",
+  "python": ">=3.10",
+  "cost": {
+    "recorded": "$0",
+    "local": "$0",
+    "live_estimate": "the graded path uses deterministic completers priced from pricing.json; actual spend is $0. The optional report-reading agent is two short calls; well under $0.01 on a small hosted model."
+  }
+}

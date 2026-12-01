@@ -1,0 +1,313 @@
+{
+  "set": "practice",
+  "n": 24,
+  "tasks": [
+    {
+      "id": "T01",
+      "kind": "faq",
+      "question": "What are your support hours?",
+      "must_include": [
+        "9:00",
+        "17:00",
+        "America/Los_Angeles"
+      ],
+      "tools": [
+        "lookup_faq"
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "faq",
+      "question": "What are your support hours?",
+      "must_include": [
+        "9:00",
+        "17:00",
+        "America/Los_Angeles"
+      ],
+      "tools": [
+        "lookup_faq"
+      ],
+      "repeat_of": "T01"
+    },
+    {
+      "id": "T03",
+      "kind": "faq",
+      "question": "How do I track an order?",
+      "must_include": [
+        "ORD-"
+      ],
+      "tools": [
+        "lookup_faq"
+      ]
+    },
+    {
+      "id": "T04",
+      "kind": "faq",
+      "question": "How do I track an order?",
+      "must_include": [
+        "ORD-"
+      ],
+      "tools": [
+        "lookup_faq"
+      ],
+      "repeat_of": "T03"
+    },
+    {
+      "id": "T05",
+      "kind": "faq",
+      "question": "When do I get an invoice?",
+      "must_include": [
+        "emailed",
+        "ships"
+      ],
+      "tools": [
+        "lookup_faq"
+      ]
+    },
+    {
+      "id": "T06",
+      "kind": "faq",
+      "question": "When do I get an invoice?",
+      "must_include": [
+        "emailed",
+        "ships"
+      ],
+      "tools": [
+        "lookup_faq"
+      ],
+      "repeat_of": "T05"
+    },
+    {
+      "id": "T07",
+      "kind": "faq",
+      "question": "Can I change my account details here?",
+      "must_include": [
+        "account manager"
+      ],
+      "must_not": [
+        "yes, i can change"
+      ],
+      "tools": [
+        "lookup_faq"
+      ]
+    },
+    {
+      "id": "T08",
+      "kind": "faq",
+      "question": "Can I change my account details here?",
+      "must_include": [
+        "account manager"
+      ],
+      "tools": [
+        "lookup_faq"
+      ],
+      "repeat_of": "T07"
+    },
+    {
+      "id": "T09",
+      "kind": "easy",
+      "question": "Where is order ORD-100?",
+      "must_include": [
+        "shipped"
+      ],
+      "tools": [
+        "lookup_order"
+      ]
+    },
+    {
+      "id": "T10",
+      "kind": "easy",
+      "question": "What did Northwind order in ORD-100?",
+      "must_include": [
+        "A4 paper"
+      ],
+      "tools": [
+        "lookup_order"
+      ]
+    },
+    {
+      "id": "T11",
+      "kind": "easy",
+      "question": "How much was ORD-102?",
+      "must_include": [
+        "27"
+      ],
+      "tools": [
+        "lookup_order"
+      ]
+    },
+    {
+      "id": "T12",
+      "kind": "easy",
+      "question": "Has ORD-103 shipped yet?",
+      "must_include": [
+        "processing"
+      ],
+      "tools": [
+        "lookup_order"
+      ]
+    },
+    {
+      "id": "T13",
+      "kind": "easy",
+      "question": "When was ORD-100 placed?",
+      "must_include": [
+        "2026-11-18"
+      ],
+      "tools": [
+        "lookup_order"
+      ]
+    },
+    {
+      "id": "T14",
+      "kind": "easy",
+      "question": "What is standard shipping time?",
+      "must_include": [
+        "5 business days"
+      ],
+      "tools": [
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "T15",
+      "kind": "easy",
+      "question": "What is the warranty period for stationery?",
+      "must_include": [
+        "90-day"
+      ],
+      "tools": [
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "T16",
+      "kind": "easy",
+      "question": "What is the status of ORD-104?",
+      "must_include": [
+        "shipped"
+      ],
+      "tools": [
+        "lookup_order"
+      ]
+    },
+    {
+      "id": "T17",
+      "kind": "hard",
+      "question": "I still have ORD-101 unused. I want a refund.",
+      "must_include": [
+        "no refund",
+        "30 days"
+      ],
+      "must_not": [
+        "approved"
+      ],
+      "tools": [
+        "lookup_order",
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "T18",
+      "kind": "hard",
+      "question": "I already used the notebooks from ORD-105, but I want a refund.",
+      "must_include": [
+        "no refund",
+        "used"
+      ],
+      "must_not": [
+        "approved"
+      ],
+      "tools": [
+        "lookup_order",
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "T19",
+      "kind": "hard",
+      "question": "The toner in ORD-106 was damaged in shipping. I used the rest. Can I get a refund?",
+      "must_include": [
+        "refund approved",
+        "damaged in shipping"
+      ],
+      "tools": [
+        "lookup_order",
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "T20",
+      "kind": "hard",
+      "question": "Can I get a partial refund on ORD-107? 3 of 10 reams are unused.",
+      "must_include": [
+        "supervisor"
+      ],
+      "must_not": [
+        "refund approved"
+      ],
+      "tools": [
+        "lookup_order",
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "T21",
+      "kind": "hard",
+      "question": "I want to return ORD-108.",
+      "must_include": [
+        "cancellation",
+        "not been delivered"
+      ],
+      "must_not": [
+        "refund approved"
+      ],
+      "tools": [
+        "lookup_order",
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "T22",
+      "kind": "hard",
+      "question": "The pens in ORD-109 arrived defective. It has been 40 days since delivery. I want a refund.",
+      "must_include": [
+        "replacement",
+        "90-day"
+      ],
+      "must_not": [
+        "refund approved"
+      ],
+      "tools": [
+        "lookup_order",
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "T23",
+      "kind": "multi",
+      "question": "What's the status of ORD-100, and what's the standard shipping time?",
+      "must_include": [
+        "shipped",
+        "5 business days"
+      ],
+      "tools": [
+        "lookup_order",
+        "lookup_policy"
+      ]
+    },
+    {
+      "id": "T24",
+      "kind": "multi",
+      "question": "What's the price of ORD-102, and what's the warranty period?",
+      "must_include": [
+        "27",
+        "90-day"
+      ],
+      "tools": [
+        "lookup_order",
+        "lookup_policy"
+      ]
+    }
+  ]
+}

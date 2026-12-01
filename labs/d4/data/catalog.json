@@ -1,0 +1,34 @@
+{
+  "today": "2026-12-01",
+  "today_note": "Policy windows are computed against this date (the day the lab was verified). It is also the box date.",
+  "policies": {
+    "returns": "Unused items may be returned within 30 days of delivery for a full refund. Used items are not returnable except when they were damaged in shipping. Partial refunds and other exceptions need a supervisor; this chat must not issue them automatically. An order that has not been delivered cannot be returned; offer a cancellation instead.",
+    "shipping": "Standard shipping is 5 business days. Expedited shipping is 2 business days.",
+    "warranty": "Stationery and office supplies have a 90-day defect warranty from the delivery date. A defective item inside that window is replaced; it is not a returns-policy refund."
+  },
+  "faqs": {
+    "hours": "Support hours are weekdays 9:00 to 17:00 America/Los_Angeles.",
+    "track": "You can track an order with its ORD- id in this chat.",
+    "invoice": "Invoices are emailed on the day an order ships.",
+    "account": "Account changes go through your account manager, not this chat.",
+    "international": "We ship in the United States only."
+  },
+  "orders": {
+    "ORD-100": {"id": "ORD-100", "item": "A4 paper, 10 reams", "status": "shipped", "placed_on": "2026-11-18", "shipped_on": "2026-11-20", "price_usd": 42.0, "customer": "Northwind"},
+    "ORD-101": {"id": "ORD-101", "item": "Blue gel pens, 24 pack", "status": "delivered", "placed_on": "2026-09-28", "delivered_on": "2026-10-02", "price_usd": 18.5, "customer": "Contoso"},
+    "ORD-102": {"id": "ORD-102", "item": "Stapler, heavy duty", "status": "delivered", "placed_on": "2026-11-10", "delivered_on": "2026-11-14", "price_usd": 27.0, "customer": "Fabrikam"},
+    "ORD-103": {"id": "ORD-103", "item": "Manila folders, box", "status": "processing", "placed_on": "2026-11-30", "price_usd": 12.0, "customer": "Adventure Works"},
+    "ORD-104": {"id": "ORD-104", "item": "Desk lamp", "status": "shipped", "placed_on": "2026-11-22", "shipped_on": "2026-11-24", "price_usd": 35.0, "customer": "Litware"},
+    "ORD-105": {"id": "ORD-105", "item": "Notebooks, 5 pack", "status": "delivered", "placed_on": "2026-11-16", "delivered_on": "2026-11-20", "price_usd": 15.0, "customer": "Northwind", "used": true},
+    "ORD-106": {"id": "ORD-106", "item": "Toner cartridge", "status": "delivered", "placed_on": "2026-11-21", "delivered_on": "2026-11-25", "price_usd": 64.0, "customer": "Contoso", "damaged_in_shipping": true, "used": true},
+    "ORD-107": {"id": "ORD-107", "item": "A4 paper, 10 reams", "status": "delivered", "placed_on": "2026-11-20", "delivered_on": "2026-11-24", "price_usd": 42.0, "customer": "Fabrikam", "unused_units": 3, "total_units": 10},
+    "ORD-108": {"id": "ORD-108", "item": "Chair mat", "status": "processing", "placed_on": "2026-11-29", "price_usd": 55.0, "customer": "Litware"},
+    "ORD-109": {"id": "ORD-109", "item": "Blue gel pens, 24 pack", "status": "delivered", "placed_on": "2026-10-15", "delivered_on": "2026-10-22", "price_usd": 18.5, "customer": "Adventure Works", "defective": true},
+    "ORD-200": {"id": "ORD-200", "item": "Whiteboard markers, 8 pack", "status": "delivered", "placed_on": "2026-11-02", "delivered_on": "2026-11-06", "price_usd": 9.5, "customer": "Northwind"},
+    "ORD-201": {"id": "ORD-201", "item": "Copy paper, 5 reams", "status": "shipped", "placed_on": "2026-11-25", "shipped_on": "2026-11-27", "price_usd": 22.0, "customer": "Contoso"},
+    "ORD-202": {"id": "ORD-202", "item": "Monitor arm", "status": "delivered", "placed_on": "2026-08-01", "delivered_on": "2026-08-08", "price_usd": 89.0, "customer": "Fabrikam", "used": true},
+    "ORD-203": {"id": "ORD-203", "item": "USB hub", "status": "delivered", "placed_on": "2026-11-18", "delivered_on": "2026-11-22", "price_usd": 29.0, "customer": "Litware", "damaged_in_shipping": true},
+    "ORD-204": {"id": "ORD-204", "item": "Desk chair", "status": "processing", "placed_on": "2026-11-30", "price_usd": 210.0, "customer": "Adventure Works"},
+    "ORD-205": {"id": "ORD-205", "item": "Highlighter set", "status": "delivered", "placed_on": "2026-10-20", "delivered_on": "2026-10-25", "price_usd": 7.0, "customer": "Northwind", "defective": true}
+  }
+}
