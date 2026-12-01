@@ -2,6 +2,10 @@
 
 Last verified: 2026-12-01, locally (recorded mode; Python 3.13; gitleaks 8.30.1). GitHub Actions run pending: the CI workflow is not pushed yet.
 
+## Unreleased
+- `.gitleaks.toml`: allow the fixture request-hash `"key"` line (false positive as a generic API key).
+  No change to the lab itself; `lab-0-v2` remains current.
+
 ## lab-0-v2 — 2026-12-01
 - Price table filled from providers' live pricing pages (2026-12-01), incl. long-context tiers; note that hidden reasoning tokens are billed; `LAB_REASONING_EFFORT=low` by default.
 - labkit 1.1: provider-specific spend-stop messages (OpenAI 429 `project_spend_limit_exceeded`, Anthropic 400 own limit / 429 `enforced_spend_limit_reached`, OpenRouter 402/403 by `limit_source`, Gemini 402 / 429 `RESOURCE_EXHAUSTED`); repeated samples and temperature in recordings.

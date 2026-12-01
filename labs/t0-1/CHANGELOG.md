@@ -2,6 +2,10 @@
 
 Last verified: 2026-12-01, locally (recorded mode; Python 3.13). GitHub Actions run pending (CI workflow not pushed yet).
 
+## Unreleased
+- `.gitleaks.toml`: allow the fixture request-hash `"key"` line (false positive as a generic API key).
+  No change to the lab itself; `t0-1-v1` remains current.
+
 ## t0-1-v1 — 2026-12-01
 - Cost model to build (`starter/costs.py`): token estimate, per-call cost with prompt caching, monthly workload cost.
 - Three described workloads + `predict.py` for the predict-within-20% assessment.

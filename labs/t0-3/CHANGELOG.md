@@ -2,6 +2,10 @@
 
 Last verified: 2026-12-01, locally (mock server; Python 3.13). GitHub Actions run pending (CI workflow not pushed yet).
 
+## Unreleased
+- `.gitleaks.toml`: allow the fixture request-hash `"key"` line (false positive as a generic API key).
+  No change to the lab itself; `t0-3-v1` remains current.
+
 ## t0-3-v1 — 2026-12-01
 - Timed (90 min) diagnostic: build `starter/client.py`, a chat client for OpenAI-compatible and Anthropic APIs.
 - 12 graded tests against a local fault-injecting mock server: request shapes, retry on 429/5xx/timeout,

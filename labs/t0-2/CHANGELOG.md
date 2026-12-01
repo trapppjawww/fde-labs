@@ -2,6 +2,11 @@
 
 Last verified: 2026-12-01, locally (recorded mode; Python 3.13). GitHub Actions run pending (CI workflow not pushed yet).
 
+## t0-2-v2 — 2026-12-01
+- Fix: the secret scan flagged the recorded fixtures' `"key"` field (a request hash, not a secret) as a
+  generic API key, so committing a fresh copy of this lab with the pre-commit hook failed. `.gitleaks.toml`
+  now allows exactly that line in `fixtures/*.json`. The leak drill is still caught.
+
 ## t0-2-v1 — 2026-12-01
 - Ticket-triage task: 30 labelled dev cases + 10 held-out cases, strict JSON output contract.
 - `eval.py`: pass / format / category / urgent rates, `--compare` lift, `--failures`.
