@@ -1,6 +1,6 @@
 # lab-0 changelog
 
-Last verified: 2026-12-01 (recorded mode, Python 3.10 + 3.12, gitleaks 8.30.1, GitHub Actions)
+Last verified: 2026-12-01, locally (recorded mode, Python 3.13 on the build box, gitleaks 8.30.1). GitHub Actions run pending: the CI workflow is not pushed yet.
 
 ## lab-0-v1 — 2026-12-01
 - First release: L-min (L.1–L.4) starter.
