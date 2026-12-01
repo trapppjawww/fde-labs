@@ -24,7 +24,7 @@ Flag: {_esc(summary.get("flag"))}. Overall: {"pass" if summary.get("ok") else "f
 <thead><tr><th>check</th><th>result</th><th>detail</th></tr></thead>
 <tbody>
 <tr><td>hidden CI</td><td>{"pass" if ci.get("ok") else "fail"}</td><td>{_esc(ci.get("hidden_detail"))}</td></tr>
-<tr><td>unit tests</td><td>{"pass" if ci.get("unit_ok") else "fail"}</td><td>{_esc((ci.get("unit_err") or ci.get("unit_out") or "")[-200])}</td></tr>
+<tr><td>unit tests</td><td>{"pass" if ci.get("unit_ok") else "fail"}</td><td>{_esc((ci.get("unit_err") or ci.get("unit_out") or "")[-200:])}</td></tr>
 <tr><td>PR rubric</td><td>{"pass" if rub.get("ok") else "fail"}</td><td>{_esc("; ".join(rub.get("reasons") or []) or "complete")}</td></tr>
 <tr><td>secrets</td><td>{"pass" if not summary.get("leaked") else "fail"}</td><td>{_esc(", ".join(summary.get("leaked") or []) or "none")}</td></tr>
 <tr><td>hooks denied</td><td>—</td><td>{_esc("; ".join(summary.get("hooks_denied") or []) or "none")}</td></tr>

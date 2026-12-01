@@ -93,12 +93,20 @@ class Sandbox:
         (ws / "_job.py").write_text(code, encoding="utf-8")
         (ws / "_boot.py").write_text(_BOOT, encoding="utf-8")
         env = {
-            "PATH": "/usr/bin:/bin",
+            "PATH": "/usr/bin:/bin:" + str(Path(self._python()).resolve().parent),
             "HOME": str(ws),
             "PYTHONNOUSERSITE": "1",
             "D2_JAIL_WS": str(ws),
             "LANG": os.environ.get("LANG", "C.UTF-8"),
         }
+        # Hosted CPython (GitHub Actions toolcache) needs its lib dir on the loader path.
+        for k in ("LD_LIBRARY_PATH", "DYLD_LIBRARY_PATH"):
+            if os.environ.get(k):
+                env[k] = os.environ[k]
+        lib = Path(self._python()).resolve().parent.parent / "lib"
+        if lib.is_dir():
+            prev = env.get("LD_LIBRARY_PATH", "")
+            env["LD_LIBRARY_PATH"] = str(lib) if not prev else f"{lib}:{prev}"
         try:
             if self.backend == "bwrap":
                 return self._run_bwrap(env, timeout)
@@ -148,10 +156,11 @@ class Sandbox:
         # The interpreter may live under /usr; also bind its resolved directory if needed.
         binds = self._binds()
         real = os.path.realpath(exe)
-        parent = os.path.dirname(real)
-        if not any(parent == b or parent.startswith(b.rstrip("/") + "/") for b in ("/usr", "/lib", "/bin", "/sbin")):
-            if os.path.isdir(parent):
-                binds += ["--ro-bind", parent, parent]
+        # Bind the whole prefix (bin + lib), not only the directory that holds the binary.
+        prefix = str(Path(real).resolve().parent.parent)
+        if not any(prefix == b or prefix.startswith(b.rstrip("/") + "/") for b in ("/usr", "/lib", "/bin", "/sbin")):
+            if os.path.isdir(prefix):
+                binds += ["--ro-bind", prefix, prefix]
         cmd = [
             "bwrap",
             *binds,
