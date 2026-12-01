@@ -1,0 +1,80 @@
+{
+  "key": "647466da6baffd95",
+  "request": {
+    "system": "You are a CRM assistant. Use the tools to look up accounts and contacts. Answer with the exact names, emails and tiers from the tool results. Do not guess.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is Peter Gibbons' email at Initech?"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_sfouod6x",
+            "name": "crm_get_contact",
+            "arguments": {
+              "contact": "Peter Gibbons",
+              "query": {
+                "tier": "Initech"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_sfouod6x",
+        "name": "crm_get_contact",
+        "content": "Peter Gibbons <peter@initech.example> role=Program manager account=acct_initech"
+      }
+    ],
+    "max_tokens": 160,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "crm_search_accounts",
+        "description": "Search CRM accounts by name, id, owner, tier or region.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "query"
+          ]
+        }
+      },
+      {
+        "name": "crm_get_contact",
+        "description": "Look up one contact by id, name or email.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "contact": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "contact"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "The email of Peter Gibbons at Initech is peter@initech.example. His role is Program Manager and he is associated with the account acct_initech.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 294,
+    "output_tokens": 34,
+    "latency_ms": 1843
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

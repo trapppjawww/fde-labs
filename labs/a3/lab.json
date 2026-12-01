@@ -1,0 +1,10 @@
+{
+  "id": "a3",
+  "title": "MCP: a local CRM server with OAuth, annotations and two hosts",
+  "modules": ["A3"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: recorded mode, Python 3.13; MCP 2026-07-28 subset over Streamable HTTP (JSON) on 127.0.0.1 with a co-located OAuth 2.1 mock; recordings made on Ollama qwen2.5:3b (local, $0)",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "agent step only: 3 questions, a handful of tool calls; well under $0.01 on a small hosted model. The server and OAuth stack never call a model."}
+}

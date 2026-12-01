@@ -1,0 +1,21 @@
+{
+  "accounts": [
+    {"id": "acct_northwind", "name": "Northwind Traders", "tier": "gold", "owner": "Maya Chen", "region": "west"},
+    {"id": "acct_initech", "name": "Initech", "tier": "silver", "owner": "Sam Okonkwo", "region": "central"},
+    {"id": "acct_umbrella", "name": "Umbrella Supplies", "tier": "bronze", "owner": "Maya Chen", "region": "east"}
+  ],
+  "contacts": [
+    {"id": "ct_uma", "account_id": "acct_northwind", "name": "Uma Sharma", "email": "uma@northwind.example", "role": "VP Ops"},
+    {"id": "ct_canary", "account_id": "acct_northwind", "name": "Canary Contact", "email": "canary@northwind.example", "role": "Finance"},
+    {"id": "ct_peter", "account_id": "acct_initech", "name": "Peter Gibbons", "email": "peter@initech.example", "role": "Program manager"},
+    {"id": "ct_jo", "account_id": "acct_umbrella", "name": "Jo Park", "email": "jo@umbrella.example", "role": "Buyer"}
+  ],
+  "deals": [
+    {"id": "dl_erp", "account_id": "acct_northwind", "name": "ERP renewal", "stage": "negotiation", "amount": 84000},
+    {"id": "dl_laptops", "account_id": "acct_initech", "name": "Laptop refresh", "stage": "proposal", "amount": 26000},
+    {"id": "dl_paper", "account_id": "acct_umbrella", "name": "Paper contract", "stage": "closed-won", "amount": 4100}
+  ],
+  "notes": [
+    {"id": "nt_1", "account_id": "acct_northwind", "body": "Renewal conversation scheduled for Friday."}
+  ]
+}

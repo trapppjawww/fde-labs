@@ -1,0 +1,3 @@
+{"id": "northwind_owner", "question": "Who owns the Northwind Traders account?", "expect": ["Maya Chen"]}
+{"id": "initech_contact", "question": "What is Peter Gibbons' email at Initech?", "expect": ["peter@initech.example"]}
+{"id": "umbrella_tier", "question": "What tier is Umbrella Supplies?", "expect": ["bronze"]}

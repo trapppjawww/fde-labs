@@ -1,0 +1,77 @@
+{
+  "key": "82465e519eb476d3",
+  "request": {
+    "system": "You are a CRM assistant. Use the tools to look up accounts and contacts. Answer with the exact names, emails and tiers from the tool results. Do not guess.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who owns the Northwind Traders account?"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_qxgjbgi7",
+            "name": "crm_search_accounts",
+            "arguments": {
+              "query": "Northwind Traders"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_qxgjbgi7",
+        "name": "crm_search_accounts",
+        "content": "acct_northwind Northwind Traders (gold, owner Maya Chen)"
+      }
+    ],
+    "max_tokens": 160,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "crm_search_accounts",
+        "description": "Search CRM accounts by name, id, owner, tier or region.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "query"
+          ]
+        }
+      },
+      {
+        "name": "crm_get_contact",
+        "description": "Look up one contact by id, name or email.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "contact": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "contact"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "The account Northwind Traders is owned by Maya Chen and it has a tier of gold.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 279,
+    "output_tokens": 20,
+    "latency_ms": 1206
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}
