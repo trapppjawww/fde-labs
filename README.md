@@ -42,7 +42,8 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [f2](labs/f2) | F2 Scoping (fictional transcript, ungraded) | — | ready, not CI-graded |
 | [f3](labs/f3) | F3 Writing (fictional project, ungraded) | — | ready, not CI-graded |
 | [f4](labs/f4) | F4 Demos (fictional demo brief, ungraded) | — | ready, not CI-graded |
-| f5–f6 | Field feedback and interviews | – | parked |
+| [f5](labs/f5) | F5 Field feedback (fictional hacks, ungraded) | — | ready, not CI-graded |
+| [f6](labs/f6) | F6 Interview readiness (fictional brief, ungraded) | — | ready, not CI-graded |
 
 ## Run a lab locally
 
