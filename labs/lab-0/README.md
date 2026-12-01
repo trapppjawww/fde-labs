@@ -5,7 +5,7 @@ Pairs with the **L-min** module on the course site (L.1–L.4). About 1–2 hour
 
 | | |
 |---|---|
-| Version | `lab-0-v3` |
+| Version | `lab-0-v4` |
 | Last verified | 2026-12-01, local run; CI pending (see [CHANGELOG.md](CHANGELOG.md)) |
 | Needs | Python 3.10+, git. Optional: gitleaks or pre-commit, Docker/Codespaces, Ollama |
 | Cost | $0 recorded or local; a live call on a small model is well under $0.01 |
@@ -20,9 +20,11 @@ python check.py --ci      # the checks CI runs
 
 ## The L-min steps
 
-1. **L.1 Protect** – get your own copy (fork / template / `scripts/new-from-lab.sh`), turn on the
-   GitHub protections you have, install the hook (`pre-commit install` or
-   `bash scripts/install-hook.sh`), and tick what's on in [SETUP_RECORD.md](SETUP_RECORD.md).
+1. **L.1 Protect** – get your own **public** copy (fork / template / `scripts/new-from-lab.sh`),
+   turn **repo push protection on explicitly** (it is off by default even on public repos), enable
+   Actions if this is a fork, install the gitleaks hook as the second layer (`pre-commit install` or
+   `bash scripts/install-hook.sh`), and tick what's on in [SETUP_RECORD.md](SETUP_RECORD.md). A private
+   copy is an alternative; on GitHub Free the local hook is then your main guard.
 2. **L.2 Leak drill** – `python drill.py plant`, try to commit the file on a throwaway branch (the scan
    should block it), then `python drill.py finish` and follow [RUNBOOK.md](RUNBOOK.md).
 3. **L.3 Route** – pick the $0 route (recorded / Ollama / free tier) **or** create one

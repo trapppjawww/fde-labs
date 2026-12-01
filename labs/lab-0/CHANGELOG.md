@@ -2,6 +2,13 @@
 
 Last verified: 2026-12-01, locally (recorded mode; Python 3.13; gitleaks 8.30.1). GitHub Actions run pending: the CI workflow is not pushed yet.
 
+## v4 — 2026-12-01
+
+- L.1 now leads with a **public** copy as the main path. Repo push protection must be turned on
+  explicitly (it is off by default even on public repos). Forks must enable Actions. gitleaks stays
+  the second layer. A private copy remains an alternative (on GitHub Free, the local hook is then
+  the main guard). SETUP_RECORD and the README match that order.
+
 ## Unreleased
 - `.devcontainer/`: image pinned by digest (`python:1-3.12-bookworm@sha256:7876…ff39`), gitleaks download checked against its published SHA-256, `FDE_DEVCONTAINER=1` and a post-create marker for the L.5 check. No change to the lab.
 - README: version line now matches the current tag.

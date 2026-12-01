@@ -1,10 +1,19 @@
 {
   "id": "lab-0",
   "title": "L-min: protect, drill, first run",
-  "modules": ["L.1", "L.2", "L.3", "L.4"],
-  "version": "3",
+  "modules": [
+    "L.1",
+    "L.2",
+    "L.3",
+    "L.4"
+  ],
+  "version": "4",
   "last_verified": "2026-12-01",
-  "verified_with": "local run: recorded mode, Python 3.13, gitleaks 8.30.1 (GitHub Actions on 3.10 + 3.12 pending)",
+  "verified_with": "local run: recorded mode, Python 3.13, gitleaks 8.30.1 (GitHub Actions on 3.10 + 3.12 pending). lab-0-v4: L.1 leads with a public copy; repo push protection must be enabled explicitly; Actions must be enabled on forks; gitleaks is the second layer.",
   "python": ">=3.10",
-  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "under $0.01 for one call on a small model"}
+  "cost": {
+    "recorded": "$0",
+    "local": "$0",
+    "live_estimate": "under $0.01 for one call on a small model"
+  }
 }

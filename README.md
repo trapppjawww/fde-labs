@@ -15,7 +15,7 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 
 | Lab | Module | Latest tag | Status |
 |---|---|---|---|
-| [lab-0](labs/lab-0) | L-min (L.1–L.4) | `lab-0-v3` | ready |
+| [lab-0](labs/lab-0) | L-min (L.1–L.4) | `lab-0-v4` | ready |
 | [t0-1](labs/t0-1) | 0.1 The LLM as a runtime | `t0-1-v2` | ready |
 | [t0-2](labs/t0-2) | 0.2 From prompting to context | `t0-2-v3` | ready |
 | [t0-3](labs/t0-3) | 0.3 Engineering baseline check | `t0-3-v2` | ready |

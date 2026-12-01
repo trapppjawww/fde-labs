@@ -7,8 +7,8 @@ Recorded on: YYYY-MM-DD
 
 ## L.1 GitHub protections on my copy (tick what is ON)
 
-Public copy: secret scanning runs free; turn push protection ON yourself; branch rules are free.
-Private copy on GitHub Free: none of the repo-level items below are offered; tick the account and local items.
+Recommended: a **public** copy with no secrets in it. Secret scanning runs free; **turn repo push protection ON yourself** (it is off by default even on public repos); enable Actions if this is a fork; install gitleaks as the second layer.
+Private copy on GitHub Free (alternative): none of the repo-level items below are offered; tick the account and local items, and treat gitleaks as your main guard.
 
 - [ ] My copy is public (with no secrets in it)
 - [ ] Secret scanning / Secret Protection enabled (Settings → Advanced Security) — public copies only
