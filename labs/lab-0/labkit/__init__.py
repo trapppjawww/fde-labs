@@ -14,10 +14,13 @@ The labs never send your key anywhere except the provider you chose.
 """
 
 from .adapter import Completion, complete, describe_settings
+from .budget import Budget, BudgetExceeded
 from .config import Settings, load_settings
 from .errors import LabError, ProviderError
 
 __all__ = [
+    "Budget",
+    "BudgetExceeded",
     "Completion",
     "complete",
     "describe_settings",
@@ -27,4 +30,4 @@ __all__ = [
     "ProviderError",
 ]
 
-__version__ = "1.1.0"
+__version__ = "1.2.0"

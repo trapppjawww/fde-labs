@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -15,6 +16,7 @@ from .errors import LabError, ProviderError
 from .pricing import estimate_cost, load_prices
 
 ANTHROPIC_VERSION = "2023-06-01"
+_FIXTURE_LOCK = threading.Lock()  # parallel samples of one request share a fixture file
 
 
 @dataclass
@@ -28,6 +30,7 @@ class Completion:
     cost_usd: float | None
     mode: str  # "live" or "recorded"
     fixture: str | None = None
+    recorded_latency_ms: int | None = None  # recorded mode: how long the original live call took
     raw: dict = field(default_factory=dict, repr=False)
 
     def summary(self) -> dict:
@@ -96,6 +99,8 @@ def _call_openai_style(s: Settings, messages, system, max_tokens, temperature) -
     body = {"model": s.model, "messages": msgs, "max_tokens": max_tokens}
     if temperature is not None:
         body["temperature"] = temperature
+    # TODO(research): parameter shapes are best guesses pending Research: OpenAI/Gemini-compat
+    # `reasoning_effort`, OpenRouter `reasoning: {effort}`; Anthropic effort control not sent yet.
     if s.reasoning_effort and s.provider in ("openai", "gemini"):
         body["reasoning_effort"] = s.reasoning_effort
     elif s.reasoning_effort and s.provider == "openrouter":
@@ -128,24 +133,32 @@ def _call_anthropic(s: Settings, messages, system, max_tokens, temperature) -> t
 
 # ---------------------------------------------------------------- recorded
 
-def fixtures_dir(lab_dir: Path) -> Path:
-    return Path(lab_dir) / "fixtures"
+def fixtures_dir(lab_dir: Path, fixture_set: str = "") -> Path:
+    """fixtures/ by default; fixtures/<set>/ when a lab keeps recordings from several models apart."""
+    base = Path(lab_dir) / "fixtures"
+    return base / fixture_set if fixture_set else base
 
 
-def _load_fixture(lab_dir: Path, key: str) -> dict:
-    path = fixtures_dir(lab_dir) / f"{key}.json"
+def _load_fixture(lab_dir: Path, key: str, fixture_set: str = "") -> dict:
+    path = fixtures_dir(lab_dir, fixture_set) / f"{key}.json"
     if not path.is_file():
         raise LabError(
-            f"No recording for this request (fixture {key}.json not found in {fixtures_dir(lab_dir)}).\n"
+            f"No recording for this request (fixture {key}.json not found in {fixtures_dir(lab_dir, fixture_set)}).\n"
             "  Recorded mode can only replay requests that were recorded. Use the lab's default prompt, "
             "or switch to a live provider (or Ollama) and set LAB_RECORD=1 to record a new fixture."
         )
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def _save_fixture(lab_dir: Path, key: str, messages, system, max_tokens, temperature, sample, c: Completion) -> Path:
-    d = fixtures_dir(lab_dir)
-    d.mkdir(exist_ok=True)
+def _save_fixture(lab_dir: Path, key: str, messages, system, max_tokens, temperature, sample, c: Completion,
+                  fixture_set: str = "") -> Path:
+    with _FIXTURE_LOCK:
+        return _save_fixture_locked(lab_dir, key, messages, system, max_tokens, temperature, sample, c, fixture_set)
+
+
+def _save_fixture_locked(lab_dir, key, messages, system, max_tokens, temperature, sample, c, fixture_set) -> Path:
+    d = fixtures_dir(lab_dir, fixture_set)
+    d.mkdir(parents=True, exist_ok=True)
     path = d / f"{key}.json"
     response = {
         "text": c.text,
@@ -183,19 +196,31 @@ def complete(
     settings: Settings | None = None,
     lab_dir: Path | str | None = None,
     sample: int | None = None,
+    fixture_set: str | None = None,
 ) -> Completion:
     """Send one chat request through the configured provider (or replay it).
 
     ``sample`` numbers repeated runs of the same request (0, 1, 2, ...). In recorded mode it
     selects which saved response to replay; with LAB_RECORD=1 it stores each run separately.
+    ``fixture_set`` (or LAB_FIXTURE_SET) keeps recordings from different models in fixtures/<set>/.
     """
     s = settings or load_settings(lab_dir)
     lab = Path(lab_dir) if lab_dir else s.lab_dir
     key = request_key(messages, system, max_tokens, temperature)
     prices = load_prices(lab)
+    fset = s.fixture_set if fixture_set is None else fixture_set
 
-    if s.provider == "recorded":
-        fx = _load_fixture(lab, key)
+    replay = s.provider == "recorded"
+    if not replay and s.record_missing:
+        path = fixtures_dir(lab, fset) / f"{key}.json"
+        if path.is_file():
+            fx0 = json.loads(path.read_text(encoding="utf-8"))
+            if "responses" in fx0:
+                replay = sample is not None and sample < len(fx0["responses"]) and fx0["responses"][sample] is not None
+            else:
+                replay = sample is None
+    if replay:
+        fx = _load_fixture(lab, key, fset)
         if "responses" in fx:
             pool = [r for r in fx["responses"] if r]
             r = pool[(sample or 0) % len(pool)]
@@ -212,6 +237,7 @@ def complete(
             cost_usd=0.0,  # nothing was spent
             mode="recorded",
             fixture=f"{key}.json",
+            recorded_latency_ms=int(r["latency_ms"]) if r.get("latency_ms") is not None else None,
             raw=fx,
         )
 
@@ -249,5 +275,5 @@ def complete(
         raw=raw,
     )
     if s.record:
-        c.fixture = _save_fixture(lab, key, messages, system, max_tokens, temperature, sample, c).name
+        c.fixture = _save_fixture(lab, key, messages, system, max_tokens, temperature, sample, c, fset).name
     return c

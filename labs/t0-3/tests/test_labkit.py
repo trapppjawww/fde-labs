@@ -208,6 +208,52 @@ class ProviderTests(unittest.TestCase):
         self.assertEqual(len(json.loads(fx[0].read_text())["responses"]), 3)
         self.assertEqual(complete(MSG, temperature=1.0, sample=4, settings=rec, lab_dir=self.lab).text, "hi from openai-style")
 
+    def test_fixture_sets_and_recorded_latency(self):
+        with StubServer() as srv:
+            s = self._settings("openai", srv.url, "openai")
+            s.record, s.fixture_set = True, "model-a"
+            live = complete(MSG, settings=s, lab_dir=self.lab)
+        self.assertTrue((self.lab / "fixtures" / "model-a" / live.fixture).is_file())
+        rec = Settings(provider="recorded", lab_dir=self.lab, fixture_set="model-a")
+        r = complete(MSG, settings=rec, lab_dir=self.lab)
+        self.assertEqual(r.text, live.text)
+        self.assertEqual(r.latency_ms, 0)
+        self.assertIsNotNone(r.recorded_latency_ms)
+        with self.assertRaises(LabError):
+            complete(MSG, settings=Settings(provider="recorded", lab_dir=self.lab), lab_dir=self.lab)
+        self.assertEqual(complete(MSG, settings=Settings(provider="recorded", lab_dir=self.lab),
+                                  lab_dir=self.lab, fixture_set="model-a").text, live.text)
+
+    def test_budget_steps_tokens_usd(self):
+        from labkit import Budget, BudgetExceeded, Completion
+
+        def c(tin, tout, cost=0.0):
+            return Completion("x", "p", "m", tin, tout, 0, cost, "live")
+
+        b = Budget(max_steps=2)
+        b.step(); b.step()
+        with self.assertRaises(BudgetExceeded) as cm:
+            b.step()
+        self.assertIn("step limit 2", str(cm.exception))
+        b = Budget(max_tokens=100)
+        b.step(); b.charge(c(50, 10))
+        with self.assertRaises(BudgetExceeded):
+            b.step(); b.charge(c(50, 10))
+        b = Budget(max_usd=0.001, price_as="m-small", lab_dir=self.lab)  # $1/$2 per MTok
+        b.step(); b.charge(c(400, 100))  # $0.0006 shadow cost, even though cost_usd is 0
+        self.assertAlmostEqual(b.usd, 0.0006)
+        with self.assertRaises(BudgetExceeded):
+            b.step(); b.charge(c(400, 100))
+
+    def test_record_missing_only_calls_for_new_requests(self):
+        with StubServer() as srv:
+            s = self._settings("openai", srv.url, "openai")
+            s.record = s.record_missing = True
+            complete(MSG, settings=s, lab_dir=self.lab)
+            complete(MSG, settings=s, lab_dir=self.lab)
+            complete([{"role": "user", "content": "new"}], settings=s, lab_dir=self.lab)
+            self.assertEqual(len(_Stub.seen), 2)
+
     def test_temperature_changes_key_only_when_set(self):
         from labkit.adapter import request_key
 

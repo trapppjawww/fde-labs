@@ -54,8 +54,10 @@ class Settings:
     key_env: str | None = None
     style: str = "recorded"
     record: bool = False
+    record_missing: bool = False  # LAB_RECORD=missing: replay what exists, record only what's missing
     max_usd_per_run: float | None = None
     timeout_s: float = 60.0
+    fixture_set: str = ""  # LAB_FIXTURE_SET: replay/record from fixtures/<set>/
     reasoning_effort: str = ""  # sent to openai/gemini/openrouter only; hidden reasoning tokens are billed
     lab_dir: Path = field(default_factory=Path.cwd)
 
@@ -86,9 +88,11 @@ def load_settings(lab_dir: Path | str | None = None, env: dict[str, str] | None 
         api_key=api_key.strip(),
         key_env=key_env,
         style=style,
-        record=(merged.get("LAB_RECORD", "").strip() in ("1", "true", "yes")),
+        record=(merged.get("LAB_RECORD", "").strip().lower() in ("1", "true", "yes", "missing")),
+        record_missing=(merged.get("LAB_RECORD", "").strip().lower() == "missing"),
         max_usd_per_run=float(max_usd) if max_usd else None,
         timeout_s=float(merged.get("LAB_TIMEOUT_S", "60") or 60),
         reasoning_effort=(merged.get("LAB_REASONING_EFFORT") or "").strip().lower(),
+        fixture_set=(merged.get("LAB_FIXTURE_SET") or "").strip(),
         lab_dir=lab_dir,
     )

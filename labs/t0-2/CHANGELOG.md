@@ -2,6 +2,9 @@
 
 Last verified: 2026-12-01, locally (recorded mode; Python 3.13). GitHub Actions run pending (CI workflow not pushed yet).
 
+## Unreleased
+- labkit 1.2.0 vendored: `labkit.Budget`, fixture sets (`LAB_FIXTURE_SET`), `LAB_RECORD=missing`, recorded latency kept. No change to this lab's behaviour.
+
 ## t0-2-v2 — 2026-12-01
 - Fix: the secret scan flagged the recorded fixtures' `"key"` field (a request hash, not a secret) as a
   generic API key, so committing a fresh copy of this lab with the pre-commit hook failed. `.gitleaks.toml`
