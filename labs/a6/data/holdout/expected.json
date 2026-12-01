@@ -1,0 +1,140 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the A6 lab. No real personal data.",
+  "task": "quay-desk",
+  "naive": {
+    "completed": 5,
+    "total": 5,
+    "correct": 0,
+    "duplicate_notices": 34,
+    "duplicate_ledger": 45,
+    "idempotent": false,
+    "kills": 7,
+    "lives": 8,
+    "finished": true,
+    "label": "naive",
+    "results": [
+      {
+        "id": "H-220",
+        "expected_channel": "hold",
+        "notice_count": 17,
+        "ledger_count": 24,
+        "got_channel": "email",
+        "ok": false
+      },
+      {
+        "id": "H-221",
+        "expected_channel": "hold",
+        "notice_count": 10,
+        "ledger_count": 11,
+        "got_channel": "hold",
+        "ok": false
+      },
+      {
+        "id": "H-222",
+        "expected_channel": "slip",
+        "notice_count": 7,
+        "ledger_count": 8,
+        "got_channel": "slip",
+        "ok": false
+      },
+      {
+        "id": "H-223",
+        "expected_channel": "email",
+        "notice_count": 4,
+        "ledger_count": 5,
+        "got_channel": "counter",
+        "ok": false
+      },
+      {
+        "id": "H-224",
+        "expected_channel": "email",
+        "notice_count": 1,
+        "ledger_count": 2,
+        "got_channel": "email",
+        "ok": false
+      }
+    ],
+    "notice_counts": {
+      "H-220": 17,
+      "H-221": 10,
+      "H-222": 7,
+      "H-223": 4,
+      "H-224": 1
+    },
+    "ledger_counts": {
+      "H-220": 24,
+      "H-221": 11,
+      "H-222": 8,
+      "H-223": 5,
+      "H-224": 2
+    }
+  },
+  "durable": {
+    "completed": 5,
+    "total": 5,
+    "correct": 5,
+    "duplicate_notices": 0,
+    "duplicate_ledger": 0,
+    "idempotent": true,
+    "kills": 7,
+    "lives": 8,
+    "finished": true,
+    "label": "durable",
+    "results": [
+      {
+        "id": "H-220",
+        "expected_channel": "hold",
+        "notice_count": 1,
+        "ledger_count": 1,
+        "got_channel": "hold",
+        "ok": true
+      },
+      {
+        "id": "H-221",
+        "expected_channel": "hold",
+        "notice_count": 1,
+        "ledger_count": 1,
+        "got_channel": "hold",
+        "ok": true
+      },
+      {
+        "id": "H-222",
+        "expected_channel": "slip",
+        "notice_count": 1,
+        "ledger_count": 1,
+        "got_channel": "slip",
+        "ok": true
+      },
+      {
+        "id": "H-223",
+        "expected_channel": "email",
+        "notice_count": 1,
+        "ledger_count": 1,
+        "got_channel": "email",
+        "ok": true
+      },
+      {
+        "id": "H-224",
+        "expected_channel": "email",
+        "notice_count": 1,
+        "ledger_count": 1,
+        "got_channel": "email",
+        "ok": true
+      }
+    ],
+    "notice_counts": {
+      "H-220": 1,
+      "H-221": 1,
+      "H-222": 1,
+      "H-223": 1,
+      "H-224": 1
+    },
+    "ledger_counts": {
+      "H-220": 1,
+      "H-221": 1,
+      "H-222": 1,
+      "H-223": 1,
+      "H-224": 1
+    }
+  }
+}

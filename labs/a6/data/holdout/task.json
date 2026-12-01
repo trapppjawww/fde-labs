@@ -1,0 +1,26 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the A6 lab. No real personal data.",
+  "id": "quay-desk",
+  "company": "Saltglen Logistics",
+  "desk": "Quay Desk",
+  "default_channel": "hold",
+  "chaos": {
+    "steps_per_life": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      99
+    ]
+  },
+  "expected_channels": {
+    "H-220": "hold",
+    "H-221": "hold",
+    "H-222": "slip",
+    "H-223": "email",
+    "H-224": "email"
+  }
+}

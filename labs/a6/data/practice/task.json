@@ -1,0 +1,26 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the A6 lab. No real personal data.",
+  "id": "cedar-desk",
+  "company": "Pewter & Twine",
+  "desk": "Cedar Desk",
+  "default_channel": "hold",
+  "chaos": {
+    "steps_per_life": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      99
+    ]
+  },
+  "expected_channels": {
+    "T-104": "slip",
+    "T-105": "hold",
+    "T-106": "email",
+    "T-107": "counter",
+    "T-108": "email"
+  }
+}

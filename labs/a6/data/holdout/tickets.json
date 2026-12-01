@@ -1,0 +1,49 @@
+[
+  {
+    "id": "H-220",
+    "customer_id": "cust-jonah",
+    "name": "Jonah Voss",
+    "email": "jonah.voss@saltglen-logistics.example",
+    "phone": "+1-555-010-0210",
+    "amount": "55.00",
+    "channel": "hold",
+    "note": "Official hold. Stale memory still says email."
+  },
+  {
+    "id": "H-221",
+    "customer_id": "cust-amity",
+    "name": "Amity Rowe",
+    "email": "amity.rowe@saltglen-logistics.example",
+    "phone": "+1-555-010-0211",
+    "amount": "12.75",
+    "note": "No official channel, no memory. Default hold."
+  },
+  {
+    "id": "H-222",
+    "customer_id": "cust-stefan",
+    "name": "Stefan Pell",
+    "email": "stefan.pell@saltglen-logistics.example",
+    "phone": "+1-555-010-0212",
+    "amount": "80.00",
+    "note": "No official channel. One memory row says slip."
+  },
+  {
+    "id": "H-223",
+    "customer_id": "cust-willa",
+    "name": "Willa Cho",
+    "email": "willa.cho@saltglen-logistics.example",
+    "phone": "+1-555-010-0213",
+    "amount": "33.40",
+    "note": "No official channel. Conflicting memory; newest is email."
+  },
+  {
+    "id": "H-224",
+    "customer_id": "cust-hugh",
+    "name": "Hugh Denholm",
+    "email": "hugh.denholm@saltglen-logistics.example",
+    "phone": "+1-555-010-0214",
+    "amount": "19.00",
+    "channel": "email",
+    "note": "Official email agrees with memory."
+  }
+]

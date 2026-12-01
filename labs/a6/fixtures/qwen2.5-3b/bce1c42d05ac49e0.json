@@ -1,0 +1,26 @@
+{
+  "key": "bce1c42d05ac49e0",
+  "request": {
+    "system": "You read a short comparison of two memory strategies. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the A6 lab. No real personal data.\nA chaos test killed the agent mid-task seven times and then let it finish.\nNaive working memory: 0/5 tickets correct, 34 duplicate notices, NOT idempotent.\nDurable checkpoint plus outbox: 5/5 tickets correct, 0 duplicate notices, idempotent completion.\nQuestion: Which policy finished the chaos test without duplicate notices? Answer DURABLE or NAIVE.\n"
+      }
+    ],
+    "max_tokens": 40,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "DURABLE",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 143,
+    "output_tokens": 4,
+    "latency_ms": 3521
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

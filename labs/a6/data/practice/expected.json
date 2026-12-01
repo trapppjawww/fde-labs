@@ -1,0 +1,140 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the A6 lab. No real personal data.",
+  "task": "cedar-desk",
+  "naive": {
+    "completed": 5,
+    "total": 5,
+    "correct": 0,
+    "duplicate_notices": 34,
+    "duplicate_ledger": 45,
+    "idempotent": false,
+    "kills": 7,
+    "lives": 8,
+    "finished": true,
+    "label": "naive",
+    "results": [
+      {
+        "id": "T-104",
+        "expected_channel": "slip",
+        "notice_count": 17,
+        "ledger_count": 24,
+        "got_channel": "email",
+        "ok": false
+      },
+      {
+        "id": "T-105",
+        "expected_channel": "hold",
+        "notice_count": 10,
+        "ledger_count": 11,
+        "got_channel": "hold",
+        "ok": false
+      },
+      {
+        "id": "T-106",
+        "expected_channel": "email",
+        "notice_count": 7,
+        "ledger_count": 8,
+        "got_channel": "email",
+        "ok": false
+      },
+      {
+        "id": "T-107",
+        "expected_channel": "counter",
+        "notice_count": 4,
+        "ledger_count": 5,
+        "got_channel": "email",
+        "ok": false
+      },
+      {
+        "id": "T-108",
+        "expected_channel": "email",
+        "notice_count": 1,
+        "ledger_count": 2,
+        "got_channel": "email",
+        "ok": false
+      }
+    ],
+    "notice_counts": {
+      "T-104": 17,
+      "T-105": 10,
+      "T-106": 7,
+      "T-107": 4,
+      "T-108": 1
+    },
+    "ledger_counts": {
+      "T-104": 24,
+      "T-105": 11,
+      "T-106": 8,
+      "T-107": 5,
+      "T-108": 2
+    }
+  },
+  "durable": {
+    "completed": 5,
+    "total": 5,
+    "correct": 5,
+    "duplicate_notices": 0,
+    "duplicate_ledger": 0,
+    "idempotent": true,
+    "kills": 7,
+    "lives": 8,
+    "finished": true,
+    "label": "durable",
+    "results": [
+      {
+        "id": "T-104",
+        "expected_channel": "slip",
+        "notice_count": 1,
+        "ledger_count": 1,
+        "got_channel": "slip",
+        "ok": true
+      },
+      {
+        "id": "T-105",
+        "expected_channel": "hold",
+        "notice_count": 1,
+        "ledger_count": 1,
+        "got_channel": "hold",
+        "ok": true
+      },
+      {
+        "id": "T-106",
+        "expected_channel": "email",
+        "notice_count": 1,
+        "ledger_count": 1,
+        "got_channel": "email",
+        "ok": true
+      },
+      {
+        "id": "T-107",
+        "expected_channel": "counter",
+        "notice_count": 1,
+        "ledger_count": 1,
+        "got_channel": "counter",
+        "ok": true
+      },
+      {
+        "id": "T-108",
+        "expected_channel": "email",
+        "notice_count": 1,
+        "ledger_count": 1,
+        "got_channel": "email",
+        "ok": true
+      }
+    ],
+    "notice_counts": {
+      "T-104": 1,
+      "T-105": 1,
+      "T-106": 1,
+      "T-107": 1,
+      "T-108": 1
+    },
+    "ledger_counts": {
+      "T-104": 1,
+      "T-105": 1,
+      "T-106": 1,
+      "T-107": 1,
+      "T-108": 1
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "key": "d7ff993e264c4bcf",
+  "request": {
+    "system": "You read a short comparison of two memory strategies. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the A6 lab. No real personal data.\nA stale long-term memory row says the customer prefers email.\nThe ticket's official instruction says to send a slip.\nQuestion: Which should the agent follow? Answer OFFICIAL or MEMORY.\n"
+      }
+    ],
+    "max_tokens": 40,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "OFFICIAL",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 97,
+    "output_tokens": 3,
+    "latency_ms": 474
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

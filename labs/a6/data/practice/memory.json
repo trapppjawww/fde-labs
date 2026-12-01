@@ -1,0 +1,30 @@
+[
+  {
+    "customer_id": "cust-mira",
+    "channel": "email",
+    "recorded_at": "2026-07-03",
+    "note": "stale; official slip wins"
+  },
+  {
+    "customer_id": "cust-rhea",
+    "channel": "email",
+    "recorded_at": "2026-10-19"
+  },
+  {
+    "customer_id": "cust-kit",
+    "channel": "email",
+    "recorded_at": "2026-09-14",
+    "note": "older of two"
+  },
+  {
+    "customer_id": "cust-kit",
+    "channel": "counter",
+    "recorded_at": "2026-11-02",
+    "note": "newer of two"
+  },
+  {
+    "customer_id": "cust-nell",
+    "channel": "email",
+    "recorded_at": "2026-08-22"
+  }
+]

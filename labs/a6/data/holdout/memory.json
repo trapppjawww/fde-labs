@@ -1,0 +1,30 @@
+[
+  {
+    "customer_id": "cust-jonah",
+    "channel": "email",
+    "recorded_at": "2026-06-18",
+    "note": "stale; official hold wins"
+  },
+  {
+    "customer_id": "cust-stefan",
+    "channel": "slip",
+    "recorded_at": "2026-10-02"
+  },
+  {
+    "customer_id": "cust-willa",
+    "channel": "counter",
+    "recorded_at": "2026-08-30",
+    "note": "older of two"
+  },
+  {
+    "customer_id": "cust-willa",
+    "channel": "email",
+    "recorded_at": "2026-11-20",
+    "note": "newer of two"
+  },
+  {
+    "customer_id": "cust-hugh",
+    "channel": "email",
+    "recorded_at": "2026-09-05"
+  }
+]
