@@ -1,0 +1,71 @@
+{
+ "model": "recorded qwen2.5:3b (Ollama 0.40.19, CPU)",
+ "recorded": "2026-12-01",
+ "table_md": "| pattern | pass | calls/case | tokens/case | $ per 1k cases (gpt-6-luna) | median latency |\n|---|---|---|---|---|---|\n| p1 augmented LLM (baseline) | 27.8% | 1.0 | 567 | $0.08 | 3.67 s |\n| p2 prompt chaining | 5.6% | 1.89 | 704 | $0.09 | 2.25 s |\n| p3 routing | 11.1% | 2.0 | 568 | $0.07 | 1.72 s |\n| p4 parallelization (3 votes) | 11.1% | 3.0 | 1682 | $0.23 | 7.94 s |\n| p5 orchestrator-workers | 16.7% | 1.61 | 515 | $0.06 | 0.49 s |\n| p6 evaluator-optimizer | 27.8% | 4.61 | 3166 | $0.43 | 16.01 s |\n| p7 autonomous agent | 16.7% | 4.89 | 2064 | $0.26 | 6.96 s |\n| p2+code chain step 1 + policy as code (bonus) | 77.8% | 1.0 | 249 | $0.03 | 1.07 s |",
+ "rows": {
+  "p1": {
+   "pattern": "augmented LLM (baseline)",
+   "pass_pct": 27.8,
+   "calls_per_case": 1.0,
+   "tokens_per_case": 567,
+   "usd_per_1k_cases": 0.08,
+   "median_latency_s": 3.67
+  },
+  "p2": {
+   "pattern": "prompt chaining",
+   "pass_pct": 5.6,
+   "calls_per_case": 1.89,
+   "tokens_per_case": 704,
+   "usd_per_1k_cases": 0.085,
+   "median_latency_s": 2.25
+  },
+  "p3": {
+   "pattern": "routing",
+   "pass_pct": 11.1,
+   "calls_per_case": 2.0,
+   "tokens_per_case": 568,
+   "usd_per_1k_cases": 0.065,
+   "median_latency_s": 1.72
+  },
+  "p4": {
+   "pattern": "parallelization (3 votes)",
+   "pass_pct": 11.1,
+   "calls_per_case": 3.0,
+   "tokens_per_case": 1682,
+   "usd_per_1k_cases": 0.232,
+   "median_latency_s": 7.94
+  },
+  "p5": {
+   "pattern": "orchestrator-workers",
+   "pass_pct": 16.7,
+   "calls_per_case": 1.61,
+   "tokens_per_case": 515,
+   "usd_per_1k_cases": 0.059,
+   "median_latency_s": 0.49
+  },
+  "p6": {
+   "pattern": "evaluator-optimizer",
+   "pass_pct": 27.8,
+   "calls_per_case": 4.61,
+   "tokens_per_case": 3166,
+   "usd_per_1k_cases": 0.428,
+   "median_latency_s": 16.01
+  },
+  "p7": {
+   "pattern": "autonomous agent",
+   "pass_pct": 16.7,
+   "calls_per_case": 4.89,
+   "tokens_per_case": 2064,
+   "usd_per_1k_cases": 0.264,
+   "median_latency_s": 6.96
+  },
+  "p2+code": {
+   "pattern": "chain step 1 + policy as code (bonus)",
+   "pass_pct": 77.8,
+   "calls_per_case": 1.0,
+   "tokens_per_case": 249,
+   "usd_per_1k_cases": 0.033,
+   "median_latency_s": 1.07
+  }
+ }
+}

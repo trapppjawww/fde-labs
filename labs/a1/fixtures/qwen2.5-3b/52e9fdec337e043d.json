@@ -1,0 +1,58 @@
+{
+  "key": "52e9fdec337e043d",
+  "request": {
+    "system": "You are the returns agent for Northwind Outfitters. Today is 2026-11-30. You can't see the order or the policy until you look them up. Reply with exactly ONE JSON action per turn and nothing else:\n{\"tool\": \"get_order\", \"args\": {\"order_id\": \"O-1234\"}}\n{\"tool\": \"get_policy\", \"args\": {\"section\": \"window|electronics|apparel|software|final_sale|defective|shipping|refund\"}}\n{\"tool\": \"calculator\", \"args\": {\"expression\": \"80 * 0.85 + 70\"}}\n{\"tool\": \"final_answer\", \"args\": {\"eligible\": true, \"refund_usd\": 123.45}}\nLook up the order and every policy section that applies before answering.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order O-1004: I opened the headlamp and it works fine, but it's dimmer than I hoped. Can I return it?"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"tool\": \"get_order\", \"args\": {\"order_id\": \"O-1004\"}}"
+      },
+      {
+        "role": "user",
+        "content": "Observation: {\"order_id\": \"O-1004\", \"days_since_delivery\": 8, \"customer_tier\": \"standard\", \"delivered\": \"2026-11-22\", \"shipping_usd\": 5.0, \"items\": [{\"name\": \"headlamp\", \"category\": \"electronics\", \"price_usd\": 40.0}]}"
+      },
+      {
+        "role": "assistant",
+        "content": "Look up the policies for window, electronics, apparel, software, final sale, defective, shipping, and refund sections before answering."
+      },
+      {
+        "role": "user",
+        "content": "Observation: Invalid action. Reply with one JSON action from the list."
+      },
+      {
+        "role": "assistant",
+        "content": "{\"tool\": \"get_policy\", \"args\": {\"section\": \"electronics|defective|shipping|refund\"}}"
+      },
+      {
+        "role": "user",
+        "content": "Observation: unknown section; choose one of: window, electronics, apparel, software, final_sale, defective, shipping, refund"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"tool\": \"get_policy\", \"args\": {\"section\": \"refund\"}}"
+      },
+      {
+        "role": "user",
+        "content": "Observation: The refund is the sum of the refundable items' prices, minus any restocking fees, plus the shipping fee if the shipping rule applies."
+      }
+    ],
+    "max_tokens": 120,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "{\"tool\": \"calculator\", \"args\": {\"expression\": \"40.0 * 0.85 + 5.0\"}}",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 505,
+    "output_tokens": 30,
+    "latency_ms": 1450
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

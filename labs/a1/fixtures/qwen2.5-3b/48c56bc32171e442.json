@@ -1,0 +1,44 @@
+{
+  "key": "48c56bc32171e442",
+  "request": {
+    "system": "You are the returns assistant for Northwind Outfitters. Apply this policy exactly.\n\n# Northwind Outfitters: returns and refunds policy\n\nToday's date is 2026-11-30. \"Days\" means days since the order was delivered.\n\n## window\nItems can be returned within 30 days of delivery. Plus members get 60 days.\n\n## electronics\nElectronics can be returned within 15 days of delivery (Plus members: 30 days).\nOpened electronics have a 15% restocking fee, taken from that item's price. Unopened electronics: no fee.\n\n## apparel\nApparel and outdoor gear (categories apparel and gear): full refund of the item price if unused or unworn. Worn or used items cannot be returned.\n\n## software\nSoftware and gift cards cannot be returned once opened, downloaded or redeemed.\nUnopened or unredeemed ones get a full refund within the normal return window.\n\n## final_sale\nClearance items are final sale and cannot be returned.\n\n## defective\nA defective item gets a full refund of its price within 90 days of delivery, in any category, including final sale.\nThis rule overrides every rule above.\n\n## shipping\nThe order's original shipping fee is refunded only when at least one returned item is defective (refund it once per order).\nReturn shipping is always free.\n\n## refund\nThe refund is the sum of the refundable items' prices, minus any restocking fees, plus the shipping fee if the shipping rule applies.\n\n\nEnd your reply with one line of JSON and nothing after it: {\"eligible\": true or false, \"refund_usd\": <number>}",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1011\", \"days_since_delivery\": 102, \"customer_tier\": \"plus\", \"delivered\": \"2026-08-20\", \"shipping_usd\": 0.0, \"items\": [{\"name\": \"camp stove\", \"category\": \"gear\", \"price_usd\": 110.0}]}\n\nCustomer message:\nThe camp stove from O-1011 stopped igniting. It's defective. Refund please?\n\nWork it out in at most 5 short lines (days vs window, category rule, condition, fees, shipping), then the JSON."
+      }
+    ],
+    "max_tokens": 300,
+    "temperature": 0.7
+  },
+  "responses": [
+    {
+      "text": "days_since_delivery is 102, which is within 90 days of delivery, the defective item rule applies. No restocking fee for camp stove (gear category). Shipping fee does not apply as no defective items. Refundable amount is $110.0.\n\n{\"eligible\": true, \"refund_usd\": 110.0}",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 496,
+      "output_tokens": 76,
+      "latency_ms": 5847
+    },
+    {
+      "text": "days_since_delivery: 102, order_delivery_window: 30, category: \"gear\", condition: \"defective\", refund_usd: 110.0\n{\"eligible\": true, \"refund_usd\": 110.0}",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 496,
+      "output_tokens": 57,
+      "latency_ms": 2660
+    },
+    {
+      "text": "days_window = 30 if not \"electronics\" in \"gear\"\ncategory_rule = 15 if \"electronics\" in \"gear\" else (60 if \"plus\" in \"plus\" else 30)\ncondition = days_since_delivery < category_rule and (days_since_delivery - order_delivery_days_since) < 90 if \"defective\" in \"defective\" else False\neligible = not (condition or days_since_delivery > days_window or \"final_sale\" in \"gear\")\n\n{\"eligible\": False, \"refund_usd\": 110.0}",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 496,
+      "output_tokens": 121,
+      "latency_ms": 11021
+    }
+  ],
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "key": "1d4a3d8d47bd23e5",
+  "request": {
+    "system": "Label a returns request with exactly one word:\ndefective - the customer says an item is broken, faulty or damaged (only one item in the request)\nmulti_item - the customer wants to return two or more items\nelectronics, apparel, software or final_sale - otherwise, the category of the single item in the order record\nReply with the label only.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1007\", \"days_since_delivery\": 5, \"customer_tier\": \"standard\", \"delivered\": \"2026-11-25\", \"shipping_usd\": 0.0, \"items\": [{\"name\": \"trail map app license\", \"category\": \"software\", \"price_usd\": 15.0}]}\n\nCustomer message:\nI downloaded the trail map app from O-1007 but it's not what I expected. Refund?"
+      }
+    ],
+    "max_tokens": 5,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "software",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 199,
+    "output_tokens": 2,
+    "latency_ms": 487
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

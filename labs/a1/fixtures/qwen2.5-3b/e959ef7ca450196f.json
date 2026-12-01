@@ -1,0 +1,26 @@
+{
+  "key": "e959ef7ca450196f",
+  "request": {
+    "system": "Extract the facts of a return request. For each item the customer wants to return, give its exact name from the order record and its condition: unused (new, unworn, sealed, never redeemed), opened (opened, downloaded, tried but works), worn (worn or used), or defective (broken, faulty, damaged on arrival).\nReply with only a JSON list, like [{\"item\": \"fleece\", \"condition\": \"unused\"}].",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1004\", \"days_since_delivery\": 8, \"customer_tier\": \"standard\", \"delivered\": \"2026-11-22\", \"shipping_usd\": 5.0, \"items\": [{\"name\": \"headlamp\", \"category\": \"electronics\", \"price_usd\": 40.0}]}\n\nCustomer message:\nOrder O-1004: I opened the headlamp and it works fine, but it's dimmer than I hoped. Can I return it?"
+      }
+    ],
+    "max_tokens": 150,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "[{\"item\": \"headlamp\", \"condition\": \"opened\"}]",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 225,
+    "output_tokens": 16,
+    "latency_ms": 1006
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

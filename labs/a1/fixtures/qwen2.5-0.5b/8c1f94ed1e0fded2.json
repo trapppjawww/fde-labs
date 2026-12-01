@@ -1,0 +1,26 @@
+{
+  "key": "8c1f94ed1e0fded2",
+  "request": {
+    "system": "Extract the facts of a return request. For each item the customer wants to return, give its exact name from the order record and its condition: unused (new, unworn, sealed, never redeemed), opened (opened, downloaded, tried but works), worn (worn or used), or defective (broken, faulty, damaged on arrival).\nReply with only a JSON list, like [{\"item\": \"fleece\", \"condition\": \"unused\"}].",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1001\", \"days_since_delivery\": 10, \"customer_tier\": \"standard\", \"delivered\": \"2026-11-20\", \"shipping_usd\": 8.0, \"items\": [{\"name\": \"hiking boots\", \"category\": \"apparel\", \"price_usd\": 120.0}]}\n\nCustomer message:\nHi, I'd like to return the hiking boots from order O-1001. I tried them on at home and they're too small. Never worn outside, tags still on."
+      }
+    ],
+    "max_tokens": 150,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "[\n    {\n        \"item\": \"hiking boots\",\n        \"condition\": \"unused\"\n    }\n]",
+    "model": "qwen2.5:0.5b",
+    "provider": "ollama",
+    "input_tokens": 236,
+    "output_tokens": 23,
+    "latency_ms": 530
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

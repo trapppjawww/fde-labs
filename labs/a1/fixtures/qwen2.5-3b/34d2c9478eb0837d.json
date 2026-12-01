@@ -1,0 +1,26 @@
+{
+  "key": "34d2c9478eb0837d",
+  "request": {
+    "system": "Label a returns request with exactly one word:\ndefective - the customer says an item is broken, faulty or damaged (only one item in the request)\nmulti_item - the customer wants to return two or more items\nelectronics, apparel, software or final_sale - otherwise, the category of the single item in the order record\nReply with the label only.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1010\", \"days_since_delivery\": 15, \"customer_tier\": \"plus\", \"delivered\": \"2026-11-15\", \"shipping_usd\": 9.0, \"items\": [{\"name\": \"fleece\", \"category\": \"apparel\", \"price_usd\": 70.0}, {\"name\": \"solar charger\", \"category\": \"electronics\", \"price_usd\": 80.0}, {\"name\": \"gift card\", \"category\": \"software\", \"price_usd\": 50.0}]}\n\nCustomer message:\nI want to return everything from O-1010: the fleece (never worn), the solar charger (opened it, works fine) and the gift card (never redeemed). I'm a Plus member."
+      }
+    ],
+    "max_tokens": 5,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "multi_item",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 268,
+    "output_tokens": 3,
+    "latency_ms": 857
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

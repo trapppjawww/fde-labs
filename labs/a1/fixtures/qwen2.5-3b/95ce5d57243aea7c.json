@@ -1,0 +1,26 @@
+{
+  "key": "95ce5d57243aea7c",
+  "request": {
+    "system": "Split a returns request into subtasks: one per item the customer wants to return. Use the item's exact name from the order record and its condition: unused, opened, worn or defective.\nReply with only a JSON list, like [{\"item\": \"fleece\", \"condition\": \"unused\"}].",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1010\", \"days_since_delivery\": 15, \"customer_tier\": \"plus\", \"delivered\": \"2026-11-15\", \"shipping_usd\": 9.0, \"items\": [{\"name\": \"fleece\", \"category\": \"apparel\", \"price_usd\": 70.0}, {\"name\": \"solar charger\", \"category\": \"electronics\", \"price_usd\": 80.0}, {\"name\": \"gift card\", \"category\": \"software\", \"price_usd\": 50.0}]}\n\nCustomer message:\nI want to return everything from O-1010: the fleece (never worn), the solar charger (opened it, works fine) and the gift card (never redeemed). I'm a Plus member."
+      }
+    ],
+    "max_tokens": 150,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "[\n    {\"item\": \"fleece\", \"condition\": \"unused\"},\n    {\"item\": \"solar charger\", \"condition\": \"opened\"},\n    {\"item\": \"gift card\", \"condition\": \"unused\"}\n]",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 258,
+    "output_tokens": 47,
+    "latency_ms": 2517
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

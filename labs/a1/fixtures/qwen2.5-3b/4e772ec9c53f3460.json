@@ -1,0 +1,26 @@
+{
+  "key": "4e772ec9c53f3460",
+  "request": {
+    "system": "Label a returns request with exactly one word:\ndefective - the customer says an item is broken, faulty or damaged (only one item in the request)\nmulti_item - the customer wants to return two or more items\nelectronics, apparel, software or final_sale - otherwise, the category of the single item in the order record\nReply with the label only.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1002\", \"days_since_delivery\": 41, \"customer_tier\": \"standard\", \"delivered\": \"2026-10-20\", \"shipping_usd\": 0.0, \"items\": [{\"name\": \"rain jacket\", \"category\": \"apparel\", \"price_usd\": 90.0}]}\n\nCustomer message:\nCan I still return the rain jacket from O-1002? Never worn, still in the bag."
+      }
+    ],
+    "max_tokens": 5,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "defective",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 198,
+    "output_tokens": 3,
+    "latency_ms": 471
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

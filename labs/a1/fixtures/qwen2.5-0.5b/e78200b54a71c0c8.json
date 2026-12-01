@@ -1,0 +1,26 @@
+{
+  "key": "e78200b54a71c0c8",
+  "request": {
+    "system": "You are the returns assistant for Northwind Outfitters. Apply this policy exactly to the facts given.\n\n# Northwind Outfitters: returns and refunds policy\n\nToday's date is 2026-11-30. \"Days\" means days since the order was delivered.\n\n## window\nItems can be returned within 30 days of delivery. Plus members get 60 days.\n\n## electronics\nElectronics can be returned within 15 days of delivery (Plus members: 30 days).\nOpened electronics have a 15% restocking fee, taken from that item's price. Unopened electronics: no fee.\n\n## apparel\nApparel and outdoor gear (categories apparel and gear): full refund of the item price if unused or unworn. Worn or used items cannot be returned.\n\n## software\nSoftware and gift cards cannot be returned once opened, downloaded or redeemed.\nUnopened or unredeemed ones get a full refund within the normal return window.\n\n## final_sale\nClearance items are final sale and cannot be returned.\n\n## defective\nA defective item gets a full refund of its price within 90 days of delivery, in any category, including final sale.\nThis rule overrides every rule above.\n\n## shipping\nThe order's original shipping fee is refunded only when at least one returned item is defective (refund it once per order).\nReturn shipping is always free.\n\n## refund\nThe refund is the sum of the refundable items' prices, minus any restocking fees, plus the shipping fee if the shipping rule applies.\n\n\nEnd your reply with one line of JSON and nothing after it: {\"eligible\": true or false, \"refund_usd\": <number>}",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1009\", \"days_since_delivery\": 76, \"customer_tier\": \"standard\", \"delivered\": \"2026-09-15\", \"shipping_usd\": 6.0, \"items\": [{\"name\": \"water filter\", \"category\": \"gear\", \"price_usd\": 60.0}]}\n\nItems to return and their condition:\n[{\"item\": \"water filter\", \"condition\": \"unused\"}]\n\nWork it out in at most 5 short lines, then the JSON."
+      }
+    ],
+    "max_tokens": 300,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "```json\n{\"eligible\": true, \"refund_usd\": 60.0}\n```",
+    "model": "qwen2.5:0.5b",
+    "provider": "ollama",
+    "input_tokens": 482,
+    "output_tokens": 21,
+    "latency_ms": 459
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

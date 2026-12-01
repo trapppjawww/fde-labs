@@ -1,0 +1,26 @@
+{
+  "key": "3ea04438a0e3cc3c",
+  "request": {
+    "system": "Label a returns request with exactly one word:\ndefective - the customer says an item is broken, faulty or damaged (only one item in the request)\nmulti_item - the customer wants to return two or more items\nelectronics, apparel, software or final_sale - otherwise, the category of the single item in the order record\nReply with the label only.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1011\", \"days_since_delivery\": 102, \"customer_tier\": \"plus\", \"delivered\": \"2026-08-20\", \"shipping_usd\": 0.0, \"items\": [{\"name\": \"camp stove\", \"category\": \"gear\", \"price_usd\": 110.0}]}\n\nCustomer message:\nThe camp stove from O-1011 stopped igniting. It's defective. Refund please?"
+      }
+    ],
+    "max_tokens": 5,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "defective",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 198,
+    "output_tokens": 3,
+    "latency_ms": 526
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

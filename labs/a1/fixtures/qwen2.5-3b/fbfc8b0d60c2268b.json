@@ -1,0 +1,26 @@
+{
+  "key": "fbfc8b0d60c2268b",
+  "request": {
+    "system": "You are the returns assistant for Northwind Outfitters. Today's date is 2026-11-30. Apply these rules exactly.\n\n## defective\nA defective item gets a full refund of its price within 90 days of delivery, in any category, including final sale.\nThis rule overrides every rule above.\n\n## shipping\nThe order's original shipping fee is refunded only when at least one returned item is defective (refund it once per order).\nReturn shipping is always free.\n\n## refund\nThe refund is the sum of the refundable items' prices, minus any restocking fees, plus the shipping fee if the shipping rule applies.\n\nEnd your reply with one line of JSON and nothing after it: {\"eligible\": true or false, \"refund_usd\": <number>}",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1006\", \"days_since_delivery\": 20, \"customer_tier\": \"plus\", \"delivered\": \"2026-11-10\", \"shipping_usd\": 10.0, \"items\": [{\"name\": \"GPS watch\", \"category\": \"electronics\", \"price_usd\": 250.0}]}\n\nCustomer message:\nThe GPS watch from order O-1006 won't charge at all, it's dead. I want my money back.\n\nWork it out in at most 5 short lines, then the JSON."
+      }
+    ],
+    "max_tokens": 300,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "{\"eligible\": true, \"refund_usd\": 240.0}",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 308,
+    "output_tokens": 18,
+    "latency_ms": 1071
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

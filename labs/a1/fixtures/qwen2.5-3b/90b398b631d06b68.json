@@ -1,0 +1,26 @@
+{
+  "key": "90b398b631d06b68",
+  "request": {
+    "system": "Split a returns request into subtasks: one per item the customer wants to return. Use the item's exact name from the order record and its condition: unused, opened, worn or defective.\nReply with only a JSON list, like [{\"item\": \"fleece\", \"condition\": \"unused\"}].",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1004\", \"days_since_delivery\": 8, \"customer_tier\": \"standard\", \"delivered\": \"2026-11-22\", \"shipping_usd\": 5.0, \"items\": [{\"name\": \"headlamp\", \"category\": \"electronics\", \"price_usd\": 40.0}]}\n\nCustomer message:\nThe headlamp from order O-1004 flickers and turns off by itself. It's faulty. What can you refund?"
+      }
+    ],
+    "max_tokens": 150,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "[]",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 191,
+    "output_tokens": 2,
+    "latency_ms": 467
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

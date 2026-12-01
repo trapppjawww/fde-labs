@@ -1,0 +1,26 @@
+{
+  "key": "ad30d9a0428f7f34",
+  "request": {
+    "system": "Label a returns request with exactly one word:\ndefective - the customer says an item is broken, faulty or damaged (only one item in the request)\nmulti_item - the customer wants to return two or more items\nelectronics, apparel, software or final_sale - otherwise, the category of the single item in the order record\nReply with the label only.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1006\", \"days_since_delivery\": 20, \"customer_tier\": \"plus\", \"delivered\": \"2026-11-10\", \"shipping_usd\": 10.0, \"items\": [{\"name\": \"GPS watch\", \"category\": \"electronics\", \"price_usd\": 250.0}]}\n\nCustomer message:\nPlus member here. I opened and tried the GPS watch from O-1006 and I don't like the screen. Return please."
+      }
+    ],
+    "max_tokens": 5,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "defective",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 205,
+    "output_tokens": 3,
+    "latency_ms": 491
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

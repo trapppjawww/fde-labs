@@ -1,0 +1,26 @@
+{
+  "key": "e02fedd8ae4c4376",
+  "request": {
+    "system": "Extract the facts of a return request. For each item the customer wants to return, give its exact name from the order record and its condition: unused (new, unworn, sealed, never redeemed), opened (opened, downloaded, tried but works), worn (worn or used), or defective (broken, faulty, damaged on arrival).\nReply with only a JSON list, like [{\"item\": \"fleece\", \"condition\": \"unused\"}].",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1012\", \"days_since_delivery\": 4, \"customer_tier\": \"standard\", \"delivered\": \"2026-11-26\", \"shipping_usd\": 7.0, \"items\": [{\"name\": \"wool socks 3-pack\", \"category\": \"final_sale\", \"price_usd\": 18.0}, {\"name\": \"daypack\", \"category\": \"apparel\", \"price_usd\": 140.0}]}\n\nCustomer message:\nOrder O-1012: the socks arrived with a hole in them (defective), and I'd also like to return the daypack, unused, I changed my mind."
+      }
+    ],
+    "max_tokens": 150,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "[\n    {\"item\": \"wool socks 3-pack\", \"condition\": \"defective\"},\n    {\"item\": \"daypack\", \"condition\": \"unused\"}\n]",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 262,
+    "output_tokens": 36,
+    "latency_ms": 1722
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

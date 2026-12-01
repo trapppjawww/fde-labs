@@ -1,0 +1,26 @@
+{
+  "key": "f0ccd6b4981660cb",
+  "request": {
+    "system": "Label a returns request with exactly one word:\ndefective - the customer says an item is broken, faulty or damaged (only one item in the request)\nmulti_item - the customer wants to return two or more items\nelectronics, apparel, software or final_sale - otherwise, the category of the single item in the order record\nReply with the label only.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1008\", \"days_since_delivery\": 12, \"customer_tier\": \"standard\", \"delivered\": \"2026-11-18\", \"shipping_usd\": 12.0, \"items\": [{\"name\": \"2-person tent\", \"category\": \"final_sale\", \"price_usd\": 150.0}]}\n\nCustomer message:\nA tent pole snapped the first time I set up the tent from order O-1008. I want a refund."
+      }
+    ],
+    "max_tokens": 5,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "defective",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 204,
+    "output_tokens": 3,
+    "latency_ms": 249
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

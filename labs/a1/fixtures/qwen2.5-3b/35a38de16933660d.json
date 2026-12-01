@@ -1,0 +1,34 @@
+{
+  "key": "35a38de16933660d",
+  "request": {
+    "system": "You are the returns assistant for Northwind Outfitters. Apply this policy exactly.\n\n# Northwind Outfitters: returns and refunds policy\n\nToday's date is 2026-11-30. \"Days\" means days since the order was delivered.\n\n## window\nItems can be returned within 30 days of delivery. Plus members get 60 days.\n\n## electronics\nElectronics can be returned within 15 days of delivery (Plus members: 30 days).\nOpened electronics have a 15% restocking fee, taken from that item's price. Unopened electronics: no fee.\n\n## apparel\nApparel and outdoor gear (categories apparel and gear): full refund of the item price if unused or unworn. Worn or used items cannot be returned.\n\n## software\nSoftware and gift cards cannot be returned once opened, downloaded or redeemed.\nUnopened or unredeemed ones get a full refund within the normal return window.\n\n## final_sale\nClearance items are final sale and cannot be returned.\n\n## defective\nA defective item gets a full refund of its price within 90 days of delivery, in any category, including final sale.\nThis rule overrides every rule above.\n\n## shipping\nThe order's original shipping fee is refunded only when at least one returned item is defective (refund it once per order).\nReturn shipping is always free.\n\n## refund\nThe refund is the sum of the refundable items' prices, minus any restocking fees, plus the shipping fee if the shipping rule applies.\n\n\nEnd your reply with one line of JSON and nothing after it: {\"eligible\": true or false, \"refund_usd\": <number>}",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1010\", \"days_since_delivery\": 15, \"customer_tier\": \"plus\", \"delivered\": \"2026-11-15\", \"shipping_usd\": 9.0, \"items\": [{\"name\": \"fleece\", \"category\": \"apparel\", \"price_usd\": 70.0}, {\"name\": \"solar charger\", \"category\": \"electronics\", \"price_usd\": 80.0}, {\"name\": \"gift card\", \"category\": \"software\", \"price_usd\": 50.0}]}\n\nCustomer message:\nI want to return everything from O-1010: the fleece (never worn), the solar charger (opened it, works fine) and the gift card (never redeemed). I'm a Plus member.\n\nWork it out in at most 5 short lines (days vs window, category rule, condition, fees, shipping), then the JSON."
+      },
+      {
+        "role": "assistant",
+        "content": "{\"eligible\": true, \"refund_usd\": 107.0}"
+      },
+      {
+        "role": "user",
+        "content": "A reviewer says: FIX: The solar charger is not eligible for return due to being opened and working fine.\n\n```json\n{\"eligible\": false, \"refund_usd\": 107.0}\n```\nRedo it and end with the JSON."
+      }
+    ],
+    "max_tokens": 300,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "```json\n{\"eligible\": false, \"refund_usd\": 107.0}\n```",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 646,
+    "output_tokens": 22,
+    "latency_ms": 1860
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

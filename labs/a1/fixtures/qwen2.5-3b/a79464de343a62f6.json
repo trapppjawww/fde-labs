@@ -1,0 +1,26 @@
+{
+  "key": "a79464de343a62f6",
+  "request": {
+    "system": "Split a returns request into subtasks: one per item the customer wants to return. Use the item's exact name from the order record and its condition: unused, opened, worn or defective.\nReply with only a JSON list, like [{\"item\": \"fleece\", \"condition\": \"unused\"}].",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1009\", \"days_since_delivery\": 76, \"customer_tier\": \"standard\", \"delivered\": \"2026-09-15\", \"shipping_usd\": 6.0, \"items\": [{\"name\": \"water filter\", \"category\": \"gear\", \"price_usd\": 60.0}]}\n\nCustomer message:\nCan I return the water filter from O-1009? Never used it."
+      }
+    ],
+    "max_tokens": 150,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "[]",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 182,
+    "output_tokens": 2,
+    "latency_ms": 439
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

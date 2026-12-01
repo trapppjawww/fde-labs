@@ -1,0 +1,26 @@
+{
+  "key": "1dd62fd1a2ce8c73",
+  "request": {
+    "system": "Label a returns request with exactly one word:\ndefective - the customer says an item is broken, faulty or damaged (only one item in the request)\nmulti_item - the customer wants to return two or more items\nelectronics, apparel, software or final_sale - otherwise, the category of the single item in the order record\nReply with the label only.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1001\", \"days_since_delivery\": 10, \"customer_tier\": \"standard\", \"delivered\": \"2026-11-20\", \"shipping_usd\": 8.0, \"items\": [{\"name\": \"hiking boots\", \"category\": \"apparel\", \"price_usd\": 120.0}]}\n\nCustomer message:\nHi, I'd like to return the hiking boots from order O-1001. I tried them on at home and they're too small. Never worn outside, tags still on."
+      }
+    ],
+    "max_tokens": 5,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "defective",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 216,
+    "output_tokens": 3,
+    "latency_ms": 882
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

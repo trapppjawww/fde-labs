@@ -1,0 +1,26 @@
+{
+  "key": "2b991befec5a5885",
+  "request": {
+    "system": "Extract the facts of a return request. For each item the customer wants to return, give its exact name from the order record and its condition: unused (new, unworn, sealed, never redeemed), opened (opened, downloaded, tried but works), worn (worn or used), or defective (broken, faulty, damaged on arrival).\nReply with only a JSON list, like [{\"item\": \"fleece\", \"condition\": \"unused\"}].",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1003\", \"days_since_delivery\": 41, \"customer_tier\": \"plus\", \"delivered\": \"2026-10-20\", \"shipping_usd\": 0.0, \"items\": [{\"name\": \"rain jacket\", \"category\": \"apparel\", \"price_usd\": 90.0}]}\n\nCustomer message:\nI'm a Plus member. I want to return the unworn rain jacket from order O-1003."
+      }
+    ],
+    "max_tokens": 150,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "[\n  {\n    \"item\": \"rain jacket\",\n    \"condition\": \"unopened\"\n  }\n]",
+    "model": "qwen2.5:0.5b",
+    "provider": "ollama",
+    "input_tokens": 219,
+    "output_tokens": 23,
+    "latency_ms": 399
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

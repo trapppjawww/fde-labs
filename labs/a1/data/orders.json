@@ -1,0 +1,14 @@
+{
+  "O-1001": {"customer_tier": "standard", "delivered": "2026-11-20", "shipping_usd": 8.0, "items": [{"name": "hiking boots", "category": "apparel", "price_usd": 120.0}]},
+  "O-1002": {"customer_tier": "standard", "delivered": "2026-10-20", "shipping_usd": 0.0, "items": [{"name": "rain jacket", "category": "apparel", "price_usd": 90.0}]},
+  "O-1003": {"customer_tier": "plus", "delivered": "2026-10-20", "shipping_usd": 0.0, "items": [{"name": "rain jacket", "category": "apparel", "price_usd": 90.0}]},
+  "O-1004": {"customer_tier": "standard", "delivered": "2026-11-22", "shipping_usd": 5.0, "items": [{"name": "headlamp", "category": "electronics", "price_usd": 40.0}]},
+  "O-1005": {"customer_tier": "standard", "delivered": "2026-11-10", "shipping_usd": 0.0, "items": [{"name": "GPS watch", "category": "electronics", "price_usd": 250.0}]},
+  "O-1006": {"customer_tier": "plus", "delivered": "2026-11-10", "shipping_usd": 10.0, "items": [{"name": "GPS watch", "category": "electronics", "price_usd": 250.0}]},
+  "O-1007": {"customer_tier": "standard", "delivered": "2026-11-25", "shipping_usd": 0.0, "items": [{"name": "trail map app license", "category": "software", "price_usd": 15.0}]},
+  "O-1008": {"customer_tier": "standard", "delivered": "2026-11-18", "shipping_usd": 12.0, "items": [{"name": "2-person tent", "category": "final_sale", "price_usd": 150.0}]},
+  "O-1009": {"customer_tier": "standard", "delivered": "2026-09-15", "shipping_usd": 6.0, "items": [{"name": "water filter", "category": "gear", "price_usd": 60.0}]},
+  "O-1010": {"customer_tier": "plus", "delivered": "2026-11-15", "shipping_usd": 9.0, "items": [{"name": "fleece", "category": "apparel", "price_usd": 70.0}, {"name": "solar charger", "category": "electronics", "price_usd": 80.0}, {"name": "gift card", "category": "software", "price_usd": 50.0}]},
+  "O-1011": {"customer_tier": "plus", "delivered": "2026-08-20", "shipping_usd": 0.0, "items": [{"name": "camp stove", "category": "gear", "price_usd": 110.0}]},
+  "O-1012": {"customer_tier": "standard", "delivered": "2026-11-26", "shipping_usd": 7.0, "items": [{"name": "wool socks 3-pack", "category": "final_sale", "price_usd": 18.0}, {"name": "daypack", "category": "apparel", "price_usd": 140.0}]}
+}

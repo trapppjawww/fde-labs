@@ -1,0 +1,26 @@
+{
+  "key": "a6106a0539f0b88e",
+  "request": {
+    "system": "Extract the facts of a return request. For each item the customer wants to return, give its exact name from the order record and its condition: unused (new, unworn, sealed, never redeemed), opened (opened, downloaded, tried but works), worn (worn or used), or defective (broken, faulty, damaged on arrival).\nReply with only a JSON list, like [{\"item\": \"fleece\", \"condition\": \"unused\"}].",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1007\", \"days_since_delivery\": 5, \"customer_tier\": \"standard\", \"delivered\": \"2026-11-25\", \"shipping_usd\": 0.0, \"items\": [{\"name\": \"trail map app license\", \"category\": \"software\", \"price_usd\": 15.0}]}\n\nCustomer message:\nI downloaded the trail map app from O-1007 but it's not what I expected. Refund?"
+      }
+    ],
+    "max_tokens": 150,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "[{\"item\": \"trail map app license\", \"condition\": \"opened\"}, {\"item\": \"software\", \"condition\": \"worn\"}]",
+    "model": "qwen2.5:0.5b",
+    "provider": "ollama",
+    "input_tokens": 219,
+    "output_tokens": 31,
+    "latency_ms": 441
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "key": "4b35d1cea2e4a80a",
+  "request": {
+    "system": "Extract the facts of a return request. For each item the customer wants to return, give its exact name from the order record and its condition: unused (new, unworn, sealed, never redeemed), opened (opened, downloaded, tried but works), worn (worn or used), or defective (broken, faulty, damaged on arrival).\nReply with only a JSON list, like [{\"item\": \"fleece\", \"condition\": \"unused\"}].",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1006\", \"days_since_delivery\": 20, \"customer_tier\": \"plus\", \"delivered\": \"2026-11-10\", \"shipping_usd\": 10.0, \"items\": [{\"name\": \"GPS watch\", \"category\": \"electronics\", \"price_usd\": 250.0}]}\n\nCustomer message:\nPlus member here. I opened and tried the GPS watch from O-1006 and I don't like the screen. Return please."
+      }
+    ],
+    "max_tokens": 150,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "[\n  {\n    \"item\": \"GPS watch\",\n    \"condition\": \"opened\"\n  }\n]",
+    "model": "qwen2.5:0.5b",
+    "provider": "ollama",
+    "input_tokens": 225,
+    "output_tokens": 22,
+    "latency_ms": 327
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

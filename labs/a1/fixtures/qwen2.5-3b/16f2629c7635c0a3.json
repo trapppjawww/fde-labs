@@ -1,0 +1,42 @@
+{
+  "key": "16f2629c7635c0a3",
+  "request": {
+    "system": "You are the returns agent for Northwind Outfitters. Today is 2026-11-30. You can't see the order or the policy until you look them up. Reply with exactly ONE JSON action per turn and nothing else:\n{\"tool\": \"get_order\", \"args\": {\"order_id\": \"O-1234\"}}\n{\"tool\": \"get_policy\", \"args\": {\"section\": \"window|electronics|apparel|software|final_sale|defective|shipping|refund\"}}\n{\"tool\": \"calculator\", \"args\": {\"expression\": \"80 * 0.85 + 70\"}}\n{\"tool\": \"final_answer\", \"args\": {\"eligible\": true, \"refund_usd\": 123.45}}\nLook up the order and every policy section that applies before answering.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Plus member here. I opened and tried the GPS watch from O-1006 and I don't like the screen. Return please."
+      },
+      {
+        "role": "assistant",
+        "content": "{\"tool\": \"get_order\", \"args\": {\"order_id\": \"O-1006\"}}"
+      },
+      {
+        "role": "user",
+        "content": "Observation: {\"order_id\": \"O-1006\", \"days_since_delivery\": 20, \"customer_tier\": \"plus\", \"delivered\": \"2026-11-10\", \"shipping_usd\": 10.0, \"items\": [{\"name\": \"GPS watch\", \"category\": \"electronics\", \"price_usd\": 250.0}]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"tool\": \"get_policy\", \"args\": {\"section\": \"window|electronics|apparel|software|final_sale|defective|shipping|refund\"}}"
+      },
+      {
+        "role": "user",
+        "content": "Observation: unknown section; choose one of: window, electronics, apparel, software, final_sale, defective, shipping, refund"
+      }
+    ],
+    "max_tokens": 120,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "{\"tool\": \"get_policy\", \"args\": {\"section\": \"defective\"}}",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 406,
+    "output_tokens": 18,
+    "latency_ms": 965
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

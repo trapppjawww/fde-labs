@@ -1,0 +1,26 @@
+{
+  "key": "da19bfedc9a28a0f",
+  "request": {
+    "system": "Label a returns request with exactly one word:\ndefective - the customer says an item is broken, faulty or damaged (only one item in the request)\nmulti_item - the customer wants to return two or more items\nelectronics, apparel, software or final_sale - otherwise, the category of the single item in the order record\nReply with the label only.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1012\", \"days_since_delivery\": 4, \"customer_tier\": \"standard\", \"delivered\": \"2026-11-26\", \"shipping_usd\": 7.0, \"items\": [{\"name\": \"wool socks 3-pack\", \"category\": \"final_sale\", \"price_usd\": 18.0}, {\"name\": \"daypack\", \"category\": \"apparel\", \"price_usd\": 140.0}]}\n\nCustomer message:\nOrder O-1012: the socks arrived with a hole in them (defective), and I'd also like to return the daypack, unused, I changed my mind."
+      }
+    ],
+    "max_tokens": 5,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "defective",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 242,
+    "output_tokens": 3,
+    "latency_ms": 311
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

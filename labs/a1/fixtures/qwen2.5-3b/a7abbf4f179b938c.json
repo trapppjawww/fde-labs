@@ -1,0 +1,26 @@
+{
+  "key": "a7abbf4f179b938c",
+  "request": {
+    "system": "Split a returns request into subtasks: one per item the customer wants to return. Use the item's exact name from the order record and its condition: unused, opened, worn or defective.\nReply with only a JSON list, like [{\"item\": \"fleece\", \"condition\": \"unused\"}].",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order record:\n{\"order_id\": \"O-1001\", \"days_since_delivery\": 10, \"customer_tier\": \"standard\", \"delivered\": \"2026-11-20\", \"shipping_usd\": 8.0, \"items\": [{\"name\": \"hiking boots\", \"category\": \"apparel\", \"price_usd\": 120.0}]}\n\nCustomer message:\nHi, I'd like to return the hiking boots from order O-1001. I tried them on at home and they're too small. Never worn outside, tags still on."
+      }
+    ],
+    "max_tokens": 150,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "[{\"item\": \"hiking boots\", \"condition\": \"unused\"}]",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 206,
+    "output_tokens": 17,
+    "latency_ms": 1353
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}
