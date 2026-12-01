@@ -1,0 +1,4 @@
+FICTIONAL DATA. Invented for the E2 lab. No real personal data.
+
+Sealed holdout dump (fictional). Do not tune the write-up to this folder.
+All people, companies, emails, phones, orders and invoices were invented.

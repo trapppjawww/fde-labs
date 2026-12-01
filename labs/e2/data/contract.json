@@ -1,0 +1,47 @@
+{
+  "name": "Inkwell Office cleaned sales dump",
+  "version": "1.0",
+  "updated": "2026-12-01",
+  "notice": "This contract describes cleaned, fictional lab data only. No real personal data.",
+  "tables": {
+    "customers": {
+      "key": "customer_id",
+      "required": ["customer_id", "name", "email"],
+      "fields": {
+        "customer_id": {"type": "string", "pattern": "^CUS-\\d{3}$"},
+        "name": {"type": "string", "min_length": 1},
+        "email": {"type": "string", "format": "email"},
+        "phone": {"type": "string", "pattern": "^\\+1-555-010-\\d{4}$"}
+      }
+    },
+    "orders": {
+      "key": "order_id",
+      "required": ["order_id", "customer_id", "placed_on", "status", "total_usd"],
+      "fields": {
+        "order_id": {"type": "string", "pattern": "^ORD-\\d{3}$"},
+        "customer_id": {"type": "string", "pattern": "^CUS-\\d{3}$"},
+        "placed_on": {"type": "date"},
+        "status": {"type": "enum", "values": ["shipped", "delivered", "processing", "cancelled"]},
+        "total_usd": {"type": "number", "min": 0}
+      }
+    },
+    "invoices": {
+      "key": "invoice_id",
+      "required": ["invoice_id", "order_id", "issued_on", "amount_usd"],
+      "fields": {
+        "invoice_id": {"type": "string", "pattern": "^INV-\\d{4}$"},
+        "order_id": {"type": "string", "pattern": "^ORD-\\d{3}$"},
+        "issued_on": {"type": "date"},
+        "amount_usd": {"type": "number", "min": 0}
+      }
+    }
+  },
+  "rules": [
+    "Every email uses a reserved .example or .test domain.",
+    "Every phone, when present, is in the fictional +1-555-010-xxxx range.",
+    "Every order.customer_id must exist in customers.",
+    "Every invoice.order_id must exist in orders.",
+    "Keys are unique within each table.",
+    "Dates are ISO 8601 (YYYY-MM-DD). Money is a number of USD, not a string."
+  ]
+}

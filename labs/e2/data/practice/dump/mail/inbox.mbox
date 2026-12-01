@@ -1,0 +1,91 @@
+From MAILER-DAEMON Tue Dec  1 20:31:56 2026
+From: hello@paperlantern.example
+To: orders@inkwell.example
+Subject: Please place an order
+Date: Tue, 01 Dec 2026 09:15:00 -0800
+Message-ID: <179615711648.421408.14449739799185355718@inkwell.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello,
+
+Please place order ORD-112 for account CUS-006, Paper Lantern Co.
+Total USD 31.00, placed 2026-12-01, status processing.
+Phone +1-555-010-0105.
+
+Thanks,
+Rowan Hale
+Paper Lantern Co.
+hello@paperlantern.example
+
+FICTIONAL DATA. Invented for the E2 lab. No real personal data.
+
+From MAILER-DAEMON Tue Dec  1 20:31:56 2026
+From: pay@northwind.example
+To: orders@inkwell.example
+Subject: Cancel ORD-108
+Date: Mon, 30 Nov 2026 14:02:00 -0800
+Message-ID: <179615711649.421408.15524876837340966975@inkwell.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Please cancel order ORD-108. We no longer need the chair mat.
+Casey Bram
+Northwind Traders
+pay@northwind.example
+
+FICTIONAL DATA. Invented for the E2 lab. No real personal data.
+
+From MAILER-DAEMON Tue Dec  1 20:31:56 2026
+From: ellis.dunbar@litware.example
+To: support@inkwell.example
+Subject: Our billing phone
+Date: Fri, 20 Nov 2026 11:00:00 -0800
+Message-ID: <179615711649.421408.14227127728526366010@inkwell.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi, please use billing@litware.example for Litware invoices.
+Direct line is (555) 010-0102.
+
+Ellis Dunbar
+Litware
++1 555 010 0102
+
+FICTIONAL DATA. Invented for the E2 lab. No real personal data.
+
+From MAILER-DAEMON Tue Dec  1 20:31:56 2026
+From: billing@contoso.example
+To: orders@inkwell.example
+Subject: Re: ORD-100
+Date: Wed, 18 Nov 2026 16:40:00 -0800
+Message-ID: <179615711649.421408.17323214065549407906@inkwell.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Thanks, we already have ORD-100 in the warehouse file — no new order.
+Just confirming.
+
+FICTIONAL DATA. Invented for the E2 lab. No real personal data.
+
+From MAILER-DAEMON Tue Dec  1 20:31:56 2026
+From: samira.quill@adventureworks.example
+To: support@inkwell.example
+Subject: Thanks
+Date: Thu, 19 Nov 2026 08:10:00 -0800
+Message-ID: <179615711649.421408.7466395250438399263@inkwell.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks for the folders, nothing to change on the account.
+
+Samira Quill
+Adventure Works
+
+FICTIONAL DATA. Invented for the E2 lab. No real personal data.
+

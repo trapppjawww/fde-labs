@@ -1,0 +1,11 @@
+﻿Account ID,Account Name,emial,Phone,Notes
+CUS-001,Contoso LLC,billing@contoso.example,(555) 010-0100,FICTIONAL DATA. Invented for the E2 lab. No real personal data.
+,CONTOSO,billing@contoso.example,5550100100,duplicate of Contoso
+acct-001,"Contoso, LLC",billing@contoso.example,555-010-0100,
+CUS-002,Fabrikam Inc,accounts@fabrikam.example,555-010-0101,
+CUS-002,"Fabrikam, Inc.",accounts@fabrikam.example,+1 555 010 0101,same firm
+,Litware,billing@litware.example,,legacy CUS-003; phone missing
+acct-004,Adventure Works,finance@adventureworks.example,555-010-0103,
+CUS-005,Northwind Traders,pay@northwind.example,555-010-0104,
+,Ghost Row,N/A,N/A,leftover test row; drop it
+,,,,

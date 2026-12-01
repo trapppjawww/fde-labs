@@ -1,0 +1,59 @@
+From MAILER-DAEMON Tue Dec  1 20:31:56 2026
+From: orders@quillgarden.example
+To: orders@inkwell.example
+Subject: New order ORD-207
+Date: Tue, 01 Dec 2026 10:05:00 -0800
+Message-ID: <179615711649.421408.13624328831803158497@inkwell.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Please place ORD-207 for account CUS-106, Quill Garden.
+Total USD 44.00, placed 2026-12-01, status processing.
+Phone +1-555-010-0205.
+
+FICTIONAL DATA. Invented for the E2 lab. No real personal data.
+
+From MAILER-DAEMON Tue Dec  1 20:31:56 2026
+From: pay@harborpine.example
+To: orders@inkwell.example
+Subject: Please cancel ORD-204
+Date: Mon, 30 Nov 2026 17:20:00 -0800
+Message-ID: <179615711649.421408.13622738284233856287@inkwell.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Cancel ORD-204, the desk chair is no longer needed.
+
+FICTIONAL DATA. Invented for the E2 lab. No real personal data.
+
+From MAILER-DAEMON Tue Dec  1 20:31:56 2026
+From: hello@cedarandtwine.example
+To: support@inkwell.example
+Subject: Billing phone
+Date: Tue, 20 Oct 2026 09:00:00 -0800
+Message-ID: <179615711649.421408.12864231966478542907@inkwell.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Please reach Cedar & Twine at (555) 010-0202.
+Invoices go to hello@cedarandtwine.example.
+
+FICTIONAL DATA. Invented for the E2 lab. No real personal data.
+
+From MAILER-DAEMON Tue Dec  1 20:31:56 2026
+From: ap@blueharbor.example
+To: support@inkwell.example
+Subject: Thanks
+Date: Sat, 07 Nov 2026 12:00:00 -0800
+Message-ID: <179615711649.421408.15901867453432076296@inkwell.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+All good on our side, no changes.
+
+FICTIONAL DATA. Invented for the E2 lab. No real personal data.
+

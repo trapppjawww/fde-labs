@@ -1,0 +1,8 @@
+﻿Account ID,Account Name,emial,Phone,Notes
+CUS-101,Umbrella Supplies,billing@umbrellasupplies.example,555-010-0200,FICTIONAL DATA. Invented for the E2 lab. No real personal data.
+,UMBRELLA SUPPLIES,billing@umbrellasupplies.example,(555) 010-0200,duplicate
+CUS-102,Blue Harbor Depot,ap@blueharbor.example,+1 555 010 0201,
+,Cedar & Twine,hello@cedarandtwine.example,,legacy CUS-103; phone missing
+acct-104,Oakmere Desk Co.,accounts@oakmere.example,555-010-0203,
+CUS-105,Harbor & Pine,pay@harborpine.example,5550100204,
+,Ignore Me,N/A,,ghost row
