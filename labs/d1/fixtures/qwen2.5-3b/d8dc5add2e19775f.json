@@ -1,0 +1,63 @@
+{
+  "key": "d8dc5add2e19775f",
+  "request": {
+    "system": "You are the billing specialist for Northwind Outfitters. Use lookup_invoice to inspect a charge, then answer in one or two sentences with the invoice id and what the customer owes.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the total amount owed for invoice INV-44?"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_o08rgrl4",
+            "name": "lookup_invoice",
+            "arguments": {
+              "invoice_id": "INV-44"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_o08rgrl4",
+        "name": "lookup_invoice",
+        "content": "Invoice INV-44 for order O-1002 (raj.patel@globex.example): Wireless keyboard $120.00; duplicate charge (voided) $120.00 (voided). one charge voided, customer owes $120.00."
+      }
+    ],
+    "max_tokens": 250,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "lookup_invoice",
+        "description": "Look up one invoice by its id (INV-NN).",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "invoice_id": {
+              "type": "string",
+              "description": "Invoice id, e.g. 'INV-44'."
+            }
+          },
+          "required": [
+            "invoice_id"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "The total amount owed for invoice INV-44 is $120.00.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 306,
+    "output_tokens": 20,
+    "latency_ms": 1122
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

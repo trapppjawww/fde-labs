@@ -1,0 +1,53 @@
+{
+  "key": "b90cc21f29da6ffc",
+  "request": {
+    "system": "You are the billing specialist for Northwind Outfitters. Use lookup_invoice to inspect a charge, then answer in one or two sentences with the invoice id and what the customer owes.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What's on invoice INV-45 for order O-1001?"
+      }
+    ],
+    "max_tokens": 250,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "lookup_invoice",
+        "description": "Look up one invoice by its id (INV-NN).",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "invoice_id": {
+              "type": "string",
+              "description": "Invoice id, e.g. 'INV-44'."
+            }
+          },
+          "required": [
+            "invoice_id"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 206,
+    "output_tokens": 24,
+    "latency_ms": 1051,
+    "tool_calls": [
+      {
+        "id": "call_bq0pymqg",
+        "name": "lookup_invoice",
+        "arguments": {
+          "invoice_id": "INV-45"
+        }
+      }
+    ]
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

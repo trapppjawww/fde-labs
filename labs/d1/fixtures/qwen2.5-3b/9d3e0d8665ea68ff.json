@@ -1,0 +1,106 @@
+{
+  "key": "9d3e0d8665ea68ff",
+  "request": {
+    "system": "You are the returns agent for Northwind Outfitters. Today is 2026-11-30. Use tools to look up orders and policy, to open a ticket, or to ask the billing specialist about invoices and charges. When you have the answer, reply in plain language with the facts (order id, dates, amounts, ticket id). Do not invent ids.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What's the status of order O-1001?"
+      }
+    ],
+    "max_tokens": 250,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "lookup_order",
+        "description": "Look up one order by its id (O-NNNN). Returns item, amount, dates, status and customer contact details.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "order_id": {
+              "type": "string",
+              "description": "Order id, e.g. 'O-1001'."
+            }
+          },
+          "required": [
+            "order_id"
+          ]
+        }
+      },
+      {
+        "name": "lookup_policy",
+        "description": "Read one returns-policy section: window, electronics, shipping or refund.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "section": {
+              "type": "string",
+              "description": "window | electronics | shipping | refund"
+            }
+          },
+          "required": [
+            "section"
+          ]
+        }
+      },
+      {
+        "name": "create_ticket",
+        "description": "Open a support ticket on an existing order.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "order_id": {
+              "type": "string",
+              "description": "Order id to attach the ticket to."
+            },
+            "reason": {
+              "type": "string",
+              "description": "Short reason, e.g. 'damaged on arrival'."
+            }
+          },
+          "required": [
+            "order_id",
+            "reason"
+          ]
+        }
+      },
+      {
+        "name": "ask_billing",
+        "description": "Hand a billing question to the billing specialist sub-agent. Use it for invoices, double charges and what a customer owes.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string",
+              "description": "The billing question, including any invoice id."
+            }
+          },
+          "required": [
+            "question"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 462,
+    "output_tokens": 26,
+    "latency_ms": 9010,
+    "tool_calls": [
+      {
+        "id": "call_0lwtw926",
+        "name": "lookup_order",
+        "arguments": {
+          "order_id": "O-1001"
+        }
+      }
+    ]
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

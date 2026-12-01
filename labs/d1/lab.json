@@ -1,0 +1,10 @@
+{
+  "id": "d1",
+  "title": "Observability: instrument an agent with GenAI-convention traces and find a planted latency regression from traces alone",
+  "modules": ["D1", "L.8"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: recorded mode, Python 3.13; traces exported over OTLP/HTTP JSON to a local collector; agent step recorded on Ollama qwen2.5:3b (local, $0). Langfuse Cloud and Phoenix were not exercised ($0, no accounts).",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "agent step only: 6 questions, about 16 model calls; well under $0.01 on gpt-6-luna at low effort. The diagnosis work never calls a model."}
+}

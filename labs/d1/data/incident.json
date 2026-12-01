@@ -1,0 +1,2964 @@
+[
+ {
+  "trace_id": "489eeffdf64299b85b49b65137450f84",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "489eeffdf64299b85b49b65137450f84",
+    "span_id": "286b9f5d4e7cda20",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000623345547958,
+    "end_ns": 1700000625431270104,
+    "duration_ms": 2085.722,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-00-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "489eeffdf64299b85b49b65137450f84",
+    "span_id": "58d13d6cdd457ed8",
+    "parent_span_id": "286b9f5d4e7cda20",
+    "kind": "CLIENT",
+    "start_ns": 1700000623347347957,
+    "end_ns": 1700000623368531761,
+    "duration_ms": 21.184,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 264,
+     "gen_ai.usage.output_tokens": 36,
+     "gen_ai.conversation.id": "conv-00-order"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "489eeffdf64299b85b49b65137450f84",
+    "span_id": "19c1f14100caf973",
+    "parent_span_id": "286b9f5d4e7cda20",
+    "kind": "INTERNAL",
+    "start_ns": 1700000623369531761,
+    "end_ns": 1700000625397820494,
+    "duration_ms": 2028.289,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-00-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "489eeffdf64299b85b49b65137450f84",
+    "span_id": "8b5dbcf38f1c6cf2",
+    "parent_span_id": "286b9f5d4e7cda20",
+    "kind": "CLIENT",
+    "start_ns": 1700000625398820494,
+    "end_ns": 1700000625427070105,
+    "duration_ms": 28.25,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 683,
+     "gen_ai.usage.output_tokens": 61,
+     "gen_ai.conversation.id": "conv-00-order"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "3b0fe2bbef64b800c3d3a6761cce22f5",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "3b0fe2bbef64b800c3d3a6761cce22f5",
+    "span_id": "abb92e4766a6a61b",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000103979164142,
+    "end_ns": 1700000105976251796,
+    "duration_ms": 1997.088,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-01-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "3b0fe2bbef64b800c3d3a6761cce22f5",
+    "span_id": "605cd6aeec1fe505",
+    "parent_span_id": "abb92e4766a6a61b",
+    "kind": "CLIENT",
+    "start_ns": 1700000103980964141,
+    "end_ns": 1700000104023083701,
+    "duration_ms": 42.12,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 699,
+     "gen_ai.usage.output_tokens": 21,
+     "gen_ai.conversation.id": "conv-01-order"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "3b0fe2bbef64b800c3d3a6761cce22f5",
+    "span_id": "5665a0198c82e8ad",
+    "parent_span_id": "abb92e4766a6a61b",
+    "kind": "INTERNAL",
+    "start_ns": 1700000104024083701,
+    "end_ns": 1700000105941026343,
+    "duration_ms": 1916.943,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-01-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "3b0fe2bbef64b800c3d3a6761cce22f5",
+    "span_id": "efc84af8431f4f70",
+    "parent_span_id": "abb92e4766a6a61b",
+    "kind": "CLIENT",
+    "start_ns": 1700000105942026343,
+    "end_ns": 1700000105972051797,
+    "duration_ms": 30.025,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 202,
+     "gen_ai.usage.output_tokens": 64,
+     "gen_ai.conversation.id": "conv-01-order"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "4ae5cd678a049301d2c1d482a1d8c36b",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "4ae5cd678a049301d2c1d482a1d8c36b",
+    "span_id": "c1625c8130e6f636",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000883565486527,
+    "end_ns": 1700000885706124108,
+    "duration_ms": 2140.638,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-02-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "4ae5cd678a049301d2c1d482a1d8c36b",
+    "span_id": "2654b94ee049ad38",
+    "parent_span_id": "c1625c8130e6f636",
+    "kind": "CLIENT",
+    "start_ns": 1700000883567286526,
+    "end_ns": 1700000883610808834,
+    "duration_ms": 43.522,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 434,
+     "gen_ai.usage.output_tokens": 57,
+     "gen_ai.conversation.id": "conv-02-order"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "4ae5cd678a049301d2c1d482a1d8c36b",
+    "span_id": "109b4c13a317523f",
+    "parent_span_id": "c1625c8130e6f636",
+    "kind": "INTERNAL",
+    "start_ns": 1700000883611808834,
+    "end_ns": 1700000885682237071,
+    "duration_ms": 2070.428,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-02-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "4ae5cd678a049301d2c1d482a1d8c36b",
+    "span_id": "7494922793cb003a",
+    "parent_span_id": "c1625c8130e6f636",
+    "kind": "CLIENT",
+    "start_ns": 1700000885683237071,
+    "end_ns": 1700000885701924109,
+    "duration_ms": 18.687,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 231,
+     "gen_ai.usage.output_tokens": 21,
+     "gen_ai.conversation.id": "conv-02-order"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "14e8a2ceb564a0696f65a170c0461190",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "14e8a2ceb564a0696f65a170c0461190",
+    "span_id": "ada5baaf1864fe83",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000010913483487,
+    "end_ns": 1700000012895952314,
+    "duration_ms": 1982.469,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-03-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "14e8a2ceb564a0696f65a170c0461190",
+    "span_id": "6de7e41a54743bb5",
+    "parent_span_id": "ada5baaf1864fe83",
+    "kind": "CLIENT",
+    "start_ns": 1700000010915283486,
+    "end_ns": 1700000010939131669,
+    "duration_ms": 23.848,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 590,
+     "gen_ai.usage.output_tokens": 63,
+     "gen_ai.conversation.id": "conv-03-order"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "14e8a2ceb564a0696f65a170c0461190",
+    "span_id": "922df70a6549de72",
+    "parent_span_id": "ada5baaf1864fe83",
+    "kind": "INTERNAL",
+    "start_ns": 1700000010940131669,
+    "end_ns": 1700000012866766641,
+    "duration_ms": 1926.635,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-03-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "14e8a2ceb564a0696f65a170c0461190",
+    "span_id": "0e13ce84ed7f845a",
+    "parent_span_id": "ada5baaf1864fe83",
+    "kind": "CLIENT",
+    "start_ns": 1700000012867766641,
+    "end_ns": 1700000012891752315,
+    "duration_ms": 23.986,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 229,
+     "gen_ai.usage.output_tokens": 53,
+     "gen_ai.conversation.id": "conv-03-order"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "f5a68c6d527e1a840dcc907ffb07f123",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "f5a68c6d527e1a840dcc907ffb07f123",
+    "span_id": "b70e0ffca5224d9b",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000607718086101,
+    "end_ns": 1700000609641777909,
+    "duration_ms": 1923.692,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-04-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "f5a68c6d527e1a840dcc907ffb07f123",
+    "span_id": "83298d94e508471a",
+    "parent_span_id": "b70e0ffca5224d9b",
+    "kind": "CLIENT",
+    "start_ns": 1700000607719886100,
+    "end_ns": 1700000607744119496,
+    "duration_ms": 24.233,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 438,
+     "gen_ai.usage.output_tokens": 42,
+     "gen_ai.conversation.id": "conv-04-order"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "f5a68c6d527e1a840dcc907ffb07f123",
+    "span_id": "6c1e0bfd0cbebc0b",
+    "parent_span_id": "b70e0ffca5224d9b",
+    "kind": "INTERNAL",
+    "start_ns": 1700000607745119496,
+    "end_ns": 1700000609610753807,
+    "duration_ms": 1865.634,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-04-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "f5a68c6d527e1a840dcc907ffb07f123",
+    "span_id": "d6b38b4ef9df2856",
+    "parent_span_id": "b70e0ffca5224d9b",
+    "kind": "CLIENT",
+    "start_ns": 1700000609611753807,
+    "end_ns": 1700000609637577910,
+    "duration_ms": 25.824,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 670,
+     "gen_ai.usage.output_tokens": 80,
+     "gen_ai.conversation.id": "conv-04-order"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "6f590e7333b6f1a0c9a8f428edff64ec",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "6f590e7333b6f1a0c9a8f428edff64ec",
+    "span_id": "c815db489a24b167",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000455357030966,
+    "end_ns": 1700000457294209748,
+    "duration_ms": 1937.179,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-05-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "6f590e7333b6f1a0c9a8f428edff64ec",
+    "span_id": "8f3a785a0e6b6fd2",
+    "parent_span_id": "c815db489a24b167",
+    "kind": "CLIENT",
+    "start_ns": 1700000455358830965,
+    "end_ns": 1700000455394172912,
+    "duration_ms": 35.342,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 769,
+     "gen_ai.usage.output_tokens": 79,
+     "gen_ai.conversation.id": "conv-05-order"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "6f590e7333b6f1a0c9a8f428edff64ec",
+    "span_id": "ea75e989cdbac455",
+    "parent_span_id": "c815db489a24b167",
+    "kind": "INTERNAL",
+    "start_ns": 1700000455395172912,
+    "end_ns": 1700000457250944791,
+    "duration_ms": 1855.772,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-05-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "6f590e7333b6f1a0c9a8f428edff64ec",
+    "span_id": "488c8d4f10653e4e",
+    "parent_span_id": "c815db489a24b167",
+    "kind": "CLIENT",
+    "start_ns": 1700000457251944790,
+    "end_ns": 1700000457290009749,
+    "duration_ms": 38.065,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 503,
+     "gen_ai.usage.output_tokens": 27,
+     "gen_ai.conversation.id": "conv-05-order"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "ed88bb22e17be92b12fc231628b85763",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "ed88bb22e17be92b12fc231628b85763",
+    "span_id": "f94d71655cbcfcb8",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000794118649493,
+    "end_ns": 1700000796148751645,
+    "duration_ms": 2030.102,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-06-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "ed88bb22e17be92b12fc231628b85763",
+    "span_id": "ebfebbc59b141d54",
+    "parent_span_id": "f94d71655cbcfcb8",
+    "kind": "CLIENT",
+    "start_ns": 1700000794120449492,
+    "end_ns": 1700000794164564169,
+    "duration_ms": 44.115,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 712,
+     "gen_ai.usage.output_tokens": 79,
+     "gen_ai.conversation.id": "conv-06-order"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "ed88bb22e17be92b12fc231628b85763",
+    "span_id": "da52fd8e98ecfd4c",
+    "parent_span_id": "f94d71655cbcfcb8",
+    "kind": "INTERNAL",
+    "start_ns": 1700000794165564169,
+    "end_ns": 1700000796117879344,
+    "duration_ms": 1952.315,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-06-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "ed88bb22e17be92b12fc231628b85763",
+    "span_id": "fa944147cf0ff60a",
+    "parent_span_id": "f94d71655cbcfcb8",
+    "kind": "CLIENT",
+    "start_ns": 1700000796118879344,
+    "end_ns": 1700000796144551646,
+    "duration_ms": 25.672,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 394,
+     "gen_ai.usage.output_tokens": 39,
+     "gen_ai.conversation.id": "conv-06-order"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "4a369a1ed052ef02a753f3091ca60e77",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "4a369a1ed052ef02a753f3091ca60e77",
+    "span_id": "a88b0ab54f14e813",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000970546783529,
+    "end_ns": 1700000972540748255,
+    "duration_ms": 1993.965,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-07-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "4a369a1ed052ef02a753f3091ca60e77",
+    "span_id": "b5411f68095b4298",
+    "parent_span_id": "a88b0ab54f14e813",
+    "kind": "CLIENT",
+    "start_ns": 1700000970548583528,
+    "end_ns": 1700000970591988191,
+    "duration_ms": 43.405,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 711,
+     "gen_ai.usage.output_tokens": 74,
+     "gen_ai.conversation.id": "conv-07-order"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "4a369a1ed052ef02a753f3091ca60e77",
+    "span_id": "f03e4c7427e30df5",
+    "parent_span_id": "a88b0ab54f14e813",
+    "kind": "INTERNAL",
+    "start_ns": 1700000970592988191,
+    "end_ns": 1700000972510994277,
+    "duration_ms": 1918.006,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-07-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "4a369a1ed052ef02a753f3091ca60e77",
+    "span_id": "90b4b0ac6cfa6aa5",
+    "parent_span_id": "a88b0ab54f14e813",
+    "kind": "CLIENT",
+    "start_ns": 1700000972511994277,
+    "end_ns": 1700000972536548256,
+    "duration_ms": 24.554,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 235,
+     "gen_ai.usage.output_tokens": 50,
+     "gen_ai.conversation.id": "conv-07-order"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "48014c5b877f0207fbfe11ff65b19b82",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "48014c5b877f0207fbfe11ff65b19b82",
+    "span_id": "df9b36e7ee198f83",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000445804656665,
+    "end_ns": 1700000447829819453,
+    "duration_ms": 2025.163,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-08-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "48014c5b877f0207fbfe11ff65b19b82",
+    "span_id": "9993523fba94817f",
+    "parent_span_id": "df9b36e7ee198f83",
+    "kind": "CLIENT",
+    "start_ns": 1700000445806456664,
+    "end_ns": 1700000445829127863,
+    "duration_ms": 22.671,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 624,
+     "gen_ai.usage.output_tokens": 62,
+     "gen_ai.conversation.id": "conv-08-order"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "48014c5b877f0207fbfe11ff65b19b82",
+    "span_id": "4bbbd5c07d7dfdcb",
+    "parent_span_id": "df9b36e7ee198f83",
+    "kind": "INTERNAL",
+    "start_ns": 1700000445830127863,
+    "end_ns": 1700000447794767491,
+    "duration_ms": 1964.64,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-08-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "48014c5b877f0207fbfe11ff65b19b82",
+    "span_id": "07428933d06ecb59",
+    "parent_span_id": "df9b36e7ee198f83",
+    "kind": "CLIENT",
+    "start_ns": 1700000447795767490,
+    "end_ns": 1700000447825619454,
+    "duration_ms": 29.852,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 583,
+     "gen_ai.usage.output_tokens": 25,
+     "gen_ai.conversation.id": "conv-08-order"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "8887e7a0b74357675a5de459d0927b16",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "8887e7a0b74357675a5de459d0927b16",
+    "span_id": "d23aee20c5297e7a",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000118145992150,
+    "end_ns": 1700000120125001794,
+    "duration_ms": 1979.01,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-09-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "8887e7a0b74357675a5de459d0927b16",
+    "span_id": "a7395ca2c9adf83d",
+    "parent_span_id": "d23aee20c5297e7a",
+    "kind": "CLIENT",
+    "start_ns": 1700000118147792149,
+    "end_ns": 1700000118188470840,
+    "duration_ms": 40.679,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 367,
+     "gen_ai.usage.output_tokens": 53,
+     "gen_ai.conversation.id": "conv-09-order"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "8887e7a0b74357675a5de459d0927b16",
+    "span_id": "ffedd7460774bb93",
+    "parent_span_id": "d23aee20c5297e7a",
+    "kind": "INTERNAL",
+    "start_ns": 1700000118189470840,
+    "end_ns": 1700000120100627639,
+    "duration_ms": 1911.157,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-09-order"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "8887e7a0b74357675a5de459d0927b16",
+    "span_id": "5f370c3a355870cf",
+    "parent_span_id": "d23aee20c5297e7a",
+    "kind": "CLIENT",
+    "start_ns": 1700000120101627639,
+    "end_ns": 1700000120120801795,
+    "duration_ms": 19.174,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 230,
+     "gen_ai.usage.output_tokens": 50,
+     "gen_ai.conversation.id": "conv-09-order"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "1d2a39d82cc37c16b181df40e1062f92",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "1d2a39d82cc37c16b181df40e1062f92",
+    "span_id": "046a4e2f934b379d",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000935027106301,
+    "end_ns": 1700000936996580296,
+    "duration_ms": 1969.474,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-10-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "1d2a39d82cc37c16b181df40e1062f92",
+    "span_id": "d49b82bdbb710118",
+    "parent_span_id": "046a4e2f934b379d",
+    "kind": "CLIENT",
+    "start_ns": 1700000935028906300,
+    "end_ns": 1700000935064379516,
+    "duration_ms": 35.473,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 792,
+     "gen_ai.usage.output_tokens": 45,
+     "gen_ai.conversation.id": "conv-10-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "1d2a39d82cc37c16b181df40e1062f92",
+    "span_id": "7868e73b49fec651",
+    "parent_span_id": "046a4e2f934b379d",
+    "kind": "INTERNAL",
+    "start_ns": 1700000935065379516,
+    "end_ns": 1700000936915957805,
+    "duration_ms": 1850.578,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-10-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "1d2a39d82cc37c16b181df40e1062f92",
+    "span_id": "6d951bacd1dd9429",
+    "parent_span_id": "046a4e2f934b379d",
+    "kind": "CLIENT",
+    "start_ns": 1700000936916957805,
+    "end_ns": 1700000936955761929,
+    "duration_ms": 38.804,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 432,
+     "gen_ai.usage.output_tokens": 20,
+     "gen_ai.conversation.id": "conv-10-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_policy",
+    "trace_id": "1d2a39d82cc37c16b181df40e1062f92",
+    "span_id": "4cfd88b09435e4ee",
+    "parent_span_id": "046a4e2f934b379d",
+    "kind": "INTERNAL",
+    "start_ns": 1700000936956761929,
+    "end_ns": 1700000936962460016,
+    "duration_ms": 5.698,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_policy",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-10-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "1d2a39d82cc37c16b181df40e1062f92",
+    "span_id": "99dde8661164340d",
+    "parent_span_id": "046a4e2f934b379d",
+    "kind": "CLIENT",
+    "start_ns": 1700000936963460016,
+    "end_ns": 1700000936992380297,
+    "duration_ms": 28.92,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 761,
+     "gen_ai.usage.output_tokens": 34,
+     "gen_ai.conversation.id": "conv-10-order_policy"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "4af293678cea3b5cbdd7ed3fb4e5499e",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "4af293678cea3b5cbdd7ed3fb4e5499e",
+    "span_id": "300ed7b78b8215c0",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000634998209753,
+    "end_ns": 1700000637116288434,
+    "duration_ms": 2118.079,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-11-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "4af293678cea3b5cbdd7ed3fb4e5499e",
+    "span_id": "5021170bbf58d578",
+    "parent_span_id": "300ed7b78b8215c0",
+    "kind": "CLIENT",
+    "start_ns": 1700000635000009752,
+    "end_ns": 1700000635042573137,
+    "duration_ms": 42.563,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 561,
+     "gen_ai.usage.output_tokens": 49,
+     "gen_ai.conversation.id": "conv-11-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "4af293678cea3b5cbdd7ed3fb4e5499e",
+    "span_id": "66c8862c4760febe",
+    "parent_span_id": "300ed7b78b8215c0",
+    "kind": "INTERNAL",
+    "start_ns": 1700000635043573137,
+    "end_ns": 1700000637041337581,
+    "duration_ms": 1997.764,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-11-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "4af293678cea3b5cbdd7ed3fb4e5499e",
+    "span_id": "a809aecf650b6c6d",
+    "parent_span_id": "300ed7b78b8215c0",
+    "kind": "CLIENT",
+    "start_ns": 1700000637042337580,
+    "end_ns": 1700000637081496271,
+    "duration_ms": 39.159,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 205,
+     "gen_ai.usage.output_tokens": 44,
+     "gen_ai.conversation.id": "conv-11-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_policy",
+    "trace_id": "4af293678cea3b5cbdd7ed3fb4e5499e",
+    "span_id": "f55f98a36a1c9c0a",
+    "parent_span_id": "300ed7b78b8215c0",
+    "kind": "INTERNAL",
+    "start_ns": 1700000637082496272,
+    "end_ns": 1700000637089598701,
+    "duration_ms": 7.102,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_policy",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-11-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "4af293678cea3b5cbdd7ed3fb4e5499e",
+    "span_id": "1c4526dd113d9a59",
+    "parent_span_id": "300ed7b78b8215c0",
+    "kind": "CLIENT",
+    "start_ns": 1700000637090598701,
+    "end_ns": 1700000637112088435,
+    "duration_ms": 21.49,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 724,
+     "gen_ai.usage.output_tokens": 71,
+     "gen_ai.conversation.id": "conv-11-order_policy"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "046f0834f8c827298a795f7abc452d45",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "046f0834f8c827298a795f7abc452d45",
+    "span_id": "d18d7102c0a4aa91",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000617517418794,
+    "end_ns": 1700000619596026146,
+    "duration_ms": 2078.607,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-12-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "046f0834f8c827298a795f7abc452d45",
+    "span_id": "9ba46d387e7d9e32",
+    "parent_span_id": "d18d7102c0a4aa91",
+    "kind": "CLIENT",
+    "start_ns": 1700000617519218793,
+    "end_ns": 1700000617562861213,
+    "duration_ms": 43.642,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 410,
+     "gen_ai.usage.output_tokens": 47,
+     "gen_ai.conversation.id": "conv-12-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "046f0834f8c827298a795f7abc452d45",
+    "span_id": "e0b1a2208a7c4c55",
+    "parent_span_id": "d18d7102c0a4aa91",
+    "kind": "INTERNAL",
+    "start_ns": 1700000617563861213,
+    "end_ns": 1700000619508191758,
+    "duration_ms": 1944.331,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-12-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "046f0834f8c827298a795f7abc452d45",
+    "span_id": "1f7fa043571778bb",
+    "parent_span_id": "d18d7102c0a4aa91",
+    "kind": "CLIENT",
+    "start_ns": 1700000619509191758,
+    "end_ns": 1700000619542160590,
+    "duration_ms": 32.969,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 573,
+     "gen_ai.usage.output_tokens": 56,
+     "gen_ai.conversation.id": "conv-12-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_policy",
+    "trace_id": "046f0834f8c827298a795f7abc452d45",
+    "span_id": "523b31041573445d",
+    "parent_span_id": "d18d7102c0a4aa91",
+    "kind": "INTERNAL",
+    "start_ns": 1700000619543160590,
+    "end_ns": 1700000619550865657,
+    "duration_ms": 7.705,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_policy",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-12-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "046f0834f8c827298a795f7abc452d45",
+    "span_id": "be2c3a0736f9a8e3",
+    "parent_span_id": "d18d7102c0a4aa91",
+    "kind": "CLIENT",
+    "start_ns": 1700000619551865657,
+    "end_ns": 1700000619591826147,
+    "duration_ms": 39.96,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 623,
+     "gen_ai.usage.output_tokens": 51,
+     "gen_ai.conversation.id": "conv-12-order_policy"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "7d4e98f41bb9f137f7e696bf3669c4da",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "7d4e98f41bb9f137f7e696bf3669c4da",
+    "span_id": "efc6c357e240c4b1",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000379735261808,
+    "end_ns": 1700000381888777458,
+    "duration_ms": 2153.516,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-13-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7d4e98f41bb9f137f7e696bf3669c4da",
+    "span_id": "901c6e2cbed89aff",
+    "parent_span_id": "efc6c357e240c4b1",
+    "kind": "CLIENT",
+    "start_ns": 1700000379737061807,
+    "end_ns": 1700000379769644765,
+    "duration_ms": 32.583,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 201,
+     "gen_ai.usage.output_tokens": 54,
+     "gen_ai.conversation.id": "conv-13-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "7d4e98f41bb9f137f7e696bf3669c4da",
+    "span_id": "d29c084f8b94454b",
+    "parent_span_id": "efc6c357e240c4b1",
+    "kind": "INTERNAL",
+    "start_ns": 1700000379770644765,
+    "end_ns": 1700000381806578080,
+    "duration_ms": 2035.933,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-13-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7d4e98f41bb9f137f7e696bf3669c4da",
+    "span_id": "c6f37caf8ff5657b",
+    "parent_span_id": "efc6c357e240c4b1",
+    "kind": "CLIENT",
+    "start_ns": 1700000381807578080,
+    "end_ns": 1700000381841774169,
+    "duration_ms": 34.196,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 539,
+     "gen_ai.usage.output_tokens": 49,
+     "gen_ai.conversation.id": "conv-13-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_policy",
+    "trace_id": "7d4e98f41bb9f137f7e696bf3669c4da",
+    "span_id": "dd4e41f5059665ca",
+    "parent_span_id": "efc6c357e240c4b1",
+    "kind": "INTERNAL",
+    "start_ns": 1700000381842774169,
+    "end_ns": 1700000381849797016,
+    "duration_ms": 7.023,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_policy",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-13-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7d4e98f41bb9f137f7e696bf3669c4da",
+    "span_id": "859eea9fd41b9aca",
+    "parent_span_id": "efc6c357e240c4b1",
+    "kind": "CLIENT",
+    "start_ns": 1700000381850797016,
+    "end_ns": 1700000381884577459,
+    "duration_ms": 33.78,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 381,
+     "gen_ai.usage.output_tokens": 55,
+     "gen_ai.conversation.id": "conv-13-order_policy"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "e20c2c2b65bdc7c25a12fc83cbb5bb57",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "e20c2c2b65bdc7c25a12fc83cbb5bb57",
+    "span_id": "28d3dd071279a336",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000102480452716,
+    "end_ns": 1700000104675943901,
+    "duration_ms": 2195.491,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-14-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "e20c2c2b65bdc7c25a12fc83cbb5bb57",
+    "span_id": "1b35df342ccb74e3",
+    "parent_span_id": "28d3dd071279a336",
+    "kind": "CLIENT",
+    "start_ns": 1700000102482252715,
+    "end_ns": 1700000102523237113,
+    "duration_ms": 40.984,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 764,
+     "gen_ai.usage.output_tokens": 71,
+     "gen_ai.conversation.id": "conv-14-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "e20c2c2b65bdc7c25a12fc83cbb5bb57",
+    "span_id": "cb68f1e0195e29bb",
+    "parent_span_id": "28d3dd071279a336",
+    "kind": "INTERNAL",
+    "start_ns": 1700000102524237113,
+    "end_ns": 1700000104603522120,
+    "duration_ms": 2079.285,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-14-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "e20c2c2b65bdc7c25a12fc83cbb5bb57",
+    "span_id": "c06fe66691764504",
+    "parent_span_id": "28d3dd071279a336",
+    "kind": "CLIENT",
+    "start_ns": 1700000104604522120,
+    "end_ns": 1700000104647998516,
+    "duration_ms": 43.476,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 233,
+     "gen_ai.usage.output_tokens": 73,
+     "gen_ai.conversation.id": "conv-14-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_policy",
+    "trace_id": "e20c2c2b65bdc7c25a12fc83cbb5bb57",
+    "span_id": "67fed79185ed8fb7",
+    "parent_span_id": "28d3dd071279a336",
+    "kind": "INTERNAL",
+    "start_ns": 1700000104648998516,
+    "end_ns": 1700000104652350783,
+    "duration_ms": 3.352,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_policy",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-14-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "e20c2c2b65bdc7c25a12fc83cbb5bb57",
+    "span_id": "b848fe3841dcab00",
+    "parent_span_id": "28d3dd071279a336",
+    "kind": "CLIENT",
+    "start_ns": 1700000104653350783,
+    "end_ns": 1700000104671743902,
+    "duration_ms": 18.393,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 217,
+     "gen_ai.usage.output_tokens": 48,
+     "gen_ai.conversation.id": "conv-14-order_policy"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "d54cde7f79313552c92eb14066733c19",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "d54cde7f79313552c92eb14066733c19",
+    "span_id": "27381c86382187d8",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000308186098501,
+    "end_ns": 1700000310250710271,
+    "duration_ms": 2064.612,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-15-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "d54cde7f79313552c92eb14066733c19",
+    "span_id": "baa84d0995765c3d",
+    "parent_span_id": "27381c86382187d8",
+    "kind": "CLIENT",
+    "start_ns": 1700000308187898500,
+    "end_ns": 1700000308208854692,
+    "duration_ms": 20.956,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 455,
+     "gen_ai.usage.output_tokens": 37,
+     "gen_ai.conversation.id": "conv-15-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "d54cde7f79313552c92eb14066733c19",
+    "span_id": "5270cf44b690e165",
+    "parent_span_id": "27381c86382187d8",
+    "kind": "INTERNAL",
+    "start_ns": 1700000308209854692,
+    "end_ns": 1700000310197295317,
+    "duration_ms": 1987.441,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-15-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "d54cde7f79313552c92eb14066733c19",
+    "span_id": "3633289b13e420a6",
+    "parent_span_id": "27381c86382187d8",
+    "kind": "CLIENT",
+    "start_ns": 1700000310198295317,
+    "end_ns": 1700000310218172232,
+    "duration_ms": 19.877,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 552,
+     "gen_ai.usage.output_tokens": 38,
+     "gen_ai.conversation.id": "conv-15-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_policy",
+    "trace_id": "d54cde7f79313552c92eb14066733c19",
+    "span_id": "3941b48a88eca595",
+    "parent_span_id": "27381c86382187d8",
+    "kind": "INTERNAL",
+    "start_ns": 1700000310219172232,
+    "end_ns": 1700000310222970359,
+    "duration_ms": 3.798,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_policy",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-15-order_policy"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "d54cde7f79313552c92eb14066733c19",
+    "span_id": "9afcab9c220a3cec",
+    "parent_span_id": "27381c86382187d8",
+    "kind": "CLIENT",
+    "start_ns": 1700000310223970359,
+    "end_ns": 1700000310246510272,
+    "duration_ms": 22.54,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 740,
+     "gen_ai.usage.output_tokens": 80,
+     "gen_ai.conversation.id": "conv-15-order_policy"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "c0b4aafa4d2b6d4b1ffaede299f82d16",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "c0b4aafa4d2b6d4b1ffaede299f82d16",
+    "span_id": "0d54fe0437f49dc7",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000709839962430,
+    "end_ns": 1700000711905110946,
+    "duration_ms": 2065.149,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-16-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "c0b4aafa4d2b6d4b1ffaede299f82d16",
+    "span_id": "8b8fc867570d3b86",
+    "parent_span_id": "0d54fe0437f49dc7",
+    "kind": "CLIENT",
+    "start_ns": 1700000709841762429,
+    "end_ns": 1700000709878733318,
+    "duration_ms": 36.971,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 501,
+     "gen_ai.usage.output_tokens": 49,
+     "gen_ai.conversation.id": "conv-16-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "c0b4aafa4d2b6d4b1ffaede299f82d16",
+    "span_id": "d5583d001d84abfc",
+    "parent_span_id": "0d54fe0437f49dc7",
+    "kind": "INTERNAL",
+    "start_ns": 1700000709879733318,
+    "end_ns": 1700000711828681414,
+    "duration_ms": 1948.948,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-16-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "c0b4aafa4d2b6d4b1ffaede299f82d16",
+    "span_id": "ea948d4d5bf073e8",
+    "parent_span_id": "0d54fe0437f49dc7",
+    "kind": "CLIENT",
+    "start_ns": 1700000711829681414,
+    "end_ns": 1700000711856105547,
+    "duration_ms": 26.424,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 316,
+     "gen_ai.usage.output_tokens": 21,
+     "gen_ai.conversation.id": "conv-16-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool create_ticket",
+    "trace_id": "c0b4aafa4d2b6d4b1ffaede299f82d16",
+    "span_id": "05e21565ca3bf136",
+    "parent_span_id": "0d54fe0437f49dc7",
+    "kind": "INTERNAL",
+    "start_ns": 1700000711857105547,
+    "end_ns": 1700000711875067577,
+    "duration_ms": 17.962,
+    "status": "ERROR",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "create_ticket",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-16-ticket",
+     "error.type": "ValueError"
+    },
+    "events": [
+     {
+      "name": "exception",
+      "time_ns": 1796147993120996596,
+      "attributes": {
+       "exception.message": "cannot open a ticket: no order O-9999",
+       "exception.type": "ValueError"
+      }
+     }
+    ]
+   },
+   {
+    "name": "chat",
+    "trace_id": "c0b4aafa4d2b6d4b1ffaede299f82d16",
+    "span_id": "b5ace56b0f66563f",
+    "parent_span_id": "0d54fe0437f49dc7",
+    "kind": "CLIENT",
+    "start_ns": 1700000711876067577,
+    "end_ns": 1700000711900910947,
+    "duration_ms": 24.843,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 464,
+     "gen_ai.usage.output_tokens": 26,
+     "gen_ai.conversation.id": "conv-16-ticket"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "1eaac6e092aca2578b5ee89fda0ef726",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "1eaac6e092aca2578b5ee89fda0ef726",
+    "span_id": "467ebff928578da4",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000561479928422,
+    "end_ns": 1700000563692245946,
+    "duration_ms": 2212.318,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-17-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "1eaac6e092aca2578b5ee89fda0ef726",
+    "span_id": "f9bed465551e0b41",
+    "parent_span_id": "467ebff928578da4",
+    "kind": "CLIENT",
+    "start_ns": 1700000561481728421,
+    "end_ns": 1700000561511383120,
+    "duration_ms": 29.655,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 414,
+     "gen_ai.usage.output_tokens": 58,
+     "gen_ai.conversation.id": "conv-17-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "1eaac6e092aca2578b5ee89fda0ef726",
+    "span_id": "b2b01ea07dcff97c",
+    "parent_span_id": "467ebff928578da4",
+    "kind": "INTERNAL",
+    "start_ns": 1700000561512383120,
+    "end_ns": 1700000563605049149,
+    "duration_ms": 2092.666,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-17-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "1eaac6e092aca2578b5ee89fda0ef726",
+    "span_id": "cf99694a0ee3923c",
+    "parent_span_id": "467ebff928578da4",
+    "kind": "CLIENT",
+    "start_ns": 1700000563606049149,
+    "end_ns": 1700000563634776663,
+    "duration_ms": 28.728,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 430,
+     "gen_ai.usage.output_tokens": 21,
+     "gen_ai.conversation.id": "conv-17-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool create_ticket",
+    "trace_id": "1eaac6e092aca2578b5ee89fda0ef726",
+    "span_id": "500a16d6a515cd19",
+    "parent_span_id": "467ebff928578da4",
+    "kind": "INTERNAL",
+    "start_ns": 1700000563635776663,
+    "end_ns": 1700000563655375596,
+    "duration_ms": 19.599,
+    "status": "ERROR",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "create_ticket",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-17-ticket",
+     "error.type": "ValueError"
+    },
+    "events": [
+     {
+      "name": "exception",
+      "time_ns": 1796147993121023746,
+      "attributes": {
+       "exception.message": "cannot open a ticket: no order O-9999",
+       "exception.type": "ValueError"
+      }
+     }
+    ]
+   },
+   {
+    "name": "chat",
+    "trace_id": "1eaac6e092aca2578b5ee89fda0ef726",
+    "span_id": "ffa61afe5f71186b",
+    "parent_span_id": "467ebff928578da4",
+    "kind": "CLIENT",
+    "start_ns": 1700000563656375596,
+    "end_ns": 1700000563688045947,
+    "duration_ms": 31.67,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 656,
+     "gen_ai.usage.output_tokens": 65,
+     "gen_ai.conversation.id": "conv-17-ticket"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "45ccddadbc3a6ddf2dcd836812186b01",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "45ccddadbc3a6ddf2dcd836812186b01",
+    "span_id": "6dfe55bf61ed4373",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000598831166468,
+    "end_ns": 1700000600921990938,
+    "duration_ms": 2090.824,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-18-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "45ccddadbc3a6ddf2dcd836812186b01",
+    "span_id": "3471f7adbc0607bb",
+    "parent_span_id": "6dfe55bf61ed4373",
+    "kind": "CLIENT",
+    "start_ns": 1700000598832966467,
+    "end_ns": 1700000598872507360,
+    "duration_ms": 39.541,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 425,
+     "gen_ai.usage.output_tokens": 60,
+     "gen_ai.conversation.id": "conv-18-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "45ccddadbc3a6ddf2dcd836812186b01",
+    "span_id": "9058a1ec502ee3f9",
+    "parent_span_id": "6dfe55bf61ed4373",
+    "kind": "INTERNAL",
+    "start_ns": 1700000598873507360,
+    "end_ns": 1700000600828487215,
+    "duration_ms": 1954.98,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-18-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "45ccddadbc3a6ddf2dcd836812186b01",
+    "span_id": "2f87c60ec733c345",
+    "parent_span_id": "6dfe55bf61ed4373",
+    "kind": "CLIENT",
+    "start_ns": 1700000600829487215,
+    "end_ns": 1700000600864996888,
+    "duration_ms": 35.51,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 428,
+     "gen_ai.usage.output_tokens": 53,
+     "gen_ai.conversation.id": "conv-18-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool create_ticket",
+    "trace_id": "45ccddadbc3a6ddf2dcd836812186b01",
+    "span_id": "e1be6f24fde500ea",
+    "parent_span_id": "6dfe55bf61ed4373",
+    "kind": "INTERNAL",
+    "start_ns": 1700000600865996888,
+    "end_ns": 1700000600881755347,
+    "duration_ms": 15.758,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "create_ticket",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-18-ticket"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "45ccddadbc3a6ddf2dcd836812186b01",
+    "span_id": "b34819abffd05241",
+    "parent_span_id": "6dfe55bf61ed4373",
+    "kind": "CLIENT",
+    "start_ns": 1700000600882755347,
+    "end_ns": 1700000600917790939,
+    "duration_ms": 35.036,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 528,
+     "gen_ai.usage.output_tokens": 62,
+     "gen_ai.conversation.id": "conv-18-ticket"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "7b142122a937ba67905e0743dd3f5184",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "7b142122a937ba67905e0743dd3f5184",
+    "span_id": "9074cb36f48306c0",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000807704531786,
+    "end_ns": 1700000809992355908,
+    "duration_ms": 2287.824,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-19-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7b142122a937ba67905e0743dd3f5184",
+    "span_id": "05b8c2ae9634f157",
+    "parent_span_id": "9074cb36f48306c0",
+    "kind": "CLIENT",
+    "start_ns": 1700000807706331785,
+    "end_ns": 1700000807750465174,
+    "duration_ms": 44.133,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 505,
+     "gen_ai.usage.output_tokens": 28,
+     "gen_ai.conversation.id": "conv-19-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "7b142122a937ba67905e0743dd3f5184",
+    "span_id": "6948162c1685d9fd",
+    "parent_span_id": "9074cb36f48306c0",
+    "kind": "INTERNAL",
+    "start_ns": 1700000807751465174,
+    "end_ns": 1700000809814125447,
+    "duration_ms": 2062.66,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-19-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7b142122a937ba67905e0743dd3f5184",
+    "span_id": "929a7cc44b4fb075",
+    "parent_span_id": "9074cb36f48306c0",
+    "kind": "CLIENT",
+    "start_ns": 1700000809815125447,
+    "end_ns": 1700000809856305335,
+    "duration_ms": 41.18,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 513,
+     "gen_ai.usage.output_tokens": 24,
+     "gen_ai.conversation.id": "conv-19-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool ask_billing",
+    "trace_id": "7b142122a937ba67905e0743dd3f5184",
+    "span_id": "9a890913798e974e",
+    "parent_span_id": "9074cb36f48306c0",
+    "kind": "INTERNAL",
+    "start_ns": 1700000809856005335,
+    "end_ns": 1700000809944130526,
+    "duration_ms": 88.125,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "ask_billing",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-19-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "invoke_agent billing",
+    "trace_id": "7b142122a937ba67905e0743dd3f5184",
+    "span_id": "e07e9927d21ab3b0",
+    "parent_span_id": "9a890913798e974e",
+    "kind": "INTERNAL",
+    "start_ns": 1700000809856605335,
+    "end_ns": 1700000809942730526,
+    "duration_ms": 86.125,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.conversation.id": "conv-19-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7b142122a937ba67905e0743dd3f5184",
+    "span_id": "27c913f1328146f6",
+    "parent_span_id": "e07e9927d21ab3b0",
+    "kind": "CLIENT",
+    "start_ns": 1700000809857805335,
+    "end_ns": 1700000809901166122,
+    "duration_ms": 43.361,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 517,
+     "gen_ai.usage.output_tokens": 78,
+     "gen_ai.conversation.id": "conv-19-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_invoice",
+    "trace_id": "7b142122a937ba67905e0743dd3f5184",
+    "span_id": "eb35804cfdbf795d",
+    "parent_span_id": "e07e9927d21ab3b0",
+    "kind": "INTERNAL",
+    "start_ns": 1700000809902166122,
+    "end_ns": 1700000809914116858,
+    "duration_ms": 11.951,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_invoice",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-19-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7b142122a937ba67905e0743dd3f5184",
+    "span_id": "d7cab514e4286c8f",
+    "parent_span_id": "e07e9927d21ab3b0",
+    "kind": "CLIENT",
+    "start_ns": 1700000809915116858,
+    "end_ns": 1700000809939930526,
+    "duration_ms": 24.814,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 626,
+     "gen_ai.usage.output_tokens": 56,
+     "gen_ai.conversation.id": "conv-19-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7b142122a937ba67905e0743dd3f5184",
+    "span_id": "54be107d85c7f7b2",
+    "parent_span_id": "9074cb36f48306c0",
+    "kind": "CLIENT",
+    "start_ns": 1700000809946430526,
+    "end_ns": 1700000809988155909,
+    "duration_ms": 41.725,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 208,
+     "gen_ai.usage.output_tokens": 55,
+     "gen_ai.conversation.id": "conv-19-billing"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "8cb046797ec83c5a31e38d1f8fe796c5",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "8cb046797ec83c5a31e38d1f8fe796c5",
+    "span_id": "ce35bff568844c37",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000648701111955,
+    "end_ns": 1700000650726340661,
+    "duration_ms": 2025.229,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-20-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "8cb046797ec83c5a31e38d1f8fe796c5",
+    "span_id": "03c0f1972dcc6f39",
+    "parent_span_id": "ce35bff568844c37",
+    "kind": "CLIENT",
+    "start_ns": 1700000648702911954,
+    "end_ns": 1700000648736309529,
+    "duration_ms": 33.398,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 422,
+     "gen_ai.usage.output_tokens": 77,
+     "gen_ai.conversation.id": "conv-20-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "8cb046797ec83c5a31e38d1f8fe796c5",
+    "span_id": "f67c3ed0560944dd",
+    "parent_span_id": "ce35bff568844c37",
+    "kind": "INTERNAL",
+    "start_ns": 1700000648737309529,
+    "end_ns": 1700000650588764657,
+    "duration_ms": 1851.455,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-20-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "8cb046797ec83c5a31e38d1f8fe796c5",
+    "span_id": "0f824237119640b1",
+    "parent_span_id": "ce35bff568844c37",
+    "kind": "CLIENT",
+    "start_ns": 1700000650589764657,
+    "end_ns": 1700000650617969815,
+    "duration_ms": 28.205,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 721,
+     "gen_ai.usage.output_tokens": 22,
+     "gen_ai.conversation.id": "conv-20-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool ask_billing",
+    "trace_id": "8cb046797ec83c5a31e38d1f8fe796c5",
+    "span_id": "9d9e9984c34508e5",
+    "parent_span_id": "ce35bff568844c37",
+    "kind": "INTERNAL",
+    "start_ns": 1700000650617669815,
+    "end_ns": 1700000650683859809,
+    "duration_ms": 66.19,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "ask_billing",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-20-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "invoke_agent billing",
+    "trace_id": "8cb046797ec83c5a31e38d1f8fe796c5",
+    "span_id": "b838d213ce05fbd5",
+    "parent_span_id": "9d9e9984c34508e5",
+    "kind": "INTERNAL",
+    "start_ns": 1700000650618269815,
+    "end_ns": 1700000650682459809,
+    "duration_ms": 64.19,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.conversation.id": "conv-20-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "8cb046797ec83c5a31e38d1f8fe796c5",
+    "span_id": "11060fece8b4de63",
+    "parent_span_id": "b838d213ce05fbd5",
+    "kind": "CLIENT",
+    "start_ns": 1700000650619469815,
+    "end_ns": 1700000650643025382,
+    "duration_ms": 23.556,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 555,
+     "gen_ai.usage.output_tokens": 26,
+     "gen_ai.conversation.id": "conv-20-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_invoice",
+    "trace_id": "8cb046797ec83c5a31e38d1f8fe796c5",
+    "span_id": "dd1915eccf332213",
+    "parent_span_id": "b838d213ce05fbd5",
+    "kind": "INTERNAL",
+    "start_ns": 1700000650644025382,
+    "end_ns": 1700000650655418606,
+    "duration_ms": 11.393,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_invoice",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-20-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "8cb046797ec83c5a31e38d1f8fe796c5",
+    "span_id": "7cd067c44ccc4b8f",
+    "parent_span_id": "b838d213ce05fbd5",
+    "kind": "CLIENT",
+    "start_ns": 1700000650656418606,
+    "end_ns": 1700000650679659809,
+    "duration_ms": 23.241,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 643,
+     "gen_ai.usage.output_tokens": 57,
+     "gen_ai.conversation.id": "conv-20-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "8cb046797ec83c5a31e38d1f8fe796c5",
+    "span_id": "e833f03307b761b6",
+    "parent_span_id": "ce35bff568844c37",
+    "kind": "CLIENT",
+    "start_ns": 1700000650686159809,
+    "end_ns": 1700000650722140662,
+    "duration_ms": 35.981,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 306,
+     "gen_ai.usage.output_tokens": 80,
+     "gen_ai.conversation.id": "conv-20-billing"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "5cc7ef9cc6a81b0deea3e06873fdd863",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "5cc7ef9cc6a81b0deea3e06873fdd863",
+    "span_id": "70806f189c054096",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000555320603619,
+    "end_ns": 1700000557558015522,
+    "duration_ms": 2237.412,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-21-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "5cc7ef9cc6a81b0deea3e06873fdd863",
+    "span_id": "d9463bb90051d09f",
+    "parent_span_id": "70806f189c054096",
+    "kind": "CLIENT",
+    "start_ns": 1700000555322403618,
+    "end_ns": 1700000555349187950,
+    "duration_ms": 26.784,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 711,
+     "gen_ai.usage.output_tokens": 21,
+     "gen_ai.conversation.id": "conv-21-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "5cc7ef9cc6a81b0deea3e06873fdd863",
+    "span_id": "a510721c82944962",
+    "parent_span_id": "70806f189c054096",
+    "kind": "INTERNAL",
+    "start_ns": 1700000555350187950,
+    "end_ns": 1700000557411674402,
+    "duration_ms": 2061.486,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-21-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "5cc7ef9cc6a81b0deea3e06873fdd863",
+    "span_id": "5eeeeff61d88e413",
+    "parent_span_id": "70806f189c054096",
+    "kind": "CLIENT",
+    "start_ns": 1700000557412674402,
+    "end_ns": 1700000557434912464,
+    "duration_ms": 22.238,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 488,
+     "gen_ai.usage.output_tokens": 21,
+     "gen_ai.conversation.id": "conv-21-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool ask_billing",
+    "trace_id": "5cc7ef9cc6a81b0deea3e06873fdd863",
+    "span_id": "3dda48afbbdab341",
+    "parent_span_id": "70806f189c054096",
+    "kind": "INTERNAL",
+    "start_ns": 1700000557434612464,
+    "end_ns": 1700000557523276213,
+    "duration_ms": 88.664,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "ask_billing",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-21-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "invoke_agent billing",
+    "trace_id": "5cc7ef9cc6a81b0deea3e06873fdd863",
+    "span_id": "b00602aab4eeb376",
+    "parent_span_id": "3dda48afbbdab341",
+    "kind": "INTERNAL",
+    "start_ns": 1700000557435212464,
+    "end_ns": 1700000557521876213,
+    "duration_ms": 86.664,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.conversation.id": "conv-21-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "5cc7ef9cc6a81b0deea3e06873fdd863",
+    "span_id": "066bdb8e7ac72586",
+    "parent_span_id": "b00602aab4eeb376",
+    "kind": "CLIENT",
+    "start_ns": 1700000557436412464,
+    "end_ns": 1700000557481062806,
+    "duration_ms": 44.65,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 535,
+     "gen_ai.usage.output_tokens": 71,
+     "gen_ai.conversation.id": "conv-21-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_invoice",
+    "trace_id": "5cc7ef9cc6a81b0deea3e06873fdd863",
+    "span_id": "839d5f7e9591e678",
+    "parent_span_id": "b00602aab4eeb376",
+    "kind": "INTERNAL",
+    "start_ns": 1700000557482062806,
+    "end_ns": 1700000557494324409,
+    "duration_ms": 12.262,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_invoice",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-21-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "5cc7ef9cc6a81b0deea3e06873fdd863",
+    "span_id": "708b2f5fc23eb171",
+    "parent_span_id": "b00602aab4eeb376",
+    "kind": "CLIENT",
+    "start_ns": 1700000557495324409,
+    "end_ns": 1700000557519076213,
+    "duration_ms": 23.752,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 547,
+     "gen_ai.usage.output_tokens": 47,
+     "gen_ai.conversation.id": "conv-21-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "5cc7ef9cc6a81b0deea3e06873fdd863",
+    "span_id": "0b17c1a3ff5d41ee",
+    "parent_span_id": "70806f189c054096",
+    "kind": "CLIENT",
+    "start_ns": 1700000557525576213,
+    "end_ns": 1700000557553815523,
+    "duration_ms": 28.239,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 298,
+     "gen_ai.usage.output_tokens": 73,
+     "gen_ai.conversation.id": "conv-21-billing"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "1352250be701120b039590750364378b",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "1352250be701120b039590750364378b",
+    "span_id": "0a36d2f9a0727d20",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000380307360046,
+    "end_ns": 1700000382427607415,
+    "duration_ms": 2120.247,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-22-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "1352250be701120b039590750364378b",
+    "span_id": "3c6c6eb2f4e2d7fd",
+    "parent_span_id": "0a36d2f9a0727d20",
+    "kind": "CLIENT",
+    "start_ns": 1700000380309160045,
+    "end_ns": 1700000380347894726,
+    "duration_ms": 38.735,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 747,
+     "gen_ai.usage.output_tokens": 51,
+     "gen_ai.conversation.id": "conv-22-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "1352250be701120b039590750364378b",
+    "span_id": "41ab025f719fa00b",
+    "parent_span_id": "0a36d2f9a0727d20",
+    "kind": "INTERNAL",
+    "start_ns": 1700000380348894726,
+    "end_ns": 1700000382308650850,
+    "duration_ms": 1959.756,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-22-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "1352250be701120b039590750364378b",
+    "span_id": "4fdd77921480bd37",
+    "parent_span_id": "0a36d2f9a0727d20",
+    "kind": "CLIENT",
+    "start_ns": 1700000382309650850,
+    "end_ns": 1700000382328741662,
+    "duration_ms": 19.091,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 266,
+     "gen_ai.usage.output_tokens": 66,
+     "gen_ai.conversation.id": "conv-22-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool ask_billing",
+    "trace_id": "1352250be701120b039590750364378b",
+    "span_id": "a8aa6031e758b91b",
+    "parent_span_id": "0a36d2f9a0727d20",
+    "kind": "INTERNAL",
+    "start_ns": 1700000382328441661,
+    "end_ns": 1700000382396214552,
+    "duration_ms": 67.773,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "ask_billing",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-22-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "invoke_agent billing",
+    "trace_id": "1352250be701120b039590750364378b",
+    "span_id": "aba6616710f111b2",
+    "parent_span_id": "a8aa6031e758b91b",
+    "kind": "INTERNAL",
+    "start_ns": 1700000382329041661,
+    "end_ns": 1700000382394814552,
+    "duration_ms": 65.773,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.conversation.id": "conv-22-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "1352250be701120b039590750364378b",
+    "span_id": "3e4e578972e28337",
+    "parent_span_id": "aba6616710f111b2",
+    "kind": "CLIENT",
+    "start_ns": 1700000382330241661,
+    "end_ns": 1700000382352738579,
+    "duration_ms": 22.497,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 336,
+     "gen_ai.usage.output_tokens": 30,
+     "gen_ai.conversation.id": "conv-22-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_invoice",
+    "trace_id": "1352250be701120b039590750364378b",
+    "span_id": "f07f94b686416dc9",
+    "parent_span_id": "aba6616710f111b2",
+    "kind": "INTERNAL",
+    "start_ns": 1700000382353738579,
+    "end_ns": 1700000382364044248,
+    "duration_ms": 10.306,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_invoice",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-22-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "1352250be701120b039590750364378b",
+    "span_id": "98549b426a9486c9",
+    "parent_span_id": "aba6616710f111b2",
+    "kind": "CLIENT",
+    "start_ns": 1700000382365044249,
+    "end_ns": 1700000382392014552,
+    "duration_ms": 26.97,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 474,
+     "gen_ai.usage.output_tokens": 68,
+     "gen_ai.conversation.id": "conv-22-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "1352250be701120b039590750364378b",
+    "span_id": "ef26729a55c56831",
+    "parent_span_id": "0a36d2f9a0727d20",
+    "kind": "CLIENT",
+    "start_ns": 1700000382398514553,
+    "end_ns": 1700000382423407416,
+    "duration_ms": 24.893,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 718,
+     "gen_ai.usage.output_tokens": 73,
+     "gen_ai.conversation.id": "conv-22-billing"
+    },
+    "events": []
+   }
+  ]
+ },
+ {
+  "trace_id": "7d689bf8c75662c8e564ef79391dce91",
+  "spans": [
+   {
+    "name": "invoke_agent returns",
+    "trace_id": "7d689bf8c75662c8e564ef79391dce91",
+    "span_id": "0e2fa694a84573b7",
+    "parent_span_id": null,
+    "kind": "INTERNAL",
+    "start_ns": 1700000375115711226,
+    "end_ns": 1700000377355796394,
+    "duration_ms": 2240.085,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.conversation.id": "conv-23-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7d689bf8c75662c8e564ef79391dce91",
+    "span_id": "4c7e4bdca8a10275",
+    "parent_span_id": "0e2fa694a84573b7",
+    "kind": "CLIENT",
+    "start_ns": 1700000375117511225,
+    "end_ns": 1700000375141861341,
+    "duration_ms": 24.35,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 316,
+     "gen_ai.usage.output_tokens": 38,
+     "gen_ai.conversation.id": "conv-23-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_order",
+    "trace_id": "7d689bf8c75662c8e564ef79391dce91",
+    "span_id": "3d40a8c949802b8b",
+    "parent_span_id": "0e2fa694a84573b7",
+    "kind": "INTERNAL",
+    "start_ns": 1700000375142861341,
+    "end_ns": 1700000377226059810,
+    "duration_ms": 2083.198,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_order",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-23-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7d689bf8c75662c8e564ef79391dce91",
+    "span_id": "7c9e388c5833540d",
+    "parent_span_id": "0e2fa694a84573b7",
+    "kind": "CLIENT",
+    "start_ns": 1700000377227059810,
+    "end_ns": 1700000377260718650,
+    "duration_ms": 33.659,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 700,
+     "gen_ai.usage.output_tokens": 28,
+     "gen_ai.conversation.id": "conv-23-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool ask_billing",
+    "trace_id": "7d689bf8c75662c8e564ef79391dce91",
+    "span_id": "7d5bbcb965d4d603",
+    "parent_span_id": "0e2fa694a84573b7",
+    "kind": "INTERNAL",
+    "start_ns": 1700000377260418650,
+    "end_ns": 1700000377315436382,
+    "duration_ms": 55.018,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "ask_billing",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-23-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "invoke_agent billing",
+    "trace_id": "7d689bf8c75662c8e564ef79391dce91",
+    "span_id": "2f599513eac19b34",
+    "parent_span_id": "7d5bbcb965d4d603",
+    "kind": "INTERNAL",
+    "start_ns": 1700000377261018650,
+    "end_ns": 1700000377314036382,
+    "duration_ms": 53.018,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "invoke_agent",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.conversation.id": "conv-23-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7d689bf8c75662c8e564ef79391dce91",
+    "span_id": "04d69cec120139f1",
+    "parent_span_id": "2f599513eac19b34",
+    "kind": "CLIENT",
+    "start_ns": 1700000377262218650,
+    "end_ns": 1700000377281275370,
+    "duration_ms": 19.057,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 306,
+     "gen_ai.usage.output_tokens": 40,
+     "gen_ai.conversation.id": "conv-23-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "execute_tool lookup_invoice",
+    "trace_id": "7d689bf8c75662c8e564ef79391dce91",
+    "span_id": "04e833d21434de0f",
+    "parent_span_id": "2f599513eac19b34",
+    "kind": "INTERNAL",
+    "start_ns": 1700000377282275370,
+    "end_ns": 1700000377288860917,
+    "duration_ms": 6.586,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "execute_tool",
+     "gen_ai.tool.name": "lookup_invoice",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.tool.type": "function",
+     "gen_ai.conversation.id": "conv-23-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7d689bf8c75662c8e564ef79391dce91",
+    "span_id": "67923a43e1a736ed",
+    "parent_span_id": "2f599513eac19b34",
+    "kind": "CLIENT",
+    "start_ns": 1700000377289860917,
+    "end_ns": 1700000377311236382,
+    "duration_ms": 21.375,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "billing",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 350,
+     "gen_ai.usage.output_tokens": 73,
+     "gen_ai.conversation.id": "conv-23-billing"
+    },
+    "events": []
+   },
+   {
+    "name": "chat",
+    "trace_id": "7d689bf8c75662c8e564ef79391dce91",
+    "span_id": "7d8cd44643561390",
+    "parent_span_id": "0e2fa694a84573b7",
+    "kind": "CLIENT",
+    "start_ns": 1700000377317736382,
+    "end_ns": 1700000377351596395,
+    "duration_ms": 33.86,
+    "status": "OK",
+    "attributes": {
+     "gen_ai.operation.name": "chat",
+     "gen_ai.agent.name": "returns",
+     "gen_ai.provider.name": "recorded",
+     "gen_ai.request.model": "qwen2.5:3b",
+     "gen_ai.usage.input_tokens": 317,
+     "gen_ai.usage.output_tokens": 59,
+     "gen_ai.conversation.id": "conv-23-billing"
+    },
+    "events": []
+   }
+  ]
+ }
+]

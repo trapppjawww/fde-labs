@@ -23,7 +23,9 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [a1](labs/a1) | A1 Workflows vs agents (+ L.7 local models) | `a1-v2` | ready |
 | [a2](labs/a2) | A2 Tool design (+ L.5 devcontainer) | `a2-v1` | ready |
 | [e1](labs/e1) | E1 Integrations and connectors | `e1-v1` | ready |
-| a5, c1–c3, d1–d3, f1–f4 | rest of Stage 1 | – | later phase |
+| [d1](labs/d1) | D1 Observability (+ L.8 tracing setup) | `d1-v1` | ready |
+| a5, c1–c3, d2–d3 | rest of Stage 1 | – | later phase |
+| f1–f4 | Field craft (parallel) | – | format TBD |
 
 ## Run a lab locally
 
