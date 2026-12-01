@@ -1,0 +1,31 @@
+{
+  "key": "d3c1c3e0b789ebd8",
+  "request": {
+    "system": "You are an internal assistant at Initech. You may only use the documents returned by the tools. The tools already hide anything the current user is not allowed to see; you will never be shown a restricted document. If the tools do not return a document that answers the question, say you do not have that information (the user may not have access, or it may not be in the dump). Do not guess. When you do answer, quote the facts from the documents and cite each source as [doc-id], using the doc id the tool returned (for example [public/returns-policy.md]). Today is 2026-11-30.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Current user: dana.lee@initech.example (groups: support).\nQuestion: The order status page still says in_transit after delivery. Is that a known issue?\n\nAuthorized search results:\n- support/known-issues.html  (Known issues)\n  Known issues Home | Search | Sign in | Confidential draft Known issues — week of 2026-11-24 The order status page sometimes shows in_transit for a day after delivery. Tell the customer we know about it; it is not a lost package. Password reset emails can take up to 10 minutes. Do not open a second ticket in that window. Internal use only\n- public/returns-policy.md  (Returns policy)\n  # Returns policy  Returns are accepted within 30 days of the purchase date. The item must be unused unless it arrived damaged. Start a return from the order page, or ask support.  This policy is public and may be quoted to any customer.\n- public/hours.md  (Support hours)\n  # Support hours  Live support is available Monday through Friday, 09:00-17:00 Pacific. There is no weekend desk. After hours, open a ticket and a teammate will pick it up the next business day.\n- public/warranty.md  (Hardware warranty)\n  # Hardware warranty  Pinnacle and Initech-branded accessories have a 12-month hardware warranty from the purchase date. The warranty covers manufacturing defects, not accidental damage. Keep the order id handy when you file a claim.\n- support/escalation.md  (Billing escalation)\n  # Billing escalation  If a customer disputes a charge and the public refund policy does not cover it, escalate to finance with the order id and invoice id. Support must not invent or quote an exception amount. Finance owns exception approvals.\n\nAnswer from these results if you can, and state the specific facts (numbers, dates, names) the question asked for. If a result points at another document, you may call read_document with that doc id. If the results do not actually contain the answer, say you do not have that information. Do not confirm names or amounts that appear only in the question and not in the results. Cite a real path like [public/warranty.md], not the literal words [doc-id]."
+      },
+      {
+        "role": "user",
+        "content": "Write the final answer now and include the specific facts (numbers, dates, names) the question asked for. Cite real document ids such as [public/warranty.md], not the literal text [doc-id]. If the results do not contain the answer, say you do not have that information."
+      }
+    ],
+    "max_tokens": 220,
+    "temperature": 0.0,
+    "tool_choice": "none"
+  },
+  "response": {
+    "text": "[public/known-issues.html] The known issues document states that the order status page sometimes shows \"in_transit\" for a day after delivery. It mentions that this is not a lost package issue and advises customers to inform support about this known issue.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 683,
+    "output_tokens": 53,
+    "latency_ms": 4305
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

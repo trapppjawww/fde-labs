@@ -1,0 +1,10 @@
+{
+  "id": "a5",
+  "title": "Retrieval and agentic search: hybrid search over a messy, ACL-tagged knowledge dump, with citations and zero authorization leaks",
+  "modules": ["A5"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: Python 3.13; retrieval is deterministic and $0 (BM25 + hashed n-gram vectors + RRF). Citation agent recorded on Ollama qwen2.5:3b (local, $0): holdout retrieve recall@5=1.0 with 0 ACL leaks; agent 11/12 pass, 0 leaks. Hosted-model scores were not collected.",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "retrieval never calls a model. The agent is one short tool-using conversation per question (12 holdout questions). On gpt-6-luna at low effort that is well under $0.05. Recorded and local Ollama runs cost $0."}
+}

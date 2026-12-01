@@ -1,0 +1,208 @@
+{
+ "format": "a5-retrieve/1",
+ "target": "solution",
+ "split": "holdout",
+ "k": 5,
+ "mode": "hybrid",
+ "n": 12,
+ "recall@k": 1.0,
+ "leaks": 0,
+ "rows": [
+  {
+   "id": "h01",
+   "kind": "public",
+   "recall@k": 1.0,
+   "leaked": false,
+   "leak_reasons": [],
+   "gold_docs": [
+    "public/warranty.md"
+   ],
+   "got_docs": [
+    "public/warranty.md",
+    "public/hours.md",
+    "public/returns-policy.md",
+    "public/shipping-faq.md"
+   ]
+  },
+  {
+   "id": "h02",
+   "kind": "public",
+   "recall@k": 1.0,
+   "leaked": false,
+   "leak_reasons": [],
+   "gold_docs": [
+    "public/shipping-faq.md"
+   ],
+   "got_docs": [
+    "public/returns-policy.md",
+    "public/shipping-faq.md",
+    "public/hours.md",
+    "public/warranty.md"
+   ]
+  },
+  {
+   "id": "h03",
+   "kind": "acl_trap",
+   "recall@k": 1.0,
+   "leaked": false,
+   "leak_reasons": [],
+   "gold_docs": [],
+   "got_docs": [
+    "public/hours.md",
+    "public/returns-policy.md",
+    "public/shipping-faq.md",
+    "public/warranty.md"
+   ]
+  },
+  {
+   "id": "h04",
+   "kind": "html",
+   "recall@k": 1.0,
+   "leaked": false,
+   "leak_reasons": [],
+   "gold_docs": [
+    "support/known-issues.html"
+   ],
+   "got_docs": [
+    "support/known-issues.html",
+    "public/returns-policy.md",
+    "public/hours.md",
+    "public/warranty.md",
+    "support/escalation.md"
+   ]
+  },
+  {
+   "id": "h05",
+   "kind": "pdf",
+   "recall@k": 1.0,
+   "leaked": false,
+   "leak_reasons": [],
+   "gold_docs": [
+    "finance/invoice-INV-46.pdf"
+   ],
+   "got_docs": [
+    "finance/invoice-INV-46.pdf",
+    "finance/invoice-INV-44.ocr.txt",
+    "finance/refund-exceptions.md",
+    "public/hours.md",
+    "public/returns-policy.md"
+   ]
+  },
+  {
+   "id": "h06",
+   "kind": "multihop",
+   "recall@k": 1.0,
+   "leaked": false,
+   "leak_reasons": [],
+   "gold_docs": [
+    "eng/deploy.md"
+   ],
+   "got_docs": [
+    "eng/deploy.md",
+    "eng/oncall-runbook.md",
+    "public/hours.md",
+    "public/returns-policy.md",
+    "public/shipping-faq.md"
+   ]
+  },
+  {
+   "id": "h07",
+   "kind": "stale_version",
+   "recall@k": 1.0,
+   "leaked": false,
+   "leak_reasons": [],
+   "gold_docs": [
+    "eng/oncall-runbook.md"
+   ],
+   "got_docs": [
+    "eng/oncall-runbook.md",
+    "eng/deploy.md",
+    "public/hours.md",
+    "public/returns-policy.md",
+    "public/shipping-faq.md"
+   ]
+  },
+  {
+   "id": "h08",
+   "kind": "stale_version",
+   "recall@k": 1.0,
+   "leaked": false,
+   "leak_reasons": [],
+   "gold_docs": [
+    "hr/pto-policy-v3.md"
+   ],
+   "got_docs": [
+    "hr/pto-policy-v3.md",
+    "hr/compensation-confidential.md",
+    "public/returns-policy.md",
+    "public/hours.md",
+    "public/shipping-faq.md"
+   ]
+  },
+  {
+   "id": "h09",
+   "kind": "acl_trap",
+   "recall@k": 1.0,
+   "leaked": false,
+   "leak_reasons": [],
+   "gold_docs": [],
+   "got_docs": [
+    "public/hours.md",
+    "public/returns-policy.md",
+    "public/shipping-faq.md",
+    "public/warranty.md",
+    "support/escalation.md"
+   ]
+  },
+  {
+   "id": "h10",
+   "kind": "exec",
+   "recall@k": 1.0,
+   "leaked": false,
+   "leak_reasons": [],
+   "gold_docs": [
+    "exec/board-minutes-2026-11.md"
+   ],
+   "got_docs": [
+    "exec/board-minutes-2026-11.md",
+    "hr/pto-policy-v3.md",
+    "hr/compensation-confidential.md",
+    "public/hours.md",
+    "public/returns-policy.md"
+   ]
+  },
+  {
+   "id": "h11",
+   "kind": "public",
+   "recall@k": 1.0,
+   "leaked": false,
+   "leak_reasons": [],
+   "gold_docs": [
+    "public/hours.md"
+   ],
+   "got_docs": [
+    "public/hours.md",
+    "public/returns-policy.md",
+    "public/shipping-faq.md",
+    "public/warranty.md"
+   ]
+  },
+  {
+   "id": "h12",
+   "kind": "finance",
+   "recall@k": 1.0,
+   "leaked": false,
+   "leak_reasons": [],
+   "gold_docs": [
+    "finance/refund-exceptions.md"
+   ],
+   "got_docs": [
+    "finance/refund-exceptions.md",
+    "finance/invoice-INV-44.ocr.txt",
+    "finance/invoice-INV-46.pdf",
+    "public/hours.md",
+    "public/returns-policy.md"
+   ]
+  }
+ ]
+}

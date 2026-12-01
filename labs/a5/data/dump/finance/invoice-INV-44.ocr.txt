@@ -1,0 +1,15 @@
+CONFIDENTIAL
+Page 1 of 1
+
+Inv0ice  INV-44
+0rder    O-1002
+Bill to  Raj Patel, raj.patel@globex.example
+
+Line items
+  Wlreless keyb0ard                         $120.00
+  voided dupl1cate line                     $120.00   VOID
+Amount due                                  $120.00
+
+Refundes p0st in 5-7 buslness days after the v0id is processed.
+
+Page 1 of 1

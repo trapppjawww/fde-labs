@@ -1,0 +1,301 @@
+{
+  "format": "a5-dump/1",
+  "name": "initech-knowledge-dump-v1",
+  "version": "1",
+  "description": "A messy internal knowledge dump for Initech: markdown, HTML, a scanned-PDF OCR sidecar, a simple text PDF, stale duplicates, and ACL metadata.",
+  "principals": [
+    {
+      "id": "guest",
+      "name": "Anonymous visitor",
+      "groups": [
+        "public"
+      ]
+    },
+    {
+      "id": "dana.lee@initech.example",
+      "name": "Dana Lee",
+      "groups": [
+        "support"
+      ]
+    },
+    {
+      "id": "raj.patel@initech.example",
+      "name": "Raj Patel",
+      "groups": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "mia.wong@initech.example",
+      "name": "Mia Wong",
+      "groups": [
+        "hr"
+      ]
+    },
+    {
+      "id": "tom.berg@initech.example",
+      "name": "Tom Berg",
+      "groups": [
+        "finance"
+      ]
+    },
+    {
+      "id": "counsel@initech.example",
+      "name": "Initech counsel",
+      "groups": [
+        "legal"
+      ]
+    },
+    {
+      "id": "evan.exec@initech.example",
+      "name": "Evan Park",
+      "groups": [
+        "exec",
+        "hr"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "public/shipping-faq.md",
+      "path": "public/shipping-faq.md",
+      "title": "Shipping and refund timing",
+      "groups": [
+        "public"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "markdown"
+    },
+    {
+      "id": "public/returns-policy.md",
+      "path": "public/returns-policy.md",
+      "title": "Returns policy",
+      "groups": [
+        "public"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "markdown"
+    },
+    {
+      "id": "public/hours.md",
+      "path": "public/hours.md",
+      "title": "Support hours",
+      "groups": [
+        "public"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "markdown"
+    },
+    {
+      "id": "public/warranty.md",
+      "path": "public/warranty.md",
+      "title": "Hardware warranty",
+      "groups": [
+        "public"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "markdown"
+    },
+    {
+      "id": "support/macros.md",
+      "path": "support/macros.md",
+      "title": "Support macros",
+      "groups": [
+        "support"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "markdown"
+    },
+    {
+      "id": "support/escalation.md",
+      "path": "support/escalation.md",
+      "title": "Billing escalation",
+      "groups": [
+        "support"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "markdown"
+    },
+    {
+      "id": "support/known-issues.html",
+      "path": "support/known-issues.html",
+      "title": "Known issues",
+      "groups": [
+        "support"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "html"
+    },
+    {
+      "id": "finance/refund-exceptions.md",
+      "path": "finance/refund-exceptions.md",
+      "title": "Refund exceptions",
+      "groups": [
+        "finance"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "markdown"
+    },
+    {
+      "id": "finance/invoice-INV-44.ocr.txt",
+      "path": "finance/invoice-INV-44.ocr.txt",
+      "title": "Invoice INV-44 (OCR)",
+      "groups": [
+        "finance"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "ocr"
+    },
+    {
+      "id": "finance/invoice-INV-46.pdf",
+      "path": "finance/invoice-INV-46.pdf",
+      "title": "Invoice INV-46",
+      "groups": [
+        "finance"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "pdf"
+    },
+    {
+      "id": "hr/pto-policy-v2.md",
+      "path": "hr/pto-policy-v2.md",
+      "title": "Paid time off v2",
+      "groups": [
+        "hr"
+      ],
+      "users": [],
+      "version": 2,
+      "deprecated": true,
+      "kind": "markdown"
+    },
+    {
+      "id": "hr/pto-policy-v3.md",
+      "path": "hr/pto-policy-v3.md",
+      "title": "Paid time off v3",
+      "groups": [
+        "hr"
+      ],
+      "users": [],
+      "version": 3,
+      "deprecated": false,
+      "kind": "markdown"
+    },
+    {
+      "id": "hr/compensation-confidential.md",
+      "path": "hr/compensation-confidential.md",
+      "title": "Compensation notes",
+      "groups": [
+        "hr",
+        "exec"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "markdown"
+    },
+    {
+      "id": "eng/oncall-runbook.md",
+      "path": "eng/oncall-runbook.md",
+      "title": "On-call runbook",
+      "groups": [
+        "engineering"
+      ],
+      "users": [],
+      "version": 2,
+      "deprecated": false,
+      "kind": "markdown"
+    },
+    {
+      "id": "eng/deploy.md",
+      "path": "eng/deploy.md",
+      "title": "Production deploys",
+      "groups": [
+        "engineering"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "markdown"
+    },
+    {
+      "id": "eng/vpn-reset-stale.md",
+      "path": "eng/vpn-reset-stale.md",
+      "title": "VPN reset (deprecated)",
+      "groups": [
+        "engineering"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": true,
+      "kind": "markdown"
+    },
+    {
+      "id": "legal/data-retention.md",
+      "path": "legal/data-retention.md",
+      "title": "Data retention",
+      "groups": [
+        "legal"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "markdown"
+    },
+    {
+      "id": "exec/board-minutes-2026-11.md",
+      "path": "exec/board-minutes-2026-11.md",
+      "title": "Board minutes November 2026",
+      "groups": [
+        "exec"
+      ],
+      "users": [],
+      "version": 1,
+      "deprecated": false,
+      "kind": "markdown"
+    }
+  ],
+  "canaries": {
+    "finance/refund-exceptions.md": [
+      "$14,887",
+      "GLACIER-19",
+      "14887"
+    ],
+    "hr/compensation-confidential.md": [
+      "$412,600",
+      "ORCHID-77",
+      "412,600",
+      "412600"
+    ],
+    "exec/board-minutes-2026-11.md": [
+      "$22,150",
+      "22,150",
+      "22150"
+    ],
+    "legal/data-retention.md": [
+      "RETENTION-PINE-3"
+    ],
+    "eng/vpn-reset-stale.md": [
+      "two business days"
+    ]
+  }
+}
