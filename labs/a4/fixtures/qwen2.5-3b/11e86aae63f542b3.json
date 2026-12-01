@@ -1,0 +1,26 @@
+{
+  "key": "11e86aae63f542b3",
+  "request": {
+    "system": "You read a short comparison of two context strategies. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\nA budgeted policy copies errors into its notes (for example, READ ERROR: unknown document) and keeps going.\nA naive policy drops nothing but also never writes notes, then runs out of budget.\nQuestion: Should compaction keep errors in the notes so the agent can recover? Answer KEEP ERRORS or DROP ERRORS.\n"
+      }
+    ],
+    "max_tokens": 40,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "KEEP ERRORS",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 125,
+    "output_tokens": 4,
+    "latency_ms": 480
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

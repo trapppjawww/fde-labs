@@ -1,0 +1,50 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.",
+  "token_budget": 9000,
+  "naive": {
+    "successes": 3,
+    "total": 6,
+    "tokens_used": 8742,
+    "under_budget": false,
+    "stopped": "token budget"
+  },
+  "budgeted": {
+    "successes": 6,
+    "total": 6,
+    "tokens_used": 6253,
+    "under_budget": true,
+    "stopped": null,
+    "answers": [
+      {
+        "id": "code-name",
+        "got": "Mast Light",
+        "ok": true
+      },
+      {
+        "id": "crew",
+        "got": "9",
+        "ok": true
+      },
+      {
+        "id": "berth",
+        "got": "Blue Harbor Metals",
+        "ok": true
+      },
+      {
+        "id": "pilot-date",
+        "got": "2026-11-11",
+        "ok": true
+      },
+      {
+        "id": "root-cause",
+        "got": "a missing tide table on the clipboard",
+        "ok": true
+      },
+      {
+        "id": "status",
+        "got": "ready for a second pilot; reprint the tide table due 2026-12-04",
+        "ok": true
+      }
+    ]
+  }
+}

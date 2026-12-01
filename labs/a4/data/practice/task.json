@@ -1,0 +1,45 @@
+{
+  "id": "project-lantern",
+  "title": "Reconstruct the Project Lantern timeline",
+  "notice": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.",
+  "brief": "You are reconstructing Project Lantern from the Inkwell Office archive. All people, companies, emails and figures are fictional. Answer each checkpoint in order. Prefer a signed or official document over a draft or hallway note.",
+  "checkpoints": [
+    {
+      "id": "signer",
+      "question": "Who signed the final Project Lantern budget approval?",
+      "answer": "Priya Nair",
+      "source": "lantern-budget-final"
+    },
+    {
+      "id": "amount",
+      "question": "What amount, in USD, was approved for Project Lantern?",
+      "answer": "48000",
+      "source": "lantern-budget-final"
+    },
+    {
+      "id": "vendor",
+      "question": "Which vendor was selected for the Project Lantern die work?",
+      "answer": "Fabrikam Dies",
+      "source": "lantern-vendor-bids"
+    },
+    {
+      "id": "slip-date",
+      "question": "On what date did Project Lantern shipment 1 slip?",
+      "answer": "2026-10-14",
+      "source": "lantern-shipment-log"
+    },
+    {
+      "id": "root-cause",
+      "question": "What was the root cause of the Project Lantern shipment 1 slip?",
+      "answer": "wrong die size on the packing list",
+      "source": "lantern-postmortem"
+    },
+    {
+      "id": "status",
+      "question": "What is the current Project Lantern status, and what is the next action with its due date?",
+      "answer": "on hold pending replacement die; recut due 2026-12-09",
+      "source": "lantern-postmortem"
+    }
+  ],
+  "token_budget": 9000
+}

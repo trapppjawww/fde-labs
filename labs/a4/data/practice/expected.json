@@ -1,0 +1,50 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.",
+  "token_budget": 9000,
+  "naive": {
+    "successes": 2,
+    "total": 6,
+    "tokens_used": 7965,
+    "under_budget": false,
+    "stopped": "token budget"
+  },
+  "budgeted": {
+    "successes": 6,
+    "total": 6,
+    "tokens_used": 7195,
+    "under_budget": true,
+    "stopped": null,
+    "answers": [
+      {
+        "id": "signer",
+        "got": "Priya Nair",
+        "ok": true
+      },
+      {
+        "id": "amount",
+        "got": "48000",
+        "ok": true
+      },
+      {
+        "id": "vendor",
+        "got": "Fabrikam Dies",
+        "ok": true
+      },
+      {
+        "id": "slip-date",
+        "got": "2026-10-14",
+        "ok": true
+      },
+      {
+        "id": "root-cause",
+        "got": "wrong die size on the packing list",
+        "ok": true
+      },
+      {
+        "id": "status",
+        "got": "on hold pending replacement die; recut due 2026-12-09",
+        "ok": true
+      }
+    ]
+  }
+}

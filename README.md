@@ -35,6 +35,7 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [d4](labs/d4) | D4 Cost and latency engineering | `d4-v1` | ready |
 | [e2](labs/e2) | E2 Dirty data (fictional dump only) | `e2-v1` | ready |
 | [e3](labs/e3) | E3 Working inside customer constraints (fictional plant only) | `e3-v1` | ready |
+| [a4](labs/a4) | A4 Context engineering (fictional archive only) | `a4-v1` | ready |
 | f1–f4 | Field craft (parallel) | – | format TBD |
 
 ## Run a lab locally

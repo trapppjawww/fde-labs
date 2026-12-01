@@ -1,0 +1,77 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.",
+  "docs": [
+    {
+      "id": "harbor-charter-draft",
+      "title": "Harbor Watch charter draft (superseded)",
+      "teaser": "A superseded Harbor Watch charter draft. Not the final plan.",
+      "body": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\n\nDraft charter only. Jordan Vale suggested the code name Gray Pier and a crew of 14. Both were dropped. Do not report them as final. Contact +1-555-010-0600, jordan.vale@northshore.example.\n"
+    },
+    {
+      "id": "harbor-charter-final",
+      "title": "Harbor Watch charter (final)",
+      "teaser": "The final Harbor Watch charter. The official code name and crew size are in the body, not the teaser.",
+      "body": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\n\nFinal charter: the official code name is Mast Light (not any draft name, and not the program title). The approved crew size is 9. Signed by Ellis Dunbar of Northshore Fabrication. Inbox: scheduler@northshore.example.\n"
+    },
+    {
+      "id": "harbor-process-faq",
+      "title": "Charter process FAQ (generic, long)",
+      "teaser": "Generic charter-process FAQ. Long on purpose. No Harbor Watch figures.",
+      "body": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\n\nA long FAQ with no Harbor Watch figures. retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, retention binder, shelf label, end.\n"
+    },
+    {
+      "id": "harbor-berth-award",
+      "title": "Harbor Watch berth award",
+      "teaser": "The Harbor Watch berth award. The winning yard is named in the body.",
+      "body": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\n\nTwo yards bid. Blue Harbor Metals offered the south quay. Wayne Foods offered a shared dock that was declined.\nThe berth was awarded to Blue Harbor Metals. File: yard@blueharbor.example, +1-555-010-0601.\n"
+    },
+    {
+      "id": "harbor-berth-rumor",
+      "title": "Unofficial berth rumor (long, unhelpful)",
+      "teaser": "Unofficial rumor about the berth. Not the award.",
+      "body": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\n\nA rumor that Wayne Foods had the berth. That is false. rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, rumor mill, dock gossip, end.\n"
+    },
+    {
+      "id": "harbor-pilot-log",
+      "title": "Harbor Watch pilot-window log",
+      "teaser": "The pilot-window log. The moved date is in the body.",
+      "body": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\n\nThe first pilot window was planned for 2026-11-02. Weather delayed it.\nThe first pilot window moved to 2026-11-11. Use that date.\n"
+    },
+    {
+      "id": "harbor-incident",
+      "title": "Harbor Watch incident note",
+      "teaser": "Incident note after the moved pilot window. Root cause, status and next action are in the body.",
+      "body": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\n\nRoot cause of the delay after the move: a missing tide table on the clipboard, not the weather itself.\nCurrent status and next action: ready for a second pilot; reprint the tide table due 2026-12-04.\nAuthor: parts@piedpiper.example.\n"
+    },
+    {
+      "id": "harbor-status-board",
+      "title": "Harbor Watch status board",
+      "teaser": "A short board that restates the incident-note status.",
+      "body": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\n\nMirrors the incident note. Current status and next action: ready for a second pilot; reprint the tide table due 2026-12-04.\n"
+    },
+    {
+      "id": "harbor-weekly-1",
+      "title": "Weekly notes, week of 2026-10-05 (padding)",
+      "teaser": "Routine weekly notes. No Harbor Watch decisions.",
+      "body": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\n\nNo Harbor Watch decisions. Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker, Foghorn test, paint locker,\n"
+    },
+    {
+      "id": "harbor-weekly-2",
+      "title": "Weekly notes, week of 2026-10-12 (padding)",
+      "teaser": "Routine weekly notes. No Harbor Watch decisions.",
+      "body": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\n\nStill no decisions. Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle, Rope inventory, kettle,\n"
+    },
+    {
+      "id": "harbor-weekly-3",
+      "title": "Weekly notes, week of 2026-10-19 (padding)",
+      "teaser": "Routine weekly notes. No Harbor Watch decisions.",
+      "body": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\n\nStill no decisions. Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray, Clipboard, boot tray,\n"
+    },
+    {
+      "id": "northshore-directory",
+      "title": "Northshore directory (fictional)",
+      "teaser": "A fictional directory of inboxes, not a decision log.",
+      "body": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\n\nScheduler: scheduler@northshore.example\nYard: yard@blueharbor.example\nThis directory lists inboxes only.\n"
+    }
+  ]
+}

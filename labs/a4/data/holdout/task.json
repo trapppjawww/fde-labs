@@ -1,0 +1,45 @@
+{
+  "id": "harbor-watch",
+  "title": "Reconstruct the Harbor Watch rollout",
+  "notice": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.",
+  "brief": "You are reconstructing Project Harbor Watch from a Northshore archive. All people, companies, emails and figures are fictional. Answer each checkpoint in order. Prefer a final or official document over a draft or rumor.",
+  "checkpoints": [
+    {
+      "id": "code-name",
+      "question": "What is the official code name in the final Harbor Watch charter?",
+      "answer": "Mast Light",
+      "source": "harbor-charter-final"
+    },
+    {
+      "id": "crew",
+      "question": "What crew size was approved in the final Harbor Watch charter?",
+      "answer": "9",
+      "source": "harbor-charter-final"
+    },
+    {
+      "id": "berth",
+      "question": "Which yard was awarded the Harbor Watch berth?",
+      "answer": "Blue Harbor Metals",
+      "source": "harbor-berth-award"
+    },
+    {
+      "id": "pilot-date",
+      "question": "To what date did the first Harbor Watch pilot window move?",
+      "answer": "2026-11-11",
+      "source": "harbor-pilot-log"
+    },
+    {
+      "id": "root-cause",
+      "question": "What was the root cause of the delay after the Harbor Watch pilot window moved?",
+      "answer": "a missing tide table on the clipboard",
+      "source": "harbor-incident"
+    },
+    {
+      "id": "status",
+      "question": "What is the current Harbor Watch status, and what is the next action with its due date?",
+      "answer": "ready for a second pilot; reprint the tide table due 2026-12-04",
+      "source": "harbor-incident"
+    }
+  ],
+  "token_budget": 9000
+}

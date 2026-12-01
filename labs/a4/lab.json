@@ -1,0 +1,16 @@
+{
+  "id": "a4",
+  "title": "Context engineering: finish a long-horizon archive task under a fixed token budget",
+  "modules": [
+    "A4"
+  ],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: Python 3.13; deterministic stub model and lab-token counter (4 characters = 1 token); 9000-token budget. Practice (Project Lantern): budgeted 6/6 in 7195 lab tokens, naive preload 2/6 then over budget. Sealed holdout (Harbor Watch): budgeted 6/6 in 6253, naive 3/6 over budget. Starter: preloads the archive, JSON report. Optional report-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified locally (CI pending).",
+  "python": ">=3.10",
+  "cost": {
+    "recorded": "$0",
+    "local": "$0",
+    "live_estimate": "the graded path is a deterministic stub under a lab-token budget, $0. The optional report-reading agent is two short calls; well under $0.01 on a small hosted model."
+  }
+}
