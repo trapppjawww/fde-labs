@@ -43,6 +43,7 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [b3](labs/b3) | B3 Context management inside harnesses (fictional workspace only) | `b3-v1` | ready |
 | [b4](labs/b4) | B4 Long-running agents (fictional web app only) | `b4-v1` | ready |
 | [b5](labs/b5) | B5 Extending production harnesses (fictional repo only) | `b5-v1` | ready |
+| [c4](labs/c4) | C4 Agent-specific evaluation, pass^k (fictional desk only) | `c4-v1` | ready |
 | [f1](labs/f1) | F1 Discovery (fictional role-play, ungraded) | — | ready, not CI-graded |
 | [f2](labs/f2) | F2 Scoping (fictional transcript, ungraded) | — | ready, not CI-graded |
 | [f3](labs/f3) | F3 Writing (fictional project, ungraded) | — | ready, not CI-graded |

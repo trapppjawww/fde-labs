@@ -1,0 +1,26 @@
+{
+  "key": "e7183b9c7265e6d0",
+  "request": {
+    "system": "You read a short note about agent reliability. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the C4 lab. No real personal data.\nThe same reliability report included a failure breakdown (final state, trajectory, tool calls) and treated cost (lab tokens) and latency (lab-ms) as first-class metrics, next to pass^1 and pass^4.\nQuestion: What must the report include besides the pass rates? Answer BREAKDOWN or SCOREONLY.\n"
+      }
+    ],
+    "max_tokens": 40,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "BREAKDOWN",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 123,
+    "output_tokens": 3,
+    "latency_ms": 139
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

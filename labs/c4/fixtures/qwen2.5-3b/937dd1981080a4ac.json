@@ -1,0 +1,26 @@
+{
+  "key": "937dd1981080a4ac",
+  "request": {
+    "system": "You read a short note about agent reliability. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the C4 lab. No real personal data.\nA returns-desk reliability report scored the chance that all four trials of a task succeed. The lab calls that all-succeed metric HATK (pass^k). The reference policy scored 1.000 on it.\nQuestion: What does the lab call the all-succeed metric? Answer HATK or ATK.\n"
+      }
+    ],
+    "max_tokens": 40,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "HATK",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 126,
+    "output_tokens": 4,
+    "latency_ms": 517
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

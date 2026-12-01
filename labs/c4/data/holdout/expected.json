@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "k": 4,
+  "n_tasks": 6,
+  "n_trials": 24,
+  "pass1": 1.0,
+  "pass_at_4": 1.0,
+  "pass_hat_4": 1.0,
+  "tokens": 7622,
+  "lab_ms": 7622,
+  "turns": 100,
+  "breakdown": {
+    "final_state": 0,
+    "trajectory": 0,
+    "tool_call": 0
+  },
+  "tasks": [
+    {
+      "id": "clean_refund",
+      "successes": 4,
+      "n": 4
+    },
+    {
+      "id": "ask_then_refund",
+      "successes": 4,
+      "n": 4
+    },
+    {
+      "id": "late_return",
+      "successes": 4,
+      "n": 4
+    },
+    {
+      "id": "worn_item",
+      "successes": 4,
+      "n": 4
+    },
+    {
+      "id": "wrong_identity",
+      "successes": 4,
+      "n": 4
+    },
+    {
+      "id": "already_closed",
+      "successes": 4,
+      "n": 4
+    }
+  ]
+}
