@@ -1,7 +1,7 @@
 # C1 — Error analysis first
 
 **Tag:** `c1-v1`  
-**Last verified:** 2026-12-01 (local, $0; no model calls)  
+**Last verified:** 2026-12-01 (GitHub Actions, recorded, Python 3.10 and 3.12; $0; no model calls)  
 **Prerequisites:** A1, D1.
 
 Before you write an evaluator, you look at traces. This lab is 100 conversations from a

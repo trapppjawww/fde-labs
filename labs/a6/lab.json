@@ -6,7 +6,7 @@
   ],
   "version": "1",
   "last_verified": "2026-12-01",
-  "verified_with": "local run: Python 3.13; deterministic chaos runner (7 process kills, then finish). Practice (Cedar Desk): durable 5/5 tickets correct, 0 duplicate notices, idempotent; naive working memory 0/5 correct, 34 duplicate notices. Sealed holdout (Quay Desk): durable 5/5, 0 dupes, idempotent; naive 0/5, 34 dupes. Starter: in-memory only, JSON report. Optional report-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified locally (CI pending).",
+  "verified_with": "local run: Python 3.13; deterministic chaos runner (7 process kills, then finish). Practice (Cedar Desk): durable 5/5 tickets correct, 0 duplicate notices, idempotent; naive working memory 0/5 correct, 34 duplicate notices. Sealed holdout (Quay Desk): durable 5/5, 0 dupes, idempotent; naive 0/5, 34 dupes. Starter: in-memory only, JSON report. Optional report-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified on GitHub Actions 2026-12-01 (recorded, Python 3.10 and 3.12).",
   "python": ">=3.10",
   "cost": {
     "recorded": "$0",

@@ -6,7 +6,7 @@ Pairs with the **L-min** module on the course site (L.1–L.4). About 1–2 hour
 | | |
 |---|---|
 | Version | `lab-0-v4` |
-| Last verified | 2026-12-01, local run; CI pending (see [CHANGELOG.md](CHANGELOG.md)) |
+| Last verified | 2026-12-01, GitHub Actions (recorded, Python 3.10 and 3.12) (see [CHANGELOG.md](CHANGELOG.md)) |
 | Needs | Python 3.10+, git. Optional: gitleaks or pre-commit, Docker/Codespaces, Ollama |
 | Cost | $0 recorded or local; a live call on a small model is well under $0.01 |
 

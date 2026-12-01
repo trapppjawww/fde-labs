@@ -6,7 +6,7 @@
   ],
   "version": "1",
   "last_verified": "2026-12-01",
-  "verified_with": "local run: Python 3.13; stdlib xlsx/pdf/mbox readers; fictional Inkwell Office dump only. Practice: 6 customers, 15 orders, 7 invoices, contract holds (ORD-107 typo corrected, ORD-108 cancelled by email, ORD-112 from mail). Sealed holdout: 6 customers, 10 orders, 5 invoices, contract holds. Starter: 0 orders, 0 invoices, JSON report. Optional report-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified locally (CI pending).",
+  "verified_with": "local run: Python 3.13; stdlib xlsx/pdf/mbox readers; fictional Inkwell Office dump only. Practice: 6 customers, 15 orders, 7 invoices, contract holds (ORD-107 typo corrected, ORD-108 cancelled by email, ORD-112 from mail). Sealed holdout: 6 customers, 10 orders, 5 invoices, contract holds. Starter: 0 orders, 0 invoices, JSON report. Optional report-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified on GitHub Actions 2026-12-01 (recorded, Python 3.10 and 3.12).",
   "python": ">=3.10",
   "cost": {
     "recorded": "$0",

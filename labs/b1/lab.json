@@ -6,7 +6,7 @@
   ],
   "version": "1",
   "last_verified": "2026-12-01",
-  "verified_with": "local run: Python 3.13; deterministic stub ($0). Practice (Marigold Clerk at Hearth & Ledger): reference harness 10/10 in 1242 lab tokens, 22 turns; starter 0/10 (does not append tool results, no stream events, hits the safety cap). Sealed holdout (Wren Invoice at Cinder Post Workshop): reference 10/10 in 1243 lab tokens, 22 turns. Optional write-up-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified locally (CI pending).",
+  "verified_with": "local run: Python 3.13; deterministic stub ($0). Practice (Marigold Clerk at Hearth & Ledger): reference harness 10/10 in 1242 lab tokens, 22 turns; starter 0/10 (does not append tool results, no stream events, hits the safety cap). Sealed holdout (Wren Invoice at Cinder Post Workshop): reference 10/10 in 1243 lab tokens, 22 turns. Optional write-up-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified on GitHub Actions 2026-12-01 (recorded, Python 3.10 and 3.12).",
   "python": ">=3.10",
   "cost": {
     "recorded": "$0",

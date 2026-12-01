@@ -1,5 +1,7 @@
 # c5 changelog
 
+Last verified: 2026-12-01, on GitHub Actions in recorded mode (Python 3.10 and 3.12): https://github.com/trapppjawww/fde-labs/actions/runs/46768712961.
+
 ## 1.0.0 — 2026-12-01
 
 - First version: eval-driven CI for a 40-case returns set, with Wilson intervals, a regression gate, and a one-page stakeholder dashboard.

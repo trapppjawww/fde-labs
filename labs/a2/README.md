@@ -8,7 +8,7 @@ workflow-shaped tools, then measure tool-call correctness before and after on th
 | | |
 |---|---|
 | Version | `a2-v1` |
-| Last verified | 2026-12-01, local run and a from-scratch devcontainer rebuild; CI pending ([CHANGELOG](CHANGELOG.md)) |
+| Last verified | 2026-12-01, local run, a from-scratch devcontainer rebuild, and GitHub Actions (recorded, Python 3.10 and 3.12) ([CHANGELOG](CHANGELOG.md)) |
 | Time | ~3 h (+30 min for L.5) |
 | Cost | $0 recorded or local. Live: 24 tasks x 2 tool sets is about 70 calls and 120K input tokens (measured on qwen2.5:3b): about $0.01-0.02 on gpt-6-luna at low effort, depending on its reasoning tokens. Check yours with `scripts/measured_cost.py` |
 

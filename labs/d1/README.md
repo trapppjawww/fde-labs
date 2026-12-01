@@ -9,7 +9,7 @@ keep in production, and then find a planted latency regression **from traces alo
 | | |
 |---|---|
 | Version | `d1-v1` |
-| Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
+| Last verified | 2026-12-01, GitHub Actions (recorded, Python 3.10 and 3.12) ([CHANGELOG](CHANGELOG.md)) |
 | Time | ~3 h (+30–45 min for L.8) |
 | Cost | $0. The diagnosis work never calls a model. Running the agent uses recorded replies, or Ollama ($0), or a live key (about 16 calls, well under $0.01) |
 

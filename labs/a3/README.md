@@ -7,7 +7,7 @@ The starter almost looks like a server. It answers `tools/list` and `tools/call`
 | | |
 |---|---|
 | Version | `a3-v1` |
-| Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
+| Last verified | 2026-12-01, GitHub Actions (recorded, Python 3.10 and 3.12) ([CHANGELOG](CHANGELOG.md)) |
 | Time | ~3–4 h |
 | Cost | $0. The server and OAuth stack never call a model. They bind 127.0.0.1 only. The optional agent step replays recordings, or runs on Ollama ($0) or a live key (a few calls, well under $0.01). |
 

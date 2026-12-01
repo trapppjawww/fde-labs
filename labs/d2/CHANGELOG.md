@@ -1,6 +1,6 @@
 # d2 changelog
 
-Last verified: 2026-12-01, locally (Python 3.13; gitleaks 8.30.1; bubblewrap and stdlib jail). GitHub Actions run pending (CI workflow not pushed yet).
+Last verified: 2026-12-01, locally (Python 3.13; gitleaks 8.30.1; bubblewrap and stdlib jail). Also verified on GitHub Actions 2026-12-01 in recorded mode (Python 3.10 and 3.12): https://github.com/trapppjawww/fde-labs/actions/runs/46768712961.
 
 ## d2-v1 — 2026-12-01
 - First release: modules D2 (security and guardrails) and L.9 (local agent sandboxes).

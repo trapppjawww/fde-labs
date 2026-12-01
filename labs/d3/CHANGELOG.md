@@ -1,6 +1,6 @@
 # d3 changelog
 
-Last verified: 2026-12-01, locally (Python 3.13; gitleaks 8.30.1; stdlib HTTP server on 127.0.0.1). GitHub Actions run pending (CI workflow not pushed yet).
+Last verified: 2026-12-01, locally (Python 3.13; gitleaks 8.30.1; stdlib HTTP server on 127.0.0.1). Also verified on GitHub Actions 2026-12-01 in recorded mode (Python 3.10 and 3.12): https://github.com/trapppjawww/fde-labs/actions/runs/46768712961.
 
 ## d3-v1 — 2026-12-01
 - First release: modules D3 (deployment architecture) and L.10 (deploy a demo).

@@ -8,7 +8,7 @@ injects 429s, 5xx, timeouts and bad bodies. No key, no network, $0.
 | | |
 |---|---|
 | Version | `t0-3-v2` |
-| Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
+| Last verified | 2026-12-01, GitHub Actions (recorded, Python 3.10 and 3.12) ([CHANGELOG](CHANGELOG.md)) |
 | Time | 90 min target |
 | Cost | $0 |
 

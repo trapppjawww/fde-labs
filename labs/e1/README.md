@@ -10,7 +10,7 @@ escalation gets **exactly one** case, a rerun changes nothing, and no secret lan
 | | |
 |---|---|
 | Version | `e1-v1` |
-| Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
+| Last verified | 2026-12-01, GitHub Actions (recorded, Python 3.10 and 3.12) ([CHANGELOG](CHANGELOG.md)) |
 | Time | ~4 h |
 | Cost | $0. The connector never calls a model; the mocks run on 127.0.0.1. Step 5 (the agent) replays recordings, or runs on Ollama ($0) or a live key (about 12 calls, well under $0.01) |
 

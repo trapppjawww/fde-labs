@@ -12,7 +12,7 @@ Vercel Hobby, Fly.io) are documented in the lesson and are not required.
 | | |
 |---|---|
 | Version | `d3-v1` |
-| Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
+| Last verified | 2026-12-01, GitHub Actions (recorded, Python 3.10 and 3.12) ([CHANGELOG](CHANGELOG.md)) |
 | Time | ~3 h (D3) + ~45 min (L.10) |
 | Cost | $0. The service, the L.10 probes and the canary drills never call a model. The optional agent step replays recordings, or runs on Ollama ($0) or a live key (two short calls, well under $0.01). |
 

@@ -1,6 +1,6 @@
 # lab-0 changelog
 
-Last verified: 2026-12-01, locally (recorded mode; Python 3.13; gitleaks 8.30.1). GitHub Actions run pending: the CI workflow is not pushed yet.
+Last verified: 2026-12-01, locally (recorded mode; Python 3.13; gitleaks 8.30.1). Also verified on GitHub Actions 2026-12-01 in recorded mode (Python 3.10 and 3.12): https://github.com/trapppjawww/fde-labs/actions/runs/46768712961.
 
 ## v4 — 2026-12-01
 

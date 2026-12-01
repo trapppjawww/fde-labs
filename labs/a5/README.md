@@ -1,7 +1,7 @@
 # A5 — Retrieval and agentic search
 
 **Tag:** `a5-v1`  
-**Last verified:** 2026-12-01 (local, $0)  
+**Last verified:** 2026-12-01 (GitHub Actions, recorded, Python 3.10 and 3.12; $0)  
 **Prerequisites:** A2.
 
 Retrieval is how an agent answers from documents it does not memorize. This lab is a messy

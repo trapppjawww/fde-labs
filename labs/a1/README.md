@@ -8,7 +8,7 @@ defend which one you'd ship.
 | | |
 |---|---|
 | Version | `a1-v2` |
-| Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
+| Last verified | 2026-12-01, GitHub Actions (recorded, Python 3.10 and 3.12) ([CHANGELOG](CHANGELOG.md)) |
 | Time | ~4 h |
 | Cost | $0 recorded or local. Live: about 350 calls for everything, roughly $0.02-0.05 on gpt-6-luna at low effort |
 

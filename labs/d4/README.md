@@ -14,7 +14,7 @@ latency.
 | | |
 |---|---|
 | Version | `d4-v1` |
-| Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
+| Last verified | 2026-12-01, GitHub Actions (recorded, Python 3.10 and 3.12) ([CHANGELOG](CHANGELOG.md)) |
 | Time | ~3 h |
 | Cost | $0. The bench never calls a hosted model. The optional agent replays recordings, or runs on Ollama ($0) or a live key (two short calls, well under $0.01). |
 

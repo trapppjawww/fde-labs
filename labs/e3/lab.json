@@ -6,7 +6,7 @@
   ],
   "version": "1",
   "last_verified": "2026-12-01",
-  "verified_with": "local run: Python 3.13; stdlib air-gap hook, on-prem model stub and legacy XML ERP on 127.0.0.1. Practice (Oakmere): 5 found + 1 not found, write-up complete, change control held. Sealed holdout (Northshore): 5 found + 1 not found, different XML dialect via the same profile map. Starter: still pointed at hosted cloud URLs, JSON write-up. Optional brief-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified locally (CI pending).",
+  "verified_with": "local run: Python 3.13; stdlib air-gap hook, on-prem model stub and legacy XML ERP on 127.0.0.1. Practice (Oakmere): 5 found + 1 not found, write-up complete, change control held. Sealed holdout (Northshore): 5 found + 1 not found, different XML dialect via the same profile map. Starter: still pointed at hosted cloud URLs, JSON write-up. Optional brief-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified on GitHub Actions 2026-12-01 (recorded, Python 3.10 and 3.12).",
   "python": ">=3.10",
   "cost": {
     "recorded": "$0",

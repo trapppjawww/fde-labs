@@ -4,7 +4,7 @@
   "modules": ["B3"],
   "version": "1",
   "last_verified": "2026-12-01",
-  "verified_with": "local run: Python 3.13; deterministic stub and exact-prefix cache meter ($0). Practice (Pewter Ledger at Bramble Wick Co.): reference compact 4/4 in 1584 lab tokens, turn hit rate 1.000; official uncompacted 3/4 in 2986 (long task hits the budget); naive rewrite 3/4 in 888, turn hit rate 0.000. Sealed holdout (Glass Fen Notes at Red Kiln Office): reference 4/4 in 1591, hit rate 1.000; uncompacted 3/4 in 2993; naive 3/4 in 891, hit rate 0.000. Optional write-up-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified locally (CI pending).",
+  "verified_with": "local run: Python 3.13; deterministic stub and exact-prefix cache meter ($0). Practice (Pewter Ledger at Bramble Wick Co.): reference compact 4/4 in 1584 lab tokens, turn hit rate 1.000; official uncompacted 3/4 in 2986 (long task hits the budget); naive rewrite 3/4 in 888, turn hit rate 0.000. Sealed holdout (Glass Fen Notes at Red Kiln Office): reference 4/4 in 1591, hit rate 1.000; uncompacted 3/4 in 2993; naive 3/4 in 891, hit rate 0.000. Optional write-up-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified on GitHub Actions 2026-12-01 (recorded, Python 3.10 and 3.12).",
   "python": ">=3.10",
   "cost": {"recorded": "$0", "local": "$0", "live_estimate": "the graded path is a deterministic stub and cache meter, $0. The optional write-up-reading agent is two short calls; well under $0.01 on a small hosted model."}
 }

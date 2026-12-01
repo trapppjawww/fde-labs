@@ -1,5 +1,7 @@
 # e2 changelog
 
+Last verified: 2026-12-01, on GitHub Actions in recorded mode (Python 3.10 and 3.12): https://github.com/trapppjawww/fde-labs/actions/runs/46768712961.
+
 ## v1 — 2026-12-01
 
 - First version: ingest a fictional Inkwell Office data dump (CRM CSV, warehouse spreadsheet, invoice PDFs, mailbox), discover the real schema, clean it to a customer data contract, and write a data-quality report.

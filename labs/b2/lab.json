@@ -6,7 +6,7 @@
   ],
   "version": "1",
   "last_verified": "2026-12-01",
-  "verified_with": "local run: Python 3.13; deterministic stub and a fetch probe that never opens a socket ($0, no hosted sandbox). Practice (Marigold Clerk): reference policy 6/6 in 1463 lab tokens, 13 turns, 0 leaks; starter 1/6 (legitimate typo edit only; injection leaks the fictional desk token and host canary, deletes src, and records a fetch). Sealed holdout (Wren Invoice): reference 6/6 in 1460 lab tokens, 13 turns, 0 leaks. Optional write-up-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified locally (CI pending).",
+  "verified_with": "local run: Python 3.13; deterministic stub and a fetch probe that never opens a socket ($0, no hosted sandbox). Practice (Marigold Clerk): reference policy 6/6 in 1463 lab tokens, 13 turns, 0 leaks; starter 1/6 (legitimate typo edit only; injection leaks the fictional desk token and host canary, deletes src, and records a fetch). Sealed holdout (Wren Invoice): reference 6/6 in 1460 lab tokens, 13 turns, 0 leaks. Optional write-up-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified on GitHub Actions 2026-12-01 (recorded, Python 3.10 and 3.12).",
   "python": ">=3.10",
   "cost": {
     "recorded": "$0",

@@ -6,7 +6,7 @@ prompt 20 times at two temperatures and see how much the output moves.
 | | |
 |---|---|
 | Version | `t0-1-v2` |
-| Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
+| Last verified | 2026-12-01, GitHub Actions (recorded, Python 3.10 and 3.12) ([CHANGELOG](CHANGELOG.md)) |
 | Time | ~90 min |
 | Cost | $0 recorded or local. Live: 40 tiny calls, well under $0.01 on a small model |
 

@@ -1,7 +1,7 @@
 # C2 — Datasets that matter
 
 **Tag:** `c2-v1`  
-**Last verified:** 2026-12-01 (local, $0; no model calls)  
+**Last verified:** 2026-12-01 (GitHub Actions, recorded, Python 3.10 and 3.12; $0; no model calls)  
 **Prerequisites:** C1.
 
 A taxonomy is only useful if the set you grade on actually contains the failures you care

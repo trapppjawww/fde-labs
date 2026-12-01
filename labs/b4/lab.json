@@ -4,7 +4,7 @@
   "modules": ["B4"],
   "version": "1",
   "last_verified": "2026-12-01",
-  "verified_with": "local run: Python 3.13 and Node 24; deterministic stub and a local toy browser ($0, no Playwright cloud). Practice (Lantern Board at Moss & Wick): reference 5/5 hidden e2e in 5 sessions, 2843 lab tokens, 45 turns, not a one-shot. Starter marks every feature passing in session 1 and scores 0/5 hidden e2e. Sealed holdout (Ribbon Board at Pale Cinder Shop): reference 5/5 in 5 sessions, 2843 lab tokens, 45 turns. Optional write-up-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified locally (CI pending).",
+  "verified_with": "local run: Python 3.13 and Node 24; deterministic stub and a local toy browser ($0, no Playwright cloud). Practice (Lantern Board at Moss & Wick): reference 5/5 hidden e2e in 5 sessions, 2843 lab tokens, 45 turns, not a one-shot. Starter marks every feature passing in session 1 and scores 0/5 hidden e2e. Sealed holdout (Ribbon Board at Pale Cinder Shop): reference 5/5 in 5 sessions, 2843 lab tokens, 45 turns. Optional write-up-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified on GitHub Actions 2026-12-01 (recorded, Python 3.10 and 3.12).",
   "python": ">=3.10",
   "cost": {"recorded": "$0", "local": "$0", "live_estimate": "the graded path is a deterministic stub and a local toy browser, $0. The optional write-up-reading agent is two short calls; well under $0.01 on a small hosted model."}
 }

@@ -9,7 +9,7 @@ Everything in the dumps is **fictional**. There is no real personal data and no 
 | | |
 |---|---|
 | Version | `e3-v1` |
-| Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
+| Last verified | 2026-12-01, GitHub Actions (recorded, Python 3.10 and 3.12) ([CHANGELOG](CHANGELOG.md)) |
 | Time | ~3 h |
 | Cost | $0. The air-gap, the on-prem model stub and the legacy ERP all run on 127.0.0.1. The optional agent step replays recordings, or runs on Ollama ($0) or a live key (two short calls, well under $0.01). |
 

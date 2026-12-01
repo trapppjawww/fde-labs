@@ -1,6 +1,6 @@
 # e1 changelog
 
-Last verified: 2026-12-01, locally (recorded mode; Python 3.13; gitleaks 8.30.1). GitHub Actions run pending (CI workflow not pushed yet).
+Last verified: 2026-12-01, locally (recorded mode; Python 3.13; gitleaks 8.30.1). Also verified on GitHub Actions 2026-12-01 in recorded mode (Python 3.10 and 3.12): https://github.com/trapppjawww/fde-labs/actions/runs/46768712961.
 
 ## e1-v1 — 2026-12-01
 - First release: module E1 (integrations and connectors).

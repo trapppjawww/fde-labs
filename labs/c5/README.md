@@ -7,7 +7,7 @@ The workflow file you would run on GitHub lives in **`templates/eval-gate.yml`**
 | | |
 |---|---|
 | Version | `c5-v1` |
-| Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
+| Last verified | 2026-12-01, GitHub Actions (recorded, Python 3.10 and 3.12) ([CHANGELOG](CHANGELOG.md)) |
 | Time | ~3–4 h (C5) + ~45 min (L.11) |
 | Cost | $0. The gate scores precomputed traces with code checks. The optional dashboard-reading agent replays recordings, or runs on Ollama ($0). |
 

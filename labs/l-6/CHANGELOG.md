@@ -1,6 +1,6 @@
 # l-6 changelog
 
-Last verified: 2026-12-01, locally (mock provider + recorded mode; Python 3.13). GitHub Actions run pending (CI workflow not pushed yet).
+Last verified: 2026-12-01, locally (mock provider + recorded mode; Python 3.13). Also verified on GitHub Actions 2026-12-01 in recorded mode (Python 3.10 and 3.12): https://github.com/trapppjawww/fde-labs/actions/runs/46768712961.
 
 ## Unreleased
 - `.devcontainer/`: image pinned by digest (`python:1-3.12-bookworm@sha256:7876…ff39`), gitleaks download checked against its published SHA-256, `FDE_DEVCONTAINER=1` and a post-create marker for the L.5 check. No change to the lab.

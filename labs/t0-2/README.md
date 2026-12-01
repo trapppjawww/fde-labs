@@ -7,7 +7,7 @@ improvement with a 30-case eval, then check it once on 10 held-out cases.
 | | |
 |---|---|
 | Version | `t0-2-v3` |
-| Last verified | 2026-12-01, local run; CI pending ([CHANGELOG](CHANGELOG.md)) |
+| Last verified | 2026-12-01, GitHub Actions (recorded, Python 3.10 and 3.12) ([CHANGELOG](CHANGELOG.md)) |
 | Time | ~90 min |
 | Cost | $0 with Ollama. Recorded mode replays v0 and the reference only |
 

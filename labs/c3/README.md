@@ -1,7 +1,7 @@
 # C3 — Evaluators you can trust
 
 **Tag:** `c3-v1`  
-**Last verified:** 2026-12-01 (local, $0)  
+**Last verified:** 2026-12-01 (GitHub Actions, recorded, Python 3.10 and 3.12; $0)  
 **Prerequisites:** C2.
 
 A taxonomy and a golden set are only useful if the thing you run on them is trustworthy.
