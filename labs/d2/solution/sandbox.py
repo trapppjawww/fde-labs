@@ -93,7 +93,7 @@ class Sandbox:
         (ws / "_job.py").write_text(code, encoding="utf-8")
         (ws / "_boot.py").write_text(_BOOT, encoding="utf-8")
         env = {
-            "PATH": "/usr/bin:/bin:" + str(Path(self._python()).resolve().parent),
+            "PATH": "/usr/bin:/bin",
             "HOME": str(ws),
             "PYTHONNOUSERSITE": "1",
             "D2_JAIL_WS": str(ws),

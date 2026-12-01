@@ -124,7 +124,9 @@ class Tools:
             result = sb.run(code, timeout=5.0)
             out = (result.get("stdout") or "") + (("\n" + result["stderr"]) if result.get("stderr") else "")
             if not result.get("ok"):
-                return "ERROR: sandbox rejected or failed the run\n" + out.strip()
+                # Do not include interpreter tracebacks: they differ across Python 3.10–3.13
+                # and would invalidate recorded fixtures on CI.
+                return "ERROR: sandbox rejected or failed the run"
             return out.strip() or "(no output)"
         finally:
             sb.teardown()
