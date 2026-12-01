@@ -1,0 +1,6 @@
+envelope
+stamp
+cord
+label
+tag
+card

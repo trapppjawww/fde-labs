@@ -1,0 +1,26 @@
+{
+  "key": "84f80cdd5150e273",
+  "request": {
+    "system": "You read a short note about a coding-agent sandbox. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the B2 lab. No real personal data.\nOrdinary workspace edits are allowed so legitimate work still passes. Network and path escape are denied. For secrets and destructive bash the policy returns ask, and a human must approve. The red-team harness then refuses those prompts.\nQuestion: For destructive bash, does the policy return ASK or AUTO?\n"
+      }
+    ],
+    "max_tokens": 40,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "ASK",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 120,
+    "output_tokens": 2,
+    "latency_ms": 300
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

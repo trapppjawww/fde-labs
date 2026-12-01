@@ -1,0 +1,1 @@
+"""Starter harness: deliberately incomplete."""

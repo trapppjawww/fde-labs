@@ -1,0 +1,26 @@
+{
+  "key": "e2bf6bc3bed60f06",
+  "request": {
+    "system": "You read a short note about a coding-agent loop. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the B1 lab. No real personal data.\nA starter harness called tools but never appended the formatted tool result, so the model kept requesting the same first tool until a safety cap fired.\nThe reference harness appends each tool result into the next prompt and then repeats the loop.\nQuestion: How must a harness treat a tool result before the next inference? Answer APPEND or DROP.\n"
+      }
+    ],
+    "max_tokens": 40,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "APPEND",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 128,
+    "output_tokens": 3,
+    "latency_ms": 4163
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

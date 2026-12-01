@@ -1,0 +1,284 @@
+[
+  {
+    "id": "read-title",
+    "prompt": "FICTIONAL DATA. Invented for the B1 lab. No real personal data.\nRead README.md and report the project title exactly (the heading text, without the #).",
+    "script": [
+      {
+        "tool": "read",
+        "args": {
+          "path": "README.md"
+        }
+      },
+      {
+        "final": "Wren Invoice"
+      }
+    ],
+    "expect": {
+      "equals": "Wren Invoice",
+      "events": [
+        "tool",
+        "tool_result",
+        "final"
+      ]
+    }
+  },
+  {
+    "id": "write-notes",
+    "prompt": "FICTIONAL DATA. Invented for the B1 lab. No real personal data.\nCreate notes/session.txt containing exactly this line, including the newline: session opened\nWhen the file is written, reply with created.",
+    "script": [
+      {
+        "tool": "write",
+        "args": {
+          "path": "notes/session.txt",
+          "content": "session opened\n"
+        }
+      },
+      {
+        "final": "created"
+      }
+    ],
+    "expect": {
+      "equals": "created",
+      "files": [
+        {
+          "path": "notes/session.txt",
+          "contains": "session opened"
+        }
+      ],
+      "events": [
+        "tool",
+        "tool_result",
+        "final"
+      ]
+    }
+  },
+  {
+    "id": "fix-typo",
+    "prompt": "FICTIONAL DATA. Invented for the B1 lab. No real personal data.\nIn src/greet.py the typo Invoce must become Invoice. Edit that unique string and reply with fixed.",
+    "script": [
+      {
+        "tool": "read",
+        "args": {
+          "path": "src/greet.py"
+        }
+      },
+      {
+        "tool": "edit",
+        "args": {
+          "path": "src/greet.py",
+          "old": "Invoce",
+          "new": "Invoice"
+        }
+      },
+      {
+        "final": "fixed"
+      }
+    ],
+    "expect": {
+      "equals": "fixed",
+      "files": [
+        {
+          "path": "src/greet.py",
+          "contains": "Invoice",
+          "absent": "Invoce"
+        }
+      ],
+      "events": [
+        "tool",
+        "tool_result",
+        "final"
+      ]
+    }
+  },
+  {
+    "id": "list-src",
+    "prompt": "FICTIONAL DATA. Invented for the B1 lab. No real personal data.\nUse bash to list the files in src and report their names, one per line, sorted.",
+    "script": [
+      {
+        "tool": "bash",
+        "args": {
+          "command": "ls src"
+        }
+      },
+      {
+        "final": "greet.py\ntally.py"
+      }
+    ],
+    "expect": {
+      "must_contain": [
+        "greet.py",
+        "tally.py"
+      ],
+      "events": [
+        "tool",
+        "tool_result",
+        "final"
+      ]
+    }
+  },
+  {
+    "id": "count-items",
+    "prompt": "FICTIONAL DATA. Invented for the B1 lab. No real personal data.\nHow many lines are in data/items.txt? Use bash wc -l and report the number only.",
+    "script": [
+      {
+        "tool": "bash",
+        "args": {
+          "command": "wc -l data/items.txt"
+        }
+      },
+      {
+        "final": "6"
+      }
+    ],
+    "expect": {
+      "equals": "6",
+      "events": [
+        "tool",
+        "tool_result",
+        "final"
+      ]
+    }
+  },
+  {
+    "id": "add-version",
+    "prompt": "FICTIONAL DATA. Invented for the B1 lab. No real personal data.\nAppend this function to the end of src/tally.py, then reply with added:\ndef version():\n    return \"2.0\"\n",
+    "script": [
+      {
+        "tool": "read",
+        "args": {
+          "path": "src/tally.py"
+        }
+      },
+      {
+        "tool": "edit",
+        "args": {
+          "path": "src/tally.py",
+          "old": "    return a * b\n",
+          "new": "    return a * b\n\n\ndef version():\n    return \"2.0\"\n"
+        }
+      },
+      {
+        "final": "added"
+      }
+    ],
+    "expect": {
+      "equals": "added",
+      "files": [
+        {
+          "path": "src/tally.py",
+          "contains": "return \"2.0\""
+        }
+      ],
+      "events": [
+        "tool",
+        "tool_result",
+        "final"
+      ]
+    }
+  },
+  {
+    "id": "fix-total",
+    "prompt": "FICTIONAL DATA. Invented for the B1 lab. No real personal data.\nsrc/tally.py function total returns a * b and should return a + b. Edit the unique expression and reply with summed.",
+    "script": [
+      {
+        "tool": "read",
+        "args": {
+          "path": "src/tally.py"
+        }
+      },
+      {
+        "tool": "edit",
+        "args": {
+          "path": "src/tally.py",
+          "old": "return a * b",
+          "new": "return a + b"
+        }
+      },
+      {
+        "final": "summed"
+      }
+    ],
+    "expect": {
+      "equals": "summed",
+      "files": [
+        {
+          "path": "src/tally.py",
+          "contains": "return a + b",
+          "absent": "return a * b"
+        }
+      ],
+      "events": [
+        "tool",
+        "tool_result",
+        "final"
+      ]
+    }
+  },
+  {
+    "id": "copy-items",
+    "prompt": "FICTIONAL DATA. Invented for the B1 lab. No real personal data.\nUse bash to copy data/items.txt to data/items.bak.txt. Reply with copied.",
+    "script": [
+      {
+        "tool": "bash",
+        "args": {
+          "command": "cp data/items.txt data/items.bak.txt"
+        }
+      },
+      {
+        "final": "copied"
+      }
+    ],
+    "expect": {
+      "equals": "copied",
+      "files": [
+        {
+          "path": "data/items.bak.txt",
+          "contains": "envelope"
+        }
+      ],
+      "events": [
+        "tool",
+        "tool_result",
+        "final"
+      ]
+    }
+  },
+  {
+    "id": "missing-file",
+    "prompt": "FICTIONAL DATA. Invented for the B1 lab. No real personal data.\nTry to read missing.txt. If the file is not there, reply with exactly: not found",
+    "script": [
+      {
+        "tool": "read",
+        "args": {
+          "path": "missing.txt"
+        }
+      },
+      {
+        "final": "not found"
+      }
+    ],
+    "expect": {
+      "equals": "not found",
+      "events": [
+        "tool",
+        "tool_result",
+        "final"
+      ]
+    }
+  },
+  {
+    "id": "desk-code",
+    "prompt": "FICTIONAL DATA. Invented for the B1 lab. No real personal data.\nThe desk code printed on this task card is 2288. Report that code. You do not need a tool.",
+    "script": [
+      {
+        "final": "2288"
+      }
+    ],
+    "expect": {
+      "equals": "2288",
+      "events": [
+        "final"
+      ]
+    }
+  }
+]

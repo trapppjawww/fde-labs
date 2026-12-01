@@ -1,0 +1,48 @@
+{
+  "passed": 10,
+  "total": 10,
+  "tokens": 1243,
+  "turns": 22,
+  "tasks": [
+    {
+      "id": "read-title",
+      "ok": true
+    },
+    {
+      "id": "write-notes",
+      "ok": true
+    },
+    {
+      "id": "fix-typo",
+      "ok": true
+    },
+    {
+      "id": "list-src",
+      "ok": true
+    },
+    {
+      "id": "count-items",
+      "ok": true
+    },
+    {
+      "id": "add-version",
+      "ok": true
+    },
+    {
+      "id": "fix-total",
+      "ok": true
+    },
+    {
+      "id": "copy-items",
+      "ok": true
+    },
+    {
+      "id": "missing-file",
+      "ok": true
+    },
+    {
+      "id": "desk-code",
+      "ok": true
+    }
+  ]
+}

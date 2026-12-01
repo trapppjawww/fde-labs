@@ -1,0 +1,16 @@
+{
+  "id": "b1",
+  "title": "The agent loop, unrolled: a mini coding harness with read, write, edit and bash",
+  "modules": [
+    "B1"
+  ],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: Python 3.13; deterministic stub ($0). Practice (Marigold Clerk at Hearth & Ledger): reference harness 10/10 in 1242 lab tokens, 22 turns; starter 0/10 (does not append tool results, no stream events, hits the safety cap). Sealed holdout (Wren Invoice at Cinder Post Workshop): reference 10/10 in 1243 lab tokens, 22 turns. Optional write-up-reading agent recorded on Ollama qwen2.5:3b (local, $0): 2/2. Verified locally (CI pending).",
+  "python": ">=3.10",
+  "cost": {
+    "recorded": "$0",
+    "local": "$0",
+    "live_estimate": "the graded path is a deterministic stub, $0. The optional write-up-reading agent is two short calls; well under $0.01 on a small hosted model."
+  }
+}
