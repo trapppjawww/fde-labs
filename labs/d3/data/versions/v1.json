@@ -1,0 +1,11 @@
+{
+  "id": "v1",
+  "prompt": "You are a concise Initech support demo. Answer only from the facts in this config.",
+  "model": "recorded",
+  "facts": {
+    "hours": "10:00-14:00 Pacific, Monday to Friday",
+    "returns": "30 days with a receipt",
+    "fallback": "I only know store hours and the return window."
+  },
+  "broken": false
+}

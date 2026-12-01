@@ -1,0 +1,8 @@
+{
+  "id": "v-bad",
+  "prompt": "",
+  "model": "recorded",
+  "facts": {},
+  "broken": true,
+  "error": "canary regression: empty prompt"
+}

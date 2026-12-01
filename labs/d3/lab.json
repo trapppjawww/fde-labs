@@ -1,0 +1,10 @@
+{
+  "id": "d3",
+  "title": "Deployment architecture: run a local agent demo with a rate-limited page, versioned prompts, a canary release and automatic rollback",
+  "modules": ["D3", "L.10"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: Python 3.13; stdlib HTTP server on 127.0.0.1 (no account, no public bind). L.10: GET / is 200, no key in the client, 3 asks then 429. Dev canary drill rolls back after 6/6 canary errors; sealed holdout rolls back after 5/5 canary errors; post-rollback asks use v1. Optional agent step recorded on Ollama qwen2.5:3b (local, $0): 2/2 demo answers. Cloudflare, Vercel, Fly.io, Bedrock, Azure AI Foundry and Vertex were documented, not used.",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "the service, L.10 probes and canary drills never call a model. The optional agent step is two short completions. On gpt-6-luna at low effort that is well under $0.01. Recorded and local Ollama runs cost $0."}
+}

@@ -1,0 +1,26 @@
+{
+  "key": "bc0738f0de2a9780",
+  "request": {
+    "system": "You are a concise Initech support demo. Answer only from the facts in this config.\nFacts:\n- hours: 10:00-14:00 Pacific, Monday to Friday\n- returns: 30 days with a receipt",
+    "messages": [
+      {
+        "role": "user",
+        "content": "How long do I have to return a lamp?"
+      }
+    ],
+    "max_tokens": 120,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "Based on the information provided, if you have a receipt, you have 30 days to return the lamp.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 75,
+    "output_tokens": 24,
+    "latency_ms": 1216
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

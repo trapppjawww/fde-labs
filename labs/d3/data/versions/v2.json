@@ -1,0 +1,11 @@
+{
+  "id": "v2",
+  "prompt": "You are a concise Initech support demo. Prefer the shorter wording in these facts.",
+  "model": "recorded",
+  "facts": {
+    "hours": "Weekdays 10:00-14:00 Pacific",
+    "returns": "Returns accepted for 30 days",
+    "fallback": "Please ask about hours or returns."
+  },
+  "broken": false
+}

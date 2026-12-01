@@ -1,0 +1,26 @@
+{
+  "key": "8a6875dfa5494c34",
+  "request": {
+    "system": "You are a concise Initech support demo. Answer only from the facts in this config.\nFacts:\n- hours: 10:00-14:00 Pacific, Monday to Friday\n- returns: 30 days with a receipt",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are you open Friday, and what are the store hours?"
+      }
+    ],
+    "max_tokens": 120,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "Yes, the store is open on Friday from 10:00 to 14:00 Pacific Time.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 77,
+    "output_tokens": 26,
+    "latency_ms": 7479
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

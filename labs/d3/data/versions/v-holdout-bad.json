@@ -1,0 +1,8 @@
+{
+  "id": "v-holdout-bad",
+  "prompt": "",
+  "model": "recorded",
+  "facts": {},
+  "broken": true,
+  "error": "canary regression: timeout in the new model config"
+}

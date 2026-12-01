@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "stable": "v1",
+    "canary": "v-bad",
+    "canary_percent": 50,
+    "error_threshold": 0.5,
+    "min_samples": 6,
+    "traffic": 20,
+    "id_prefix": "dev"
+  },
+  "holdout": {
+    "stable": "v1",
+    "canary": "v-holdout-bad",
+    "canary_percent": 40,
+    "error_threshold": 0.4,
+    "min_samples": 5,
+    "traffic": 24,
+    "id_prefix": "hold"
+  }
+}
