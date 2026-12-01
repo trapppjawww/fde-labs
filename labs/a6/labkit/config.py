@@ -64,6 +64,7 @@ class Settings:
     reasoning_effort: str = ""  # LAB_REASONING_EFFORT: overrides reasoning.json's per-model effort
     api: str = ""  # LAB_API (see API_CHOICES)
     lab_dir: Path = field(default_factory=Path.cwd)
+    reference: bool = False  # LAB_REFERENCE=1: OpenRouter :free reference recordings only
 
     @property
     def has_key(self) -> bool:
@@ -124,4 +125,5 @@ def load_settings(lab_dir: Path | str | None = None, env: dict[str, str] | None 
         fixture_set=(merged.get("LAB_FIXTURE_SET") or "").strip(),
         api=api,
         lab_dir=lab_dir,
+        reference=(merged.get("LAB_REFERENCE", "").strip().lower() in ("1", "true", "yes")),
     )

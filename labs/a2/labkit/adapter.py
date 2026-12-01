@@ -27,6 +27,7 @@ from pathlib import Path
 from . import reasoning as _reasoning
 from .config import Settings, load_settings
 from .errors import LabError, ProviderError
+from .reference import guard_reference_run
 from .pricing import estimate_cost, load_prices
 
 ANTHROPIC_VERSION = "2023-06-01"
@@ -454,6 +455,7 @@ def complete(
     """
     s = settings or load_settings(lab_dir)
     lab = Path(lab_dir) if lab_dir else s.lab_dir
+    guard_reference_run(s)
     tools = list(tools) if tools else None
     if tool_choice not in (None, "auto", "required", "none"):
         raise LabError("tool_choice must be 'auto', 'required' or 'none'.")

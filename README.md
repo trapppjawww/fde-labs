@@ -38,7 +38,11 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [a4](labs/a4) | A4 Context engineering (fictional archive only) | `a4-v1` | ready |
 | [a6](labs/a6) | A6 Memory, state and durability (fictional desk only) | `a6-v1` | ready |
 | [a7](labs/a7) | A7 Multi-agent systems (fictional research only) | `a7-v1` | ready |
-| f1–f4 | Field craft (parallel) | – | format TBD |
+| [f1](labs/f1) | F1 Discovery (fictional role-play, ungraded) | — | ready, not CI-graded |
+| [f2](labs/f2) | F2 Scoping (fictional transcript, ungraded) | — | ready, not CI-graded |
+| [f3](labs/f3) | F3 Writing (fictional project, ungraded) | — | ready, not CI-graded |
+| [f4](labs/f4) | F4 Demos (fictional demo brief, ungraded) | — | ready, not CI-graded |
+| f5–f6 | Field feedback and interviews | – | parked |
 
 ## Run a lab locally
 

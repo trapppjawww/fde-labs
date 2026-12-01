@@ -484,6 +484,58 @@ class ConfigTests(unittest.TestCase):
             load_settings(tempfile.gettempdir(), env={"LAB_PROVIDER": "nope"})
 
 
+
+    def test_reference_flag_from_env(self):
+        with tempfile.TemporaryDirectory() as d:
+            s = load_settings(d, env={"LAB_PROVIDER": "openrouter", "LAB_REFERENCE": "1", "LAB_MODEL": "org/model:free"})
+            self.assertTrue(s.reference)
+            s0 = load_settings(d, env={"LAB_PROVIDER": "openrouter", "LAB_MODEL": "org/model:free"})
+            self.assertFalse(s0.reference)
+
+    def test_reference_run_refuses_non_free_openrouter_model(self):
+        from labkit.errors import LabError
+        from labkit.reference import guard_reference_run
+
+        s = load_settings(tempfile.gettempdir(), env={
+            "LAB_PROVIDER": "openrouter",
+            "LAB_REFERENCE": "1",
+            "LAB_MODEL": "org/paid-model",
+        })
+        with self.assertRaises(LabError) as ctx:
+            guard_reference_run(s)
+        msg = str(ctx.exception)
+        self.assertIn(":free", msg)
+        self.assertIn("refuses", msg)
+
+    def test_reference_run_allows_free_suffix_and_recorded_replay(self):
+        from labkit.reference import guard_reference_run
+
+        free = load_settings(tempfile.gettempdir(), env={
+            "LAB_PROVIDER": "openrouter",
+            "LAB_REFERENCE": "1",
+            "LAB_MODEL": "org/model:free",
+        })
+        guard_reference_run(free)
+        replay = load_settings(tempfile.gettempdir(), env={
+            "LAB_PROVIDER": "recorded",
+            "LAB_REFERENCE": "1",
+        })
+        guard_reference_run(replay)
+
+    def test_reference_run_refuses_non_openrouter_live_providers(self):
+        from labkit.errors import LabError
+        from labkit.reference import guard_reference_run
+
+        s = load_settings(tempfile.gettempdir(), env={
+            "LAB_PROVIDER": "openai",
+            "LAB_REFERENCE": "1",
+            "LAB_MODEL": "gpt-4o",
+        })
+        with self.assertRaises(LabError) as ctx:
+            guard_reference_run(s)
+        self.assertIn("OpenRouter", str(ctx.exception))
+
+
 class SmokeAndMeasuredTests(unittest.TestCase):
     """The live smoke test is opt-in: these only check that it refuses and that dry-run sends nothing."""
 
