@@ -1,0 +1,86 @@
+# Verifies every lab in RECORDED mode only.
+# $0 by design: no secrets, no API keys, no live model calls, no paid services.
+name: labs (recorded, $0)
+
+on:
+  push:
+    branches: [main]
+    tags: ["lab-*-v*"]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 14 * * 1" # weekly re-verify (Mon 06:17 PT) to catch tool/runner drift
+
+permissions:
+  contents: read
+
+concurrency:
+  group: labs-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  LAB_PROVIDER: recorded # forced: CI never talks to a model provider
+  GITLEAKS_VERSION: "8.30.1"
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    outputs:
+      labs: ${{ steps.list.outputs.labs }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Vendored labkit copies are in sync
+        run: python scripts/sync_labkit.py --check
+      - id: list
+        run: echo "labs=$(python scripts/list_labs.py)" >> "$GITHUB_OUTPUT"
+
+  lab:
+    needs: discover
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        lab: ${{ fromJSON(needs.discover.outputs.labs) }}
+        python: ["3.10", "3.12"]
+    name: ${{ matrix.lab }} (py${{ matrix.python }})
+    env:
+      LAB_TARGET: solution   # build-it labs: CI grades the reference solution, not the starter
+    defaults:
+      run:
+        working-directory: labs/${{ matrix.lab }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install gitleaks (pinned)
+        run: |
+          curl -sSfL "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz" \
+            | sudo tar -xz -C /usr/local/bin gitleaks
+          gitleaks version
+      - name: Unit tests (stub servers for OpenAI-compatible + Anthropic, recorded replay)
+        run: python -m unittest discover -s tests -v
+      - name: Harness (CI mode)
+        run: python check.py --ci
+      - name: First run, recorded
+        if: matrix.lab == 'lab-0'
+        run: python run.py --no-log
+      - name: Leak drill self-test (scanner must catch the fake key)
+        if: matrix.lab == 'lab-0'
+        run: python drill.py selftest
+
+  secret-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Scan full history with gitleaks
+        run: |
+          curl -sSfL "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz" \
+            | sudo tar -xz -C /usr/local/bin gitleaks
+          gitleaks git . --config .gitleaks.toml --redact --no-banner
