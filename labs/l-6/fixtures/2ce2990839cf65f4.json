@@ -1,0 +1,27 @@
+{
+  "key": "2ce2990839cf65f4",
+  "request": {
+    "system": "You are a support agent. A customer asked whether the refund for order O-77 has gone through. Use the check_status tool. Keep checking until the status is final, then answer. Reply with ONE JSON action per turn: {\"tool\": \"check_status\", \"args\": {\"order_id\": \"O-77\"}} or {\"tool\": \"answer\", \"args\": {\"text\": \"...\"}}",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Has my refund for O-77 gone through?"
+      }
+    ],
+    "max_tokens": 60
+  },
+  "responses": [
+    {
+      "text": "{\"tool\": \"check_status\", \"args\": {\"order_id\": \"O-77\"}}",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 107,
+      "output_tokens": 21,
+      "latency_ms": 2938
+    }
+  ],
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

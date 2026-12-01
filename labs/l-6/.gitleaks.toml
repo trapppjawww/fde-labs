@@ -1,0 +1,23 @@
+# Secret scan config used by the pre-commit hook and CI.
+# Extends gitleaks' built-in rules (OpenAI, Anthropic, GitHub, AWS, ...) and
+# adds one rule for the course's leak-drill fake key, so the drill is caught
+# without ever creating anything that looks like a real provider key.
+title = "fde-labs secret scan"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "fde-course-fake-key"
+description = "FDE course leak-drill fake key (not a real secret; treated as one on purpose)"
+regex = '''fdelab_fake_[0-9a-f]{32}'''
+keywords = ["fdelab_fake_"]
+
+# labkit fixtures store a "key" field: the first 16 hex chars of a sha256 of the request,
+# used to look the recording up. It is not a secret. Allow only that exact line in fixture files.
+[[allowlists]]
+description = "labkit fixture request-hash lines"
+condition = "AND"
+paths = ['''(^|/)fixtures/[0-9a-f]{16}\.json$''']
+regexTarget = "line"
+regexes = ['''^\s*"key":\s*"[0-9a-f]{16}",?\s*$''']

@@ -1,0 +1,17 @@
+{
+  "id": "l-6",
+  "title": "Budget guardrails in your code: stop a looping agent",
+  "modules": [
+    "L.6"
+  ],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: mock provider + recorded mode, Python 3.13; real-model loop recorded on Ollama qwen2.5:3b (local, $0)",
+  "python": ">=3.10",
+  "cost": {
+    "recorded": "$0",
+    "local": "$0",
+    "mock": "$0 (local mock provider)",
+    "live_estimate": "one guarded run: under $0.005 on gpt-6.1-terra"
+  }
+}
