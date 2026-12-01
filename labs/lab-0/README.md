@@ -5,7 +5,7 @@ Pairs with the **L-min** module on the course site (L.1–L.4). About 1–2 hour
 
 | | |
 |---|---|
-| Version | `lab-0-v1` |
+| Version | `lab-0-v2` |
 | Last verified | 2026-12-01, local run; CI pending (see [CHANGELOG.md](CHANGELOG.md)) |
 | Needs | Python 3.10+, git. Optional: gitleaks or pre-commit, Docker/Codespaces, Ollama |
 | Cost | $0 recorded or local; a live call on a small model is well under $0.01 |
@@ -38,12 +38,12 @@ Then: `python check.py` (learner mode) should show every line as PASS.
 |---|---|---|
 | `recorded` | none | Replays `fixtures/*.json`. Default. $0. |
 | `ollama` / `lmstudio` | none | Local, OpenAI-compatible (`localhost:11434/v1`, `localhost:1234/v1`). $0. |
-| `openrouter` | `OPENROUTER_API_KEY` | `:free` models available (tight daily limits). |
-| `gemini` | `GEMINI_API_KEY` | OpenAI-compatible endpoint; free tier not offered in EEA/CH/UK. |
-| `openai` | `OPENAI_API_KEY` | Chat Completions. |
-| `anthropic` | `ANTHROPIC_API_KEY` | Messages API. |
+| `openrouter` | `OPENROUTER_API_KEY` | `:free` models are $0 but rate-limited (20/min, 50/day before any credit purchase). Paid models bill list price; 5.5% fee when buying credits. Key expiry and per-key credit limits available. |
+| `gemini` | `GEMINI_API_KEY` | OpenAI-compatible endpoint. Free tier exists but Google may use your content; not offered in EEA/CH/UK. No key expiry. |
+| `openai` | `OPENAI_API_KEY` | No free tier. Project keys can expire; project hard spend limit. |
+| `anthropic` | `ANTHROPIC_API_KEY` | No free tier. Key expiry set at creation only; Console spend limit. |
 
-Set `LAB_MODEL` to a model id your account can use. Add its prices to `pricing.json` to see cost.
+Set `LAB_MODEL` to a model id your account can use. `pricing.json` has current prices for common models (2026-12-01); hidden reasoning tokens are billed, so labs set `LAB_REASONING_EFFORT=low`.
 `LAB_MAX_USD_PER_RUN` refuses a call whose worst case exceeds it. `LAB_RECORD=1` saves a live
 response as a new fixture (fixtures never contain keys).
 

@@ -37,10 +37,17 @@ class Completion:
         return d
 
 
-def request_key(messages: list[dict], system: str | None, max_tokens: int) -> str:
-    """Provider-neutral fixture key: same request -> same recording on any provider."""
+def request_key(messages: list[dict], system: str | None, max_tokens: int, temperature: float | None = None) -> str:
+    """Provider-neutral fixture key: same request -> same recording on any provider.
+
+    Temperature is part of the key only when set, so older recordings stay valid.
+    Repeated samples of one request share a key; the fixture holds a list of responses.
+    """
+    payload = {"system": system or "", "messages": messages, "max_tokens": max_tokens}
+    if temperature is not None:
+        payload["temperature"] = temperature
     canonical = json.dumps(
-        {"system": system or "", "messages": messages, "max_tokens": max_tokens},
+        payload,
         sort_keys=True,
         separators=(",", ":"),
         ensure_ascii=False,
@@ -66,14 +73,15 @@ def _post_json(url: str, headers: dict, body: dict, provider: str, timeout: floa
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             return json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
-        detail = ""
+        detail, payload = "", None
         try:
             payload = json.loads(e.read().decode("utf-8", "replace"))
-            err = payload.get("error", payload)
+            body = payload[0] if isinstance(payload, list) and payload else payload
+            err = body.get("error", body) if isinstance(body, dict) else body
             detail = err.get("message", "") if isinstance(err, dict) else str(err)
         except Exception:  # noqa: BLE001 - best effort only
             pass
-        raise ProviderError(provider, e.code, detail) from None
+        raise ProviderError(provider, e.code, detail, payload) from None
     except urllib.error.URLError as e:
         hint = ""
         if provider in ("ollama", "lmstudio"):
@@ -88,6 +96,10 @@ def _call_openai_style(s: Settings, messages, system, max_tokens, temperature) -
     body = {"model": s.model, "messages": msgs, "max_tokens": max_tokens}
     if temperature is not None:
         body["temperature"] = temperature
+    if s.reasoning_effort and s.provider in ("openai", "gemini"):
+        body["reasoning_effort"] = s.reasoning_effort
+    elif s.reasoning_effort and s.provider == "openrouter":
+        body["reasoning"] = {"effort": s.reasoning_effort}
     headers = {}
     if s.api_key:
         headers["Authorization"] = f"Bearer {s.api_key}"
@@ -131,26 +143,31 @@ def _load_fixture(lab_dir: Path, key: str) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def _save_fixture(lab_dir: Path, key: str, messages, system, max_tokens, c: Completion) -> Path:
+def _save_fixture(lab_dir: Path, key: str, messages, system, max_tokens, temperature, sample, c: Completion) -> Path:
     d = fixtures_dir(lab_dir)
     d.mkdir(exist_ok=True)
     path = d / f"{key}.json"
-    fixture = {
-        "key": key,
-        "request": {"system": system or "", "messages": messages, "max_tokens": max_tokens},
-        "response": {
-            "text": c.text,
-            "model": c.model,
-            "provider": c.provider,
-            "input_tokens": c.input_tokens,
-            "output_tokens": c.output_tokens,
-            "latency_ms": c.latency_ms,
-        },
-        "meta": {
-            "recorded_at": time.strftime("%Y-%m-%d"),
-            "source": "live recording via labkit LAB_RECORD=1",
-        },
+    response = {
+        "text": c.text,
+        "model": c.model,
+        "provider": c.provider,
+        "input_tokens": c.input_tokens,
+        "output_tokens": c.output_tokens,
+        "latency_ms": c.latency_ms,
     }
+    request = {"system": system or "", "messages": messages, "max_tokens": max_tokens}
+    if temperature is not None:
+        request["temperature"] = temperature
+    meta = {"recorded_at": time.strftime("%Y-%m-%d"), "source": "live recording via labkit LAB_RECORD=1"}
+    if sample is None:
+        fixture = {"key": key, "request": request, "response": response, "meta": meta}
+    else:
+        old = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+        responses = list(old.get("responses", []))
+        while len(responses) <= sample:
+            responses.append(None)
+        responses[sample] = response
+        fixture = {"key": key, "request": request, "responses": responses, "meta": meta}
     path.write_text(json.dumps(fixture, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return path
 
@@ -165,16 +182,25 @@ def complete(
     temperature: float | None = None,
     settings: Settings | None = None,
     lab_dir: Path | str | None = None,
+    sample: int | None = None,
 ) -> Completion:
-    """Send one chat request through the configured provider (or replay it)."""
+    """Send one chat request through the configured provider (or replay it).
+
+    ``sample`` numbers repeated runs of the same request (0, 1, 2, ...). In recorded mode it
+    selects which saved response to replay; with LAB_RECORD=1 it stores each run separately.
+    """
     s = settings or load_settings(lab_dir)
     lab = Path(lab_dir) if lab_dir else s.lab_dir
-    key = request_key(messages, system, max_tokens)
+    key = request_key(messages, system, max_tokens, temperature)
     prices = load_prices(lab)
 
     if s.provider == "recorded":
         fx = _load_fixture(lab, key)
-        r = fx["response"]
+        if "responses" in fx:
+            pool = [r for r in fx["responses"] if r]
+            r = pool[(sample or 0) % len(pool)]
+        else:
+            r = fx["response"]
         model = r.get("model", "recorded")
         return Completion(
             text=r["text"],
@@ -223,5 +249,5 @@ def complete(
         raw=raw,
     )
     if s.record:
-        c.fixture = _save_fixture(lab, key, messages, system, max_tokens, c).name
+        c.fixture = _save_fixture(lab, key, messages, system, max_tokens, temperature, sample, c).name
     return c

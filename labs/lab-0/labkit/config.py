@@ -56,6 +56,7 @@ class Settings:
     record: bool = False
     max_usd_per_run: float | None = None
     timeout_s: float = 60.0
+    reasoning_effort: str = ""  # sent to openai/gemini/openrouter only; hidden reasoning tokens are billed
     lab_dir: Path = field(default_factory=Path.cwd)
 
     @property
@@ -88,5 +89,6 @@ def load_settings(lab_dir: Path | str | None = None, env: dict[str, str] | None 
         record=(merged.get("LAB_RECORD", "").strip() in ("1", "true", "yes")),
         max_usd_per_run=float(max_usd) if max_usd else None,
         timeout_s=float(merged.get("LAB_TIMEOUT_S", "60") or 60),
+        reasoning_effort=(merged.get("LAB_REASONING_EFFORT") or "").strip().lower(),
         lab_dir=lab_dir,
     )

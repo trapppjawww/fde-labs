@@ -18,6 +18,7 @@ FAKE = "test-not-a-real-key"  # low-entropy test value, never a real credential
 class _Stub(BaseHTTPRequestHandler):
     status = 200
     seen: list = []
+    error_payload = None
 
     def log_message(self, *a):  # silence
         pass
@@ -26,7 +27,7 @@ class _Stub(BaseHTTPRequestHandler):
         body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
         type(self).seen.append({"path": self.path, "headers": {k.lower(): v for k, v in self.headers.items()}, "body": body})
         if type(self).status != 200:
-            payload = {"error": {"message": "stub error"}}
+            payload = type(self).error_payload or {"error": {"message": "stub error"}}
         elif self.path.endswith("/chat/completions"):
             payload = {
                 "model": body["model"],
@@ -53,6 +54,7 @@ class StubServer:
     def __enter__(self):
         _Stub.seen = []
         _Stub.status = 200
+        _Stub.error_payload = None
         self.httpd = HTTPServer(("127.0.0.1", 0), _Stub)
         self.url = f"http://127.0.0.1:{self.httpd.server_port}/v1"
         threading.Thread(target=self.httpd.serve_forever, daemon=True).start()
@@ -111,13 +113,63 @@ class ProviderTests(unittest.TestCase):
         self.assertEqual(c.cost_usd, 0.0)
 
     def test_plain_language_errors(self):
-        for status, phrase in [(401, "key is missing or invalid"), (429, "Rate limited"), (402, "payment is required")]:
+        for status, phrase in [(401, "key is missing, invalid or expired"), (429, "Rate limited"), (402, "payment is required")]:
             with StubServer() as srv:
                 _Stub.status = status
                 with self.assertRaises(ProviderError) as cm:
                     complete(MSG, settings=self._settings("openai", srv.url, "openai"), lab_dir=self.lab)
             self.assertIn(phrase, str(cm.exception))
             self.assertNotIn(FAKE, str(cm.exception))
+
+    def test_spend_stop_messages_per_provider(self):
+        cases = [
+            ("openai", "openai", 429, {"error": {"code": "project_spend_limit_exceeded", "message": "x"}}, "project hard spend limit"),
+            ("openai", "openai", 429, {"error": {"code": "credit_balance_exhausted"}}, "prepaid OpenAI credit"),
+            ("anthropic", "anthropic", 400, {"type": "error", "error": {"type": "invalid_request_error",
+             "message": "You have reached your specified API usage limits."}}, "spend limit you set"),
+            ("anthropic", "anthropic", 429, {"type": "error", "error": {"type": "rate_limit_error", "message": "x",
+             "details": {"error_code": "enforced_spend_limit_reached"}}}, "usage tier's monthly spend cap"),
+            ("openrouter", "openai", 403, {"error": {"code": 403, "message": "x",
+             "metadata": {"limit_source": "openrouter_key_limit"}}}, "key's own credit limit"),
+            ("openrouter", "openai", 402, {"error": {"code": 402, "message": "x"}}, "credits are used up"),
+            ("gemini", "openai", 402, {"error": {"code": 402, "message": "x"}}, "prepay balance hit $0"),
+            ("gemini", "openai", 429, [{"error": {"code": 429, "status": "RESOURCE_EXHAUSTED", "message": "x"}}], "RESOURCE_EXHAUSTED"),
+        ]
+        for provider, style, status, payload, phrase in cases:
+            with StubServer() as srv:
+                _Stub.status, _Stub.error_payload = status, payload
+                with self.assertRaises(ProviderError) as cm:
+                    complete(MSG, settings=self._settings(provider, srv.url, style), lab_dir=self.lab)
+            self.assertIn(phrase, str(cm.exception), provider)
+
+    def test_plain_429_is_not_called_a_spend_stop(self):
+        with StubServer() as srv:
+            _Stub.status, _Stub.error_payload = 429, {"error": {"code": "rate_limit_exceeded", "message": "slow down"}}
+            with self.assertRaises(ProviderError) as cm:
+                complete(MSG, settings=self._settings("openai", srv.url, "openai"), lab_dir=self.lab)
+        self.assertFalse(cm.exception.spend_stop)
+        self.assertIn("Rate limited", str(cm.exception))
+
+    def test_reasoning_effort_sent_only_where_supported(self):
+        for provider, key, expect in (("openai", "reasoning_effort", "low"), ("openrouter", "reasoning", {"effort": "low"})):
+            with StubServer() as srv:
+                s = self._settings(provider, srv.url, "openai")
+                s.reasoning_effort = "low"
+                complete(MSG, settings=s, lab_dir=self.lab)
+                self.assertEqual(_Stub.seen[0]["body"][key], expect)
+        with StubServer() as srv:
+            s = self._settings("ollama", srv.url, "openai", key="")
+            s.reasoning_effort = "low"
+            complete(MSG, settings=s, lab_dir=self.lab)
+            self.assertNotIn("reasoning_effort", _Stub.seen[0]["body"])
+
+    def test_long_context_tier(self):
+        from labkit.pricing import estimate_cost
+
+        prices = {"m": {"input_per_mtok": 0.1, "output_per_mtok": 0.5,
+                        "above": {"input_tokens": 272000, "input_per_mtok": 0.2, "output_per_mtok": 0.75}}}
+        self.assertAlmostEqual(estimate_cost(prices, "m", 272000, 1000), (272000 * 0.1 + 1000 * 0.5) / 1e6)
+        self.assertAlmostEqual(estimate_cost(prices, "m", 272001, 1000), (272001 * 0.2 + 1000 * 0.75) / 1e6)
 
     def test_missing_key_is_explained(self):
         s = Settings(provider="openai", model="m", base_url="http://127.0.0.1:9", api_key="",
@@ -143,6 +195,24 @@ class ProviderTests(unittest.TestCase):
         self.assertEqual(replay.text, live.text)
         self.assertEqual(replay.cost_usd, 0.0)
         self.assertNotIn(FAKE, (self.lab / "fixtures" / live.fixture).read_text())
+
+    def test_samples_record_and_replay_in_order(self):
+        with StubServer() as srv:
+            s = self._settings("openai", srv.url, "openai")
+            s.record = True
+            for i in range(3):
+                complete(MSG, temperature=1.0, sample=i, settings=s, lab_dir=self.lab)
+        rec = Settings(provider="recorded", lab_dir=self.lab)
+        fx = list((self.lab / "fixtures").glob("*.json"))
+        self.assertEqual(len(fx), 1)
+        self.assertEqual(len(json.loads(fx[0].read_text())["responses"]), 3)
+        self.assertEqual(complete(MSG, temperature=1.0, sample=4, settings=rec, lab_dir=self.lab).text, "hi from openai-style")
+
+    def test_temperature_changes_key_only_when_set(self):
+        from labkit.adapter import request_key
+
+        self.assertEqual(request_key(MSG, None, 10), request_key(MSG, None, 10, None))
+        self.assertNotEqual(request_key(MSG, None, 10, 0.0), request_key(MSG, None, 10, 1.0))
 
     def test_recorded_missing_fixture(self):
         with self.assertRaises(LabError) as cm:

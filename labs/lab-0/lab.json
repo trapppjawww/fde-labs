@@ -2,7 +2,7 @@
   "id": "lab-0",
   "title": "L-min: protect, drill, first run",
   "modules": ["L.1", "L.2", "L.3", "L.4"],
-  "version": "1",
+  "version": "2",
   "last_verified": "2026-12-01",
   "verified_with": "local run: recorded mode, Python 3.13, gitleaks 8.30.1 (GitHub Actions on 3.10 + 3.12 pending)",
   "python": ">=3.10",
