@@ -1,0 +1,76 @@
+{
+  "key": "4eaa4e9036d24dfd",
+  "request": {
+    "system": "You are a support-operations assistant. Use the tools to look up helpdesk escalations and CRM cases. Answer with the facts the user asked for (ids, case numbers, priorities). If a tool says data is unavailable, say so plainly and don't guess.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "How many High priority cases does Initech have in the CRM?"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_2l5yn92z",
+            "name": "crm_account_cases",
+            "arguments": {
+              "company": "Initech"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_2l5yn92z",
+        "name": "crm_account_cases",
+        "content": "Account Initech (001A00000000001, initech.example): 2 case(s)\ncase 00001007 | 500A00000000007 | GDPR deletion request | High | New | ticket 116\ncase 00001008 | 500A00000000008 | Outage notification never arrived | High | New | ticket 120"
+      }
+    ],
+    "max_tokens": 300,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "helpdesk_find_escalations",
+        "description": "List open escalated helpdesk tickets, optionally for one company. One line per ticket: ticket id | subject | helpdesk priority | requester | company domain | linked CRM case number and its priority (or 'no CRM case').",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company name or email domain, e.g. 'Globex' or 'globex.example'. Empty for all."
+            }
+          }
+        }
+      },
+      {
+        "name": "crm_account_cases",
+        "description": "Show one CRM account and all its cases: case number, case id, subject, priority, status and the helpdesk ticket id each case came from.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company email domain, e.g. 'initech.example', or the first word of its name, e.g. 'Initech'."
+            }
+          },
+          "required": [
+            "company"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "Initech has 2 High priority cases in the CRM. The first case is related to a GDPR deletion request and came from helpdesk ticket 116. The second case is about an outage notification and is linked to helpdesk ticket 120.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 511,
+    "output_tokens": 54,
+    "latency_ms": 2900
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

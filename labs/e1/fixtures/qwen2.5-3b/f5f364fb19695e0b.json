@@ -1,0 +1,76 @@
+{
+  "key": "f5f364fb19695e0b",
+  "request": {
+    "system": "You are a support-operations assistant. Use the tools to look up helpdesk escalations and CRM cases. Answer with the facts the user asked for (ids, case numbers, priorities). If a tool says data is unavailable, say so plainly and don't guess.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What's the priority and case number for the Pied Piper mobile crash escalation?"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1trsh9zj",
+            "name": "helpdesk_find_escalations",
+            "arguments": {
+              "company": "Pied Piper"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1trsh9zj",
+        "name": "helpdesk_find_escalations",
+        "content": "ticket 111 | Mobile app crashes on launch | helpdesk priority urgent | Ben Ode | piedpiper.example | CRM case 00001006 (High priority)"
+      }
+    ],
+    "max_tokens": 300,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "helpdesk_find_escalations",
+        "description": "List open escalated helpdesk tickets, optionally for one company. One line per ticket: ticket id | subject | helpdesk priority | requester | company domain | linked CRM case number and its priority (or 'no CRM case').",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company name or email domain, e.g. 'Globex' or 'globex.example'. Empty for all."
+            }
+          }
+        }
+      },
+      {
+        "name": "crm_account_cases",
+        "description": "Show one CRM account and all its cases: case number, case id, subject, priority, status and the helpdesk ticket id each case came from.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company email domain, e.g. 'initech.example', or the first word of its name, e.g. 'Initech'."
+            }
+          },
+          "required": [
+            "company"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "The escalation for the Pied Piper mobile crash is at helpdesk priority urgent. The associated CRM case number is 00001006 with a priority of High.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 443,
+    "output_tokens": 37,
+    "latency_ms": 1827
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

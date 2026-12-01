@@ -1,0 +1,76 @@
+{
+  "key": "036756b90d4a1c35",
+  "request": {
+    "system": "You are a support-operations assistant. Use the tools to look up helpdesk escalations and CRM cases. Answer with the facts the user asked for (ids, case numbers, priorities). If a tool says data is unavailable, say so plainly and don't guess.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which open escalation has no CRM case, and why?"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_t0rzcmnp",
+            "name": "helpdesk_find_escalations",
+            "arguments": {
+              "company": ""
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_t0rzcmnp",
+        "name": "helpdesk_find_escalations",
+        "content": "ticket 102 | Invoice shows wrong VAT | helpdesk priority high | Raj Patel | globex.example | CRM case 00001001 (High priority)\nticket 103 | API returns 500 on export | helpdesk priority urgent | Mia Wong | umbrella.example | CRM case 00001002 (High priority)\nticket 105 | SSO login fails for whole team | helpdesk priority urgent | Ana Silva | northwind.example | CRM case 00001003 (High priority)\nticket 107 | Data export missing March | helpdesk priority high | Omar Haddad | starkfreight.example | CRM case 00001004 (High priority)\nticket 109 | Webhook retries flood our endpoint | helpdesk priority high | Ivy Chen | globex.example | CRM case 00001005 (High priority)\nticket 111 | Mobile app crashes on launch | helpdesk priority urgent | Ben Ode | piedpiper.example | CRM case 00001006 (High priority)\nticket 113 | Trial extension please | helpdesk priority high | Sara Kim | nocrm.example | no CRM case\nticket 116 | GDPR deletion request | helpdesk priority high | Lee Park | initech.example | CRM case 00001007 (High priority)\nticket 120 | Outage notification never arrived | helpdesk priority urgent | Dana Lee | initech.example | CRM case 00001008 (High priority)\nticket 123 | Payment failed twice | helpdesk priority high | Ana Silva | northwind.example | CRM case 00001009 (High priority)"
+      }
+    ],
+    "max_tokens": 300,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "helpdesk_find_escalations",
+        "description": "List open escalated helpdesk tickets, optionally for one company. One line per ticket: ticket id | subject | helpdesk priority | requester | company domain | linked CRM case number and its priority (or 'no CRM case').",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company name or email domain, e.g. 'Globex' or 'globex.example'. Empty for all."
+            }
+          }
+        }
+      },
+      {
+        "name": "crm_account_cases",
+        "description": "Show one CRM account and all its cases: case number, case id, subject, priority, status and the helpdesk ticket id each case came from.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company email domain, e.g. 'initech.example', or the first word of its name, e.g. 'Initech'."
+            }
+          },
+          "required": [
+            "company"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "The open escalation with no CRM case is ticket 113, which is about \"Trial extension please\". It has a helpdesk priority of high and is associated with the company domain nocrm.example.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 777,
+    "output_tokens": 43,
+    "latency_ms": 3271
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

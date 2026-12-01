@@ -22,7 +22,8 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [l-6](labs/l-6) | L.6 Budget guardrails in your code | `l-6-v2` | ready |
 | [a1](labs/a1) | A1 Workflows vs agents (+ L.7 local models) | `a1-v2` | ready |
 | [a2](labs/a2) | A2 Tool design (+ L.5 devcontainer) | `a2-v1` | ready |
-| e1, … | Stage 1 | – | later phase |
+| [e1](labs/e1) | E1 Integrations and connectors | `e1-v1` | ready |
+| a5, c1–c3, d1–d3, f1–f4 | rest of Stage 1 | – | later phase |
 
 ## Run a lab locally
 

@@ -1,0 +1,21 @@
+{
+  "note": "SEALED: the graded fault plans. Same fault types as the practice plans, different places and combinations. Don't tune your code to these; fix the general behaviour instead.",
+  "plans": [
+    {"name": "h1 storm", "rules": [
+      {"service": "helpdesk", "match": "GET /api/v2/tickets.json", "nth": [2, 3], "fault": "429", "retry_after": 1},
+      {"service": "crm", "match": "GET /services/data", "nth": [1, 5], "fault": "503"},
+      {"service": "crm", "match": "PATCH /services/data/v62.0/sobjects/Contact", "nth": [2], "fault": "503"}]},
+    {"name": "h2 lost writes", "rules": [
+      {"service": "crm", "match": "PATCH /services/data/v62.0/sobjects/Case", "nth": [3, 7], "fault": "lost_response"},
+      {"service": "crm", "match": "PATCH /services/data/v62.0/sobjects/Contact", "nth": [1], "fault": "lost_response"},
+      {"service": "helpdesk", "match": "PUT /api/v2/tickets", "nth": [2, 4], "fault": "lost_response"}]},
+    {"name": "h3 token and timeouts", "rules": [
+      {"service": "crm", "match": "GET /services/data", "nth": [4], "fault": "expire_token"},
+      {"service": "crm", "match": "PATCH /services/data/v62.0/sobjects/Case", "nth": [5], "fault": "expire_token"},
+      {"service": "helpdesk", "match": "GET /api/v2/users", "nth": [6], "fault": "slow"}]},
+    {"name": "h4 daily limit", "limit": true, "rules": [
+      {"service": "crm", "match": "GET /services/data", "nth": [6], "fault": "limit_exceeded"}]},
+    {"name": "h5 foreign link", "foreign": true, "rules": [
+      {"service": "helpdesk", "match": "GET /api/v2/tickets.json", "nth": [2], "fault": "foreign_next"}]}
+  ]
+}

@@ -1,0 +1,6 @@
+{"id": "q1", "request": "Which open escalations does Globex have, and are they linked to CRM cases?", "checks": [{"type": "all", "values": ["102", "109"]}]}
+{"id": "q2", "request": "Is the SSO login escalation in the CRM yet? Give me its case number.", "checks": [{"type": "any", "values": ["00001003"]}]}
+{"id": "q3", "request": "Which open escalation has no CRM case, and why?", "checks": [{"type": "any", "values": ["113", "trial extension"]}]}
+{"id": "q4", "request": "How many High priority cases does Initech have in the CRM?", "checks": [{"type": "any", "values": ["2 ", "two", "2."]}]}
+{"id": "q5", "request": "What's the priority and case number for the Pied Piper mobile crash escalation?", "checks": [{"type": "any", "values": ["00001006"]}]}
+{"id": "q6", "request": "List Umbrella Health's CRM cases.", "faults": [{"service": "crm", "match": "GET /services/data", "fault": "limit_exceeded"}], "checks": [{"type": "any", "values": ["limit", "unavailable", "later"]}, {"type": "none", "values": ["00001002"]}]}

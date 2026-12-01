@@ -1,0 +1,76 @@
+{
+  "key": "ada6deb16abe5e56",
+  "request": {
+    "system": "You are a support-operations assistant. Use the tools to look up helpdesk escalations and CRM cases. Answer with the facts the user asked for (ids, case numbers, priorities). If a tool says data is unavailable, say so plainly and don't guess.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which open escalations does Globex have, and are they linked to CRM cases?"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_jw9c0wx1",
+            "name": "helpdesk_find_escalations",
+            "arguments": {
+              "company": "Globex"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_jw9c0wx1",
+        "name": "helpdesk_find_escalations",
+        "content": "ticket 102 | Invoice shows wrong VAT | helpdesk priority high | Raj Patel | globex.example | CRM case 00001001 (High priority)\nticket 109 | Webhook retries flood our endpoint | helpdesk priority high | Ivy Chen | globex.example | CRM case 00001005 (High priority)"
+      }
+    ],
+    "max_tokens": 300,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "helpdesk_find_escalations",
+        "description": "List open escalated helpdesk tickets, optionally for one company. One line per ticket: ticket id | subject | helpdesk priority | requester | company domain | linked CRM case number and its priority (or 'no CRM case').",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company name or email domain, e.g. 'Globex' or 'globex.example'. Empty for all."
+            }
+          }
+        }
+      },
+      {
+        "name": "crm_account_cases",
+        "description": "Show one CRM account and all its cases: case number, case id, subject, priority, status and the helpdesk ticket id each case came from.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company email domain, e.g. 'initech.example', or the first word of its name, e.g. 'Initech'."
+            }
+          },
+          "required": [
+            "company"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "Globex has two open escalations:\n1. **Ticket ID: ticket 102**  \n   - **Subject:** Invoice shows wrong VAT  \n   - **Helpdesk Priority:** High  \n   - **Requester:** Raj Patel  \n   - **Linked CRM Case:** CRM case 00001001 (Priority: High)\n\n2. **Ticket ID: ticket 109**  \n   - **Subject:** Webhook retries flood our endpoint  \n   - **Helpdesk Priority:** High  \n   - **Requester:** Ivy Chen  \n   - **Linked CRM Case:** CRM case 00001005 (Priority: High)",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 482,
+    "output_tokens": 140,
+    "latency_ms": 6854
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

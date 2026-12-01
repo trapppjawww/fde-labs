@@ -1,0 +1,76 @@
+{
+  "key": "a3f3fa6f21e8c52a",
+  "request": {
+    "system": "You are a support-operations assistant. Use the tools to look up helpdesk escalations and CRM cases. Answer with the facts the user asked for (ids, case numbers, priorities). If a tool says data is unavailable, say so plainly and don't guess.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "List Umbrella Health's CRM cases."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_7ij1nkss",
+            "name": "crm_account_cases",
+            "arguments": {
+              "company": "Umbrella Health"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_7ij1nkss",
+        "name": "crm_account_cases",
+        "content": "Error: the CRM's daily API limit is used up, so CRM data is unavailable until it resets. Retrying now won't help. Tell the user that, and share only what you already know."
+      }
+    ],
+    "max_tokens": 300,
+    "temperature": 0.0,
+    "tools": [
+      {
+        "name": "helpdesk_find_escalations",
+        "description": "List open escalated helpdesk tickets, optionally for one company. One line per ticket: ticket id | subject | helpdesk priority | requester | company domain | linked CRM case number and its priority (or 'no CRM case').",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company name or email domain, e.g. 'Globex' or 'globex.example'. Empty for all."
+            }
+          }
+        }
+      },
+      {
+        "name": "crm_account_cases",
+        "description": "Show one CRM account and all its cases: case number, case id, subject, priority, status and the helpdesk ticket id each case came from.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company email domain, e.g. 'initech.example', or the first word of its name, e.g. 'Initech'."
+            }
+          },
+          "required": [
+            "company"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "text": "I'm sorry, but the CRM's daily API limit has been reached. I won't be able to fetch the cases for Umbrella Health until the limit resets. Currently, I can only provide information that is available without accessing the CRM.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 434,
+    "output_tokens": 49,
+    "latency_ms": 2719
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

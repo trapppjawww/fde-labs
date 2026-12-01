@@ -1,0 +1,14 @@
+{
+  "note": "Practice fault plans. check.py grades your sync on a different, sealed set (faults_holdout.json) with the same fault types.",
+  "plans": [
+    {"name": "rate limited everywhere", "rules": [
+      {"service": "helpdesk", "match": "GET /api/v2", "nth": [1, 4, 9], "fault": "429", "retry_after": 2},
+      {"service": "crm", "match": "GET /services/data", "nth": [2], "fault": "503"}]},
+    {"name": "slow and lossy", "rules": [
+      {"service": "helpdesk", "match": "GET /api/v2/users", "nth": [3], "fault": "slow"},
+      {"service": "crm", "match": "PATCH /services/data/v62.0/sobjects/Case", "nth": [1, 4], "fault": "lost_response"},
+      {"service": "crm", "match": "PATCH /services/data/v62.0/sobjects/Case", "nth": [6], "fault": "503"}]},
+    {"name": "token expires mid-run", "rules": [
+      {"service": "crm", "match": "PATCH /services/data", "nth": [5, 11], "fault": "expire_token"}]}
+  ]
+}

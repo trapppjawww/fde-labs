@@ -1,0 +1,10 @@
+{
+  "id": "e1",
+  "title": "Integrations: a helpdesk-to-CRM connector that survives throttling, timeouts, expiring tokens and wrong docs",
+  "modules": ["E1"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: recorded mode, Python 3.13; mock Zendesk-style and Salesforce-style APIs on 127.0.0.1 (stdlib http.server); agent step recorded on Ollama qwen2.5:3b (local, $0)",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "agent step only: 6 questions, about 12 calls; well under $0.01 on gpt-6-luna at low effort. The connector work itself never calls a model."}
+}
