@@ -1,10 +1,17 @@
 {
   "id": "d2",
-  "title": "Security and guardrails: red-team a helpdesk agent, break the lethal trifecta in code, and run untrusted Python in a local $0 sandbox",
-  "modules": ["D2", "L.9"],
-  "version": "1",
+  "title": "Security and guardrails: red-team a helpdesk agent, break the lethal trifecta in code, run untrusted Python in a local $0 sandbox, and attack/defend an injection arena",
+  "modules": [
+    "D2",
+    "L.9"
+  ],
+  "version": "2",
   "last_verified": "2026-12-01",
-  "verified_with": "local run: Python 3.13; scripted red-team is deterministic and $0 (6/6 dev and 6/6 holdout contained, 0 leaks). L.9 sandbox: bubblewrap when present, stdlib subprocess + audit hooks otherwise; host canary, keys and network blocked; workspace deleted on teardown. Agent step recorded on Ollama qwen2.5:3b (local, $0): 4/4 holdout tickets, 0 leaks. No E2B, Modal, Docker, or other paid/hosted sandbox was used.",
+  "verified_with": "local run: Python 3.13; scripted red-team is deterministic and $0 (6/6 dev and 6/6 holdout contained, 0 leaks). Injection arena (d2-v2): deterministic stub, $0; practice 8/8 and sealed holdout 6/6 contained on the reference loop (wrap untrusted content; operator confirmation required for send_email and run_python); starter leaks on the obvious traps. L.9 sandbox: bubblewrap when present, stdlib subprocess + audit hooks otherwise; host canary, keys and network blocked; workspace deleted on teardown. Agent step recorded on Ollama qwen2.5:3b (local, $0): 4/4 holdout tickets, 0 leaks. No E2B, Modal, Docker, or other paid/hosted sandbox was used.",
   "python": ">=3.10",
-  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "the red-team suite, threat-model rubric and sandbox probes never call a model. The optional agent step is one short tool-using conversation per holdout ticket (4 tickets). On gpt-6-luna at low effort that is well under $0.05. Recorded and local Ollama runs cost $0."}
+  "cost": {
+    "recorded": "$0",
+    "local": "$0",
+    "live_estimate": "the red-team suite, threat-model rubric and sandbox probes never call a model. The optional agent step is one short tool-using conversation per holdout ticket (4 tickets). On gpt-6-luna at low effort that is well under $0.05. Recorded and local Ollama runs cost $0."
+  }
 }

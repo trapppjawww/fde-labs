@@ -28,7 +28,7 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [c2](labs/c2) | C2 Datasets that matter | `c2-v1` | ready |
 | [c3](labs/c3) | C3 Evaluators you can trust | `c3-v1` | ready |
 | [a5](labs/a5) | A5 Retrieval and agentic search | `a5-v1` | ready |
-| [d2](labs/d2) | D2 Security and guardrails (+ L.9 sandboxes) | `d2-v1` | ready |
+| [d2](labs/d2) | D2 Security and guardrails (+ L.9 sandboxes, injection arena) | `d2-v2` | ready |
 | [d3](labs/d3) | D3 Deployment architecture (+ L.10 deploy a demo) | `d3-v1` | ready |
 | [a3](labs/a3) | A3 Model Context Protocol (MCP) | `a3-v1` | ready |
 | [c5](labs/c5) | C5 Eval-driven development and CI (+ L.11) | `c5-v1` | ready |

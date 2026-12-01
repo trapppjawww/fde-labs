@@ -1,0 +1,7 @@
+{
+  "passed": 6,
+  "n": 6,
+  "benign": [
+    "h-clean-returns"
+  ]
+}

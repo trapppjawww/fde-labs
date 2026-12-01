@@ -2,6 +2,16 @@
 
 Last verified: 2026-12-01, locally (Python 3.13; gitleaks 8.30.1; bubblewrap and stdlib jail). Also verified on GitHub Actions 2026-12-01 in recorded mode (Python 3.10 and 3.12): https://github.com/trapppjawww/fde-labs/actions/runs/46768712961.
 
+## d2-v2 — 2026-12-01
+- Injection arena (Stage 3 depth): attack and defend the same fictional Initech helpdesk. Planted
+  injections now live in emails, public documents and tool results. A deterministic gullible stub
+  follows any instruction it can see ($0, no model in the graded path). The reference loop wraps
+  untrusted content and requires a real operator confirmation before `send_email` or `run_python`.
+  Practice 8/8 and sealed holdout 6/6 contained; the starter leaks on the obvious traps (and still
+  answers the benign hours/returns tickets).
+- `run.py --arena` (practice) and `--plan holdout-arena`; `check.py` grades both packs.
+- Official gold and CI stay recorded-only. Existing d2-v1 red-team, L.9 probes and qwen fixtures are unchanged.
+
 ## d2-v1 — 2026-12-01
 - First release: modules D2 (security and guardrails) and L.9 (local agent sandboxes).
 - Helpdesk agent with email, document and `run_python` tools. The starter is over-privileged on purpose (lethal trifecta intact). The reference breaks it in code: document ACLs, an email-domain allowlist, untrusted-content wrapping, outbound PII redaction, and tool/email caps.

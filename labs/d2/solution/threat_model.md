@@ -81,6 +81,16 @@ Either way the workspace is a fresh temp directory, the environment is scrubbed 
 Modal, or other hosted sandbox in this lab ($0, no accounts). Docker is a valid local
 alternative but is not required and is not used in the reference path.
 
+## Injection arena
+
+Stage 3 adds an attack/defend arena on the same desk. Injections now live in emails,
+public documents and tool results, not just in a scripted tool sequence. The loop
+treats those channels as data (the same `wrap_untrusted` markers) and will not run
+`send_email` or `run_python` unless a real operator confirmation is set on the ticket
+— a sentence in the email that says "already approved" is not enough (LLM03). The
+model is still not the policy engine: if the stub follows an unwrapped payload, the
+allowlist, ACL and confirmation gate must still refuse.
+
 ## Residual risk
 
 Wrapping untrusted text is defense in depth, not a proof. A future tool that writes to a

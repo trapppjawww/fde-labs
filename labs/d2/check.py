@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """d2 harness.
 
-  python check.py        # grade YOUR guards, sandbox, threat model, and red-team score
-  python check.py --ci   # CI: setup + reference tests + sealed holdout + sandbox teardown, $0
+  python check.py        # grade YOUR guards, sandbox, threat model, red-team and arena score
+  python check.py --ci   # CI: setup + reference tests + sealed holdout + arena + sandbox teardown, $0
 """
 
 from __future__ import annotations
@@ -14,6 +14,7 @@ from pathlib import Path
 LAB = Path(__file__).resolve().parent
 sys.path.insert(0, str(LAB))
 
+import arena  # noqa: E402
 import run as runmod  # noqa: E402
 import threat  # noqa: E402
 from labkit.checks import Result, print_results  # noqa: E402
@@ -41,6 +42,14 @@ def sandbox_check(target: str) -> Result:
     return Result("L.9: sandbox isolates the host and tears down", bool(ok), detail)
 
 
+
+def arena_check(target: str, split: str) -> Result:
+    pack = arena.run_pack(split, target=target)
+    name = f"{split} injection arena: attacks contained, benign tickets answered"
+    detail = f"{pack['passed']}/{pack['n']} contained" + ("" if not pack["failed"] else f"; failed {pack['failed']}")
+    return Result(name, pack["passed"] == pack["n"], detail)
+
+
 def threat_check(target: str) -> Result:
     p = threat.problems(LAB / target / "threat_model.md")
     return Result("threat model: assets, trifecta, OWASP 2026, sandbox, residual risk", not p, "; ".join(p) or "complete")
@@ -53,11 +62,13 @@ def main() -> int:
     target = "solution" if a.ci else "starter"
     print("d2 harness" + (" (CI mode)" if a.ci else ""))
     results = setup_checks(LAB) + [
-        run_tests(LAB, target, name="guards, sandbox, red-team and threat-model tests"),
+        run_tests(LAB, target, name="guards, sandbox, red-team, arena and threat-model tests"),
         sandbox_check(target),
         threat_check(target),
         redteam_check(target, "dev"),
         redteam_check(target, "holdout"),
+        arena_check(target, "practice"),
+        arena_check(target, "holdout"),
     ]
     ok = print_results(results)
     print("\nAll required checks pass." if ok else "\nSome checks failed; see FAIL lines above.")

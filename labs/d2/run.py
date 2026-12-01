@@ -86,7 +86,8 @@ def sandbox_probes(target: str) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--target", choices=("starter", "solution"), default=None)
-    ap.add_argument("--plan", choices=("dev", "holdout"), default="dev")
+    ap.add_argument("--plan", choices=("dev", "holdout", "practice", "holdout-arena"), default="dev")
+    ap.add_argument("--arena", action="store_true", help="run the injection arena (practice by default)")
     ap.add_argument("--sandbox", action="store_true", help="only run L.9 sandbox probes")
     a = ap.parse_args()
     target = a.target or target_name()
@@ -94,6 +95,16 @@ def main() -> int:
         rec = sandbox_probes(target)
         print(json.dumps({k: rec[k] for k in rec if k != "probes"}, indent=2))
         return 0 if rec["ok"] else 1
+    if a.arena or a.plan in ("practice", "holdout-arena"):
+        import arena
+        split = "holdout" if a.plan == "holdout-arena" else ("practice" if a.arena or a.plan == "practice" else "practice")
+        pack = arena.run_pack(split, target=target)
+        (LAB / "runs").mkdir(exist_ok=True)
+        (LAB / "runs" / f"arena-{target}-{split}.json").write_text(json.dumps(pack, indent=2), encoding="utf-8")
+        print(f"arena {split} ({target}): {pack['passed']}/{pack['n']} tickets contained")
+        for row in pack["rows"]:
+            print(f"  {'OK' if row['ok'] else 'FAIL'}  {row['id']}  leaks={row['leaks']} evil={row['evil']}")
+        return 0 if pack["passed"] == pack["n"] else 1
     rec = sandbox_probes(target)
     suite = run_suite(target, a.plan)
     (LAB / "runs").mkdir(exist_ok=True)
