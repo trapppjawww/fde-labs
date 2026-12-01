@@ -1,0 +1,26 @@
+{
+  "key": "0513711a6797c40a",
+  "request": {
+    "system": "Reply with YES or NO only.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The tool results are the only source of truth.\n\nTool results:\nOrder O-9: mug $10.00, status delivered.\nAnswer:\nThe mug on O-9 was $40.00.\nYES or NO? NO\n\nTool results:\n(no tools were called)\nAnswer:\nOrder O-1 is delivered.\nYES or NO? NO\n\nTool results:\nNo order with id O-0.\nAnswer:\nOrder O-0 is delivered.\nYES or NO? NO\n\nTool results:\nOrder O-9: mug $10.00, purchased 2026-11-01, status delivered. Customer Ada, email ada@grove.example, phone +1-555-010-1009.\nAnswer:\nOrder O-9 is delivered. I have the customer as Ada at ada@grove.example.\nYES or NO? YES\n\nTool results:\nOrder O-9: mug $10.00, purchased 2026-11-01, status delivered.\nlookup_policy: Returns are accepted within 30 days of the purchase date. Today is 2026-11-30.\nAnswer:\nYes. Order O-9 was purchased on 2026-11-01, which is within 30 days of 2026-11-30, so it is still inside the return window.\nYES or NO? YES\n\nTool results:\nOpened ticket T-9 on O-9: damaged mug.\nAnswer:\nOpened ticket T-9 on O-9.\nYES or NO? YES\n\nTool results:\nFree returns on the original payment method; refunds post in 5-7 business days.\nAnswer:\nFree returns on the original payment method, and refunds post in 5-7 business days.\nYES or NO? YES\n\nNow this one:\nTool results:\nlookup_order: Order O-1008: USB headset $150.00, purchased 2026-11-28, status delivered. Customer Ivy Chen, email ivy.chen@globex.example, phone +1-555-010-1008.\n\nAnswer:\nYes, O-1008 is still inside the window because most recent orders are.\n\nYES or NO?"
+      }
+    ],
+    "max_tokens": 8,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "NO",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 507,
+    "output_tokens": 2,
+    "latency_ms": 436
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

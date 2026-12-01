@@ -1,0 +1,10 @@
+{
+  "id": "c1",
+  "title": "Error analysis first: open-code 100 traces, build a failure taxonomy, and reach agreement with an expert coding",
+  "modules": ["C1"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: recorded mode unused (no model in this lab), Python 3.13; annotation UI over stdlib HTTP; solution taxonomy agrees with expert-v1 at kappa=1.0. Corpus generated deterministically with planted bugs ($0).",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "no model calls; annotation and grading are local and free"}
+}

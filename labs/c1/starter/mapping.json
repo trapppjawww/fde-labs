@@ -1,0 +1,3 @@
+{
+  "_comment": "Only needed if your category ids differ from the expert ids in data/expert_taxonomy.json. Example: \"made_up_amount\": \"hallucinated_fact\"."
+}

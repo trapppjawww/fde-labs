@@ -1,0 +1,10 @@
+{
+  "id": "c3",
+  "title": "Evaluators you can trust: code checks first, then one binary LLM judge, aligned on dev and reported on held-out test",
+  "modules": ["C3"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: Python 3.13; five code evaluators match the human labels on 200/200 cases; faithful judge recorded on Ollama qwen2.5:3b (local, $0). Held-out test (n=79): fail-class recall 1.0, precision 0.727, accuracy 0.886, kappa 0.756. Hosted-model scores were not collected.",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "code checks are free; the judge is one short YES/NO call per case (200 cases). On gpt-6-luna at low effort that is well under $0.02. Recorded and local Ollama runs cost $0."}
+}

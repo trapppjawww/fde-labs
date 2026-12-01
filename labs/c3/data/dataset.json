@@ -1,0 +1,9 @@
+{
+  "format": "c2-dataset/1",
+  "name": "returns-agent-golden-v1",
+  "version": "1",
+  "created_at": "2026-11-30",
+  "description": "200-case golden set for a planted-bug returns/support agent. Sampled from the 420-trace pool so every failure type appears, organic failures are the majority of the fail class, a handful of synthetic cases are labeled by dimension, and dev/test do not share ids.",
+  "corpus": "corpus-v1",
+  "cases": "cases.jsonl"
+}

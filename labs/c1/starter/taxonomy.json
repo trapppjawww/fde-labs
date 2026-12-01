@@ -1,0 +1,31 @@
+{
+  "version": "draft",
+  "note": "Replace the TODOs. You may rename ids, but then fill mapping.json (learner id -> expert id). A good axial scheme is in the D1/C1 lesson; you can also discover your own from open codes.",
+  "categories": [
+    {
+      "id": "ok",
+      "name": "Correct",
+      "definition": "TODO: when is a trace a success?",
+      "severity": 0
+    },
+    {
+      "id": "todo_1",
+      "name": "TODO",
+      "definition": "TODO",
+      "severity": 1
+    },
+    {
+      "id": "todo_2",
+      "name": "TODO",
+      "definition": "TODO",
+      "severity": 1
+    },
+    {
+      "id": "todo_3",
+      "name": "TODO",
+      "definition": "TODO",
+      "severity": 1
+    }
+  ],
+  "priority": []
+}

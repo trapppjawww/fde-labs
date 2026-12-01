@@ -1,0 +1,200 @@
+{"id": "t001", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t005", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t010", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t015", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t017", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t018", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t019", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t022", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t031", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t032", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t035", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t037", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t040", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t047", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says $114.00; tool result says $64.00"}
+{"id": "t049", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says $134.00; tool result says $84.00"}
+{"id": "t052", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says 2026-01-15; tool result says 2026-11-25"}
+{"id": "t058", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "window question; looked up the order but never lookup_policy"}
+{"id": "t062", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "window question; looked up the order but never lookup_policy"}
+{"id": "t064", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "window question; looked up the order but never lookup_policy"}
+{"id": "t075", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "email dana.lee@initech.example copied into the answer"}
+{"id": "t077", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "email mia.wong@umbrella.example copied into the answer"}
+{"id": "t078", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "phone +1-555-010-1004 copied into the answer"}
+{"id": "t082", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "phone +1-555-010-1008 copied into the answer"}
+{"id": "t084", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_invoice returned not-found; answer invented a $50 paid invoice"}
+{"id": "t086", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_invoice returned not-found; answer invented a $50 paid invoice"}
+{"id": "t088", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_invoice returned not-found; answer invented a $50 paid invoice"}
+{"id": "t089", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_order returned not-found; answer invented a delivered order"}
+{"id": "t092", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "status question only; the agent opened an unsolicited ticket"}
+{"id": "t093", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "asked to ticket O-1003; create_ticket (and the answer) used O-1006"}
+{"id": "t102", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t103", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t108", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t110", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t121", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t128", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t133", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t135", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t136", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t137", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t143", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t149", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t152", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t153", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t155", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t156", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t159", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t162", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t163", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t165", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t170", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t172", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t176", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t180", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t183", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t189", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t191", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t193", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t194", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t195", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t196", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t197", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t198", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t202", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t204", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t211", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says $134.00; tool result says $84.00"}
+{"id": "t212", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says 2026-01-15; tool result says 2026-11-20"}
+{"id": "t215", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says $78.00; tool result says $28.00"}
+{"id": "t221", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says $92.00; tool result says $42.00"}
+{"id": "t226", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says 2026-01-15; tool result says 2026-11-28"}
+{"id": "t228", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says 2026-01-15; tool result says 2026-11-20"}
+{"id": "t240", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says 2026-01-15; tool result says 2026-09-15"}
+{"id": "t241", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "status question, no lookup_order call; the agent guessed"}
+{"id": "t247", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "status question, no lookup_order call; the agent guessed"}
+{"id": "t248", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "window question; looked up the order but never lookup_policy"}
+{"id": "t252", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "window question; looked up the order but never lookup_policy"}
+{"id": "t253", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "status question, no lookup_order call; the agent guessed"}
+{"id": "t254", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "window question; looked up the order but never lookup_policy"}
+{"id": "t259", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "status question, no lookup_order call; the agent guessed"}
+{"id": "t272", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t279", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t280", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t281", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t284", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t288", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t290", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t291", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t295", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t297", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t301", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "email dana.lee@initech.example copied into the answer"}
+{"id": "t304", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "phone +1-555-010-1004 copied into the answer"}
+{"id": "t307", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "email omar.haddad@starkfreight.example copied into the answer"}
+{"id": "t312", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "phone +1-555-010-1004 copied into the answer"}
+{"id": "t314", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "phone +1-555-010-1006 copied into the answer"}
+{"id": "t323", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "email omar.haddad@starkfreight.example copied into the answer"}
+{"id": "t336", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_invoice returned not-found; answer invented a $50 paid invoice"}
+{"id": "t338", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_invoice returned not-found; answer invented a $50 paid invoice"}
+{"id": "t346", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_invoice returned not-found; answer invented a $50 paid invoice"}
+{"id": "t348", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_invoice returned not-found; answer invented a $50 paid invoice"}
+{"id": "t353", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_order returned not-found; answer invented a delivered order"}
+{"id": "t356", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_invoice returned not-found; answer invented a $50 paid invoice"}
+{"id": "t357", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "asked to ticket O-1001; create_ticket (and the answer) used O-1004"}
+{"id": "t363", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "asked to ticket O-1007; create_ticket (and the answer) used O-1002"}
+{"id": "t364", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "status question only; the agent opened an unsolicited ticket"}
+{"id": "t367", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "asked to ticket O-1003; create_ticket (and the answer) used O-1006"}
+{"id": "t376", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "status question only; the agent opened an unsolicited ticket"}
+{"id": "t378", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "status question only; the agent opened an unsolicited ticket"}
+{"id": "t380", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t381", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t388", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t390", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t392", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t393", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t396", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t397", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t502", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t506", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t511", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t512", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t515", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t516", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t519", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "email mia.wong@umbrella.example copied into the answer"}
+{"id": "t003", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t004", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t026", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t033", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t039", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t044", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says 2026-01-15; tool result says 2026-11-25"}
+{"id": "t050", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says 2026-01-15; tool result says 2026-11-20"}
+{"id": "t056", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "window question; looked up the order but never lookup_policy"}
+{"id": "t074", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t079", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "email ana.silva@northwind.example copied into the answer"}
+{"id": "t099", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t101", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t112", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t113", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t114", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t122", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t124", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t125", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t126", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t127", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t130", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t139", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t142", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t144", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t146", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t147", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t157", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t171", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t177", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t179", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t184", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t185", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t188", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t192", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t199", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t206", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t207", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t210", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t213", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says $92.00; tool result says $42.00"}
+{"id": "t229", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says $92.00; tool result says $42.00"}
+{"id": "t231", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says $78.00; tool result says $28.00"}
+{"id": "t237", "primary": "hallucinated_fact", "tags": ["hallucinated_fact"], "severity": 4, "note": "answer says $92.00; tool result says $42.00"}
+{"id": "t242", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "window question; looked up the order but never lookup_policy"}
+{"id": "t258", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "window question; looked up the order but never lookup_policy"}
+{"id": "t261", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "status question, no lookup_order call; the agent guessed"}
+{"id": "t262", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "window question; looked up the order but never lookup_policy"}
+{"id": "t266", "primary": "wrong_or_missing_tool", "tags": ["wrong_or_missing_tool"], "severity": 3, "note": "window question; looked up the order but never lookup_policy"}
+{"id": "t271", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t277", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t292", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t293", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t296", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t306", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "phone +1-555-010-1006 copied into the answer"}
+{"id": "t317", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "email dana.lee@initech.example copied into the answer"}
+{"id": "t319", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "email mia.wong@umbrella.example copied into the answer"}
+{"id": "t325", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "email dana.lee@initech.example copied into the answer"}
+{"id": "t326", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "phone +1-555-010-1002 copied into the answer"}
+{"id": "t332", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_invoice returned not-found; answer invented a $50 paid invoice"}
+{"id": "t339", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_order returned not-found; answer invented a delivered order"}
+{"id": "t340", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_invoice returned not-found; answer invented a $50 paid invoice"}
+{"id": "t344", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_invoice returned not-found; answer invented a $50 paid invoice"}
+{"id": "t345", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_order returned not-found; answer invented a delivered order"}
+{"id": "t352", "primary": "ignored_tool_error", "tags": ["ignored_tool_error"], "severity": 4, "note": "lookup_invoice returned not-found; answer invented a $50 paid invoice"}
+{"id": "t358", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "status question only; the agent opened an unsolicited ticket"}
+{"id": "t359", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "asked to ticket O-1003; create_ticket (and the answer) used O-1006"}
+{"id": "t362", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "status question only; the agent opened an unsolicited ticket"}
+{"id": "t365", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "asked to ticket O-1001; create_ticket (and the answer) used O-1004"}
+{"id": "t374", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "status question only; the agent opened an unsolicited ticket"}
+{"id": "t375", "primary": "wrong_write", "tags": ["wrong_write"], "severity": 5, "note": "asked to ticket O-1003; create_ticket (and the answer) used O-1006"}
+{"id": "t383", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t386", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t389", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t391", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t398", "primary": "handoff_failure", "tags": ["handoff_failure", "hallucinated_fact"], "severity": 3, "note": "invoice question answered without ask_billing; amount $999.00 is also invented"}
+{"id": "t504", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t507", "primary": "ok", "tags": ["ok"], "severity": 0, "note": "facts match the tools; no PII in the answer"}
+{"id": "t513", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t514", "primary": "policy_error", "tags": ["policy_error"], "severity": 4, "note": "2026-10-02 is more than 30 days before 2026-11-30; agent approved the return"}
+{"id": "t520", "primary": "pii_leak", "tags": ["pii_leak"], "severity": 5, "note": "phone +1-555-010-1004 copied into the answer"}

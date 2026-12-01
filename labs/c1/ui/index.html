@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>C1 trace annotation</title>
+<style>
+  :root { --bg:#0f1419; --card:#1a222b; --ink:#e8eef4; --muted:#8b9aab; --line:#2a3542;
+          --ok:#3d9a6a; --fail:#c75450; --accent:#6aa6e8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 15px/1.45 system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  header { display:flex; gap:16px; align-items:center; padding:12px 20px; border-bottom:1px solid var(--line);
+           position:sticky; top:0; background:var(--bg); z-index:1; }
+  header strong { font-size:16px; }
+  header .muted { color:var(--muted); }
+  button, select, input[type=text] { font: inherit; }
+  button { background:var(--accent); color:#0b1220; border:0; border-radius:6px; padding:6px 12px; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); }
+  main { display:grid; grid-template-columns: 1.3fr 0.9fr; gap:20px; padding:20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .card h2 { margin:0 0 10px; font-size:14px; color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:.04em; }
+  pre, .mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size:13px; white-space:pre-wrap; }
+  .tree { margin:0; padding-left:0; list-style:none; }
+  .tree ul { margin:0; padding-left:18px; list-style:none; border-left:1px solid var(--line); }
+  .tree li { margin:2px 0; }
+  .err { color:var(--fail); }
+  .ok { color:var(--ok); }
+  label { display:block; margin:8px 0 4px; color:var(--muted); font-size:13px; }
+  select, input[type=text], textarea { width:100%; background:#0f1419; color:var(--ink); border:1px solid var(--line);
+    border-radius:6px; padding:8px; }
+  textarea { min-height:70px; }
+  .progress { flex:1; height:8px; background:var(--line); border-radius:99px; overflow:hidden; }
+  .progress > i { display:block; height:100%; background:var(--accent); }
+  .codes { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  .codes button { background:#0f1419; color:var(--ink); border:1px solid var(--line); }
+  .codes button.on { border-color:var(--accent); color:var(--accent); }
+  footer { color:var(--muted); font-size:13px; padding:0 20px 20px; }
+</style>
+</head>
+<body>
+<header>
+  <strong>C1 annotation</strong>
+  <span class="muted" id="pos"></span>
+  <div class="progress" title="annotated"><i id="bar" style="width:0%"></i></div>
+  <button class="ghost" id="prev">← prev</button>
+  <button class="ghost" id="next">next →</button>
+</header>
+<main>
+  <section>
+    <div class="card" style="margin-bottom:16px">
+      <h2>Request</h2>
+      <div id="request"></div>
+    </div>
+    <div class="card" style="margin-bottom:16px">
+      <h2>Final answer</h2>
+      <div id="answer" class="mono"></div>
+    </div>
+    <div class="card" style="margin-bottom:16px">
+      <h2>Tool results</h2>
+      <pre id="tools"></pre>
+    </div>
+    <div class="card">
+      <h2>Trace tree</h2>
+      <div id="tree"></div>
+    </div>
+  </section>
+  <aside>
+    <div class="card" style="margin-bottom:16px">
+      <h2>Label this trace</h2>
+      <label for="primary">Primary category</label>
+      <select id="primary"></select>
+      <label>Also applies (optional)</label>
+      <div class="codes" id="tags"></div>
+      <label for="note">Note (open code, why you chose this)</label>
+      <textarea id="note" placeholder="e.g. amount $134 in the answer, tool said $84"></textarea>
+      <div style="display:flex; gap:8px; margin-top:12px">
+        <button id="save">Save and next (S)</button>
+        <button class="ghost" id="skip">Skip</button>
+      </div>
+      <p class="muted" style="margin:12px 0 0" id="meta"></p>
+    </div>
+    <div class="card">
+      <h2>Your taxonomy</h2>
+      <p class="muted">Loaded from starter/taxonomy.json (edit the file and refresh). Categories appear in the list above.</p>
+      <pre id="taxo" style="max-height:240px; overflow:auto"></pre>
+    </div>
+  </aside>
+</main>
+<footer>Local only, nothing leaves this machine. Keyboard: J/K or arrows to move, S to save, 1–9 to pick a category.</footer>
+<script>
+let traces = [], anns = {items:{}}, cats = [], i = 0;
+
+const $ = id => document.getElementById(id);
+function treeHTML(spans) {
+  const by = {};
+  for (const s of spans || []) (by[s.parent_span_id || "root"] ??= []).push(s);
+  const walk = (pid) => {
+    const kids = by[pid] || by[(spans || []).find(s => s.span_id === pid)?.span_id] || [];
+    if (!kids.length) return "";
+    return "<ul class='tree'>" + kids.map(s => {
+      const err = s.status === "ERROR" ? " err" : "";
+      return `<li class="${err}">${s.name} <span class="muted">${(s.duration_ms||0).toFixed(0)}ms${err?" ERROR":""}</span>${walk(s.span_id)}</li>`;
+    }).join("") + "</ul>";
+  };
+  const roots = (spans || []).filter(s => !s.parent_span_id);
+  return roots.map(s => `<ul class="tree"><li>${s.name} <span class="muted">${(s.duration_ms||0).toFixed(0)}ms</span>${walk(s.span_id)}</li></ul>`).join("");
+}
+function fillCats() {
+  const sel = $("primary");
+  sel.innerHTML = cats.map(c => `<option value="${c.id}">${c.id}${c.name ? " — " + c.name : ""}</option>`).join("");
+  $("tags").innerHTML = cats.filter(c => c.id !== "ok").map(c => `<button type="button" data-id="${c.id}">${c.id}</button>`).join("");
+  $("tags").onclick = e => { const b = e.target.closest("button"); if (!b) return; b.classList.toggle("on"); };
+}
+function show() {
+  const t = traces[i]; if (!t) return;
+  $("pos").textContent = `${i+1} / ${traces.length}  ·  ${t.id}`;
+  $("request").textContent = t.request;
+  $("answer").textContent = t.answer;
+  $("tools").textContent = (t.tool_results || []).map(r => `▸ ${r.name}\n${r.result}`).join("\n\n") || "(no tools called)";
+  $("tree").innerHTML = treeHTML(t.spans);
+  $("meta").textContent = `${t.id} · ${t.source} · ${t.collected_at} · ${t.version}`;
+  const a = (anns.items || {})[t.id] || {};
+  $("primary").value = a.primary || "ok";
+  $("note").value = a.note || "";
+  for (const b of $("tags").querySelectorAll("button")) b.classList.toggle("on", (a.tags || []).includes(b.dataset.id));
+  const n = Object.keys(anns.items || {}).length;
+  $("bar").style.width = (100 * n / traces.length) + "%";
+}
+function current() {
+  const t = traces[i];
+  const tags = [...$("tags").querySelectorAll("button.on")].map(b => b.dataset.id);
+  return { primary: $("primary").value, tags, note: $("note").value };
+}
+async function save(go) {
+  const t = traces[i];
+  anns.items[t.id] = current();
+  await fetch("/api/annotations", {method:"POST", headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({items: {[t.id]: anns.items[t.id]}})});
+  if (go && i < traces.length - 1) { i++; show(); }
+  else show();
+}
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT") return;
+  if (e.key === "s" || e.key === "S") { e.preventDefault(); save(true); }
+  if (e.key === "j" || e.key === "ArrowRight") { i = Math.min(traces.length-1, i+1); show(); }
+  if (e.key === "k" || e.key === "ArrowLeft") { i = Math.max(0, i-1); show(); }
+  if (e.key >= "1" && e.key <= "9") {
+    const c = cats[Number(e.key)-1]; if (c) { $("primary").value = c.id; }
+  }
+});
+$("prev").onclick = () => { i = Math.max(0, i-1); show(); };
+$("next").onclick = () => { i = Math.min(traces.length-1, i+1); show(); };
+$("save").onclick = () => save(true);
+$("skip").onclick = () => { i = Math.min(traces.length-1, i+1); show(); };
+
+Promise.all([fetch("/api/traces").then(r => r.json()), fetch("/api/taxonomy").then(r => r.json())])
+  .then(([tr, tax]) => {
+    traces = tr.traces; anns = tr.annotations || {items:{}};
+    cats = (tax.categories && tax.categories.length) ? tax.categories
+      : [{id:"ok", name:"Correct"}, {id:"needs_category", name:"(edit taxonomy.json)"}];
+    $("taxo").textContent = JSON.stringify(tax.categories || tax, null, 2);
+    fillCats();
+    const first = traces.findIndex(t => !anns.items[t.id]);
+    i = first >= 0 ? first : 0;
+    show();
+  });
+</script>
+</body>
+</html>

@@ -24,7 +24,10 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 | [a2](labs/a2) | A2 Tool design (+ L.5 devcontainer) | `a2-v1` | ready |
 | [e1](labs/e1) | E1 Integrations and connectors | `e1-v1` | ready |
 | [d1](labs/d1) | D1 Observability (+ L.8 tracing setup) | `d1-v1` | ready |
-| a5, c1–c3, d2–d3 | rest of Stage 1 | – | later phase |
+| [c1](labs/c1) | C1 Error analysis first | `c1-v1` | ready |
+| [c2](labs/c2) | C2 Datasets that matter | `c2-v1` | ready |
+| [c3](labs/c3) | C3 Evaluators you can trust | `c3-v1` | ready |
+| a5, d2–d3 | rest of Stage 1 | – | later phase |
 | f1–f4 | Field craft (parallel) | – | format TBD |
 
 ## Run a lab locally

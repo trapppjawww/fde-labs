@@ -1,0 +1,10 @@
+{
+  "id": "c2",
+  "title": "Datasets that matter: build a 200-case golden set with organic failures, a dev/test split, and clear provenance",
+  "modules": ["C2"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: no model calls, Python 3.13; reference golden set of 200 cases (108 organic failures, 12 synthetic, 121/79 dev/test) passes the review rubric. Pool generated deterministically ($0).",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "no model calls; selection and grading are local and free"}
+}

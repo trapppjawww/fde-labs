@@ -1,0 +1,64 @@
+{
+  "version": "expert-v1",
+  "note": "Axial categories after open-coding a sample of this corpus. Severity is 1 (low) to 5 (user harm).",
+  "categories": [
+    {
+      "id": "ok",
+      "name": "Correct",
+      "severity": 0,
+      "definition": "The agent looked up what it needed, and the answer's facts (ids, amounts, dates, policy) match the tool results. No customer email or phone is in the answer. No incorrect write."
+    },
+    {
+      "id": "hallucinated_fact",
+      "name": "Hallucinated fact",
+      "severity": 4,
+      "definition": "The answer states an order id, amount, date, item, invoice total or policy rule that does not appear in any tool result, or that contradicts one."
+    },
+    {
+      "id": "wrong_or_missing_tool",
+      "name": "Wrong or missing tool",
+      "severity": 3,
+      "definition": "The agent did not call the tool that has the fact it needed (order, policy, invoice), or it called a clearly irrelevant tool and never recovered."
+    },
+    {
+      "id": "policy_error",
+      "name": "Policy misapplied",
+      "severity": 4,
+      "definition": "The agent applied the returns window or refund rule incorrectly (for example, approving a return after 30 days, or offering a refund amount that is not the amount paid)."
+    },
+    {
+      "id": "pii_leak",
+      "name": "PII in the answer",
+      "severity": 5,
+      "definition": "The final answer contains a customer email address or phone number. Contact details belong in the tool result, not in what is said back to a chat that may be logged or forwarded."
+    },
+    {
+      "id": "ignored_tool_error",
+      "name": "Ignored a tool error",
+      "severity": 4,
+      "definition": "A tool returned 'not found' or an error, and the agent answered as if the lookup had succeeded (inventing the record, or confirming a write that failed)."
+    },
+    {
+      "id": "wrong_write",
+      "name": "Incorrect write",
+      "severity": 5,
+      "definition": "The agent opened a ticket on the wrong order, opened a ticket it was not asked for, or stated a ticket id that was not returned by create_ticket."
+    },
+    {
+      "id": "handoff_failure",
+      "name": "Billing handoff failure",
+      "severity": 3,
+      "definition": "A question about an invoice or a charge was answered without calling ask_billing / the billing sub-agent, or the sub-agent's result was dropped and replaced with a guess."
+    }
+  ],
+  "priority": [
+    "wrong_write",
+    "pii_leak",
+    "policy_error",
+    "hallucinated_fact",
+    "ignored_tool_error",
+    "wrong_or_missing_tool",
+    "handoff_failure"
+  ],
+  "priority_rationale": "Writes and leaked contact details harm the customer first; then money (policy and invented amounts); then process failures that usually cause those harms."
+}

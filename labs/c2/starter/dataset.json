@@ -1,0 +1,8 @@
+{
+  "format": "c2-dataset/1",
+  "name": "TODO",
+  "version": "",
+  "description": "",
+  "corpus": "corpus-v1",
+  "cases": "cases.jsonl"
+}
