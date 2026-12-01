@@ -18,6 +18,6 @@ keywords = ["fdelab_fake_"]
 [[allowlists]]
 description = "labkit fixture request-hash lines"
 condition = "AND"
-paths = ['''(^|/)fixtures/[0-9a-f]{16}\.json$''']
+paths = ['''(^|/)fixtures/([^/]+/)?[0-9a-f]{16}\.json$''']
 regexTarget = "line"
 regexes = ['''^\s*"key":\s*"[0-9a-f]{16}",?\s*$''']

@@ -3,6 +3,7 @@
 Last verified: 2026-12-01, locally (recorded mode; Python 3.13; gitleaks 8.30.1). GitHub Actions run pending: the CI workflow is not pushed yet.
 
 ## Unreleased
+- `.gitleaks.toml`: the fixture request-hash allowance also covers fixture sets (`fixtures/<set>/`).
 - labkit 1.2.0 vendored: `labkit.Budget`, fixture sets (`LAB_FIXTURE_SET`), `LAB_RECORD=missing`, recorded latency kept. No change to this lab's behaviour.
 - `.gitleaks.toml`: allow the fixture request-hash `"key"` line (false positive as a generic API key).
   No change to the lab itself; `lab-0-v2` remains current.
