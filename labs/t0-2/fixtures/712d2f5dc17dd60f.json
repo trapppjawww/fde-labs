@@ -1,0 +1,26 @@
+{
+  "key": "712d2f5dc17dd60f",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I got billed for a plan I never signed up for. Fix this today or I dispute the charge."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a billing issue. Given the urgency of the situation (the customer wants the issue fixed \"today\" and is prepared to dispute the charge), it is indeed urgent.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 47,
+    "output_tokens": 41,
+    "latency_ms": 2047
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

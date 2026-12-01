@@ -1,0 +1,26 @@
+{
+  "key": "4942f5f8fcc22c5e",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Data sync has been failing all night and our warehouse is shipping wrong orders right now."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as urgent. The issue with data sync affecting the warehouse's ability to ship orders correctly is critical and requires immediate attention to prevent further delays and potential customer dissatisfaction.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 43,
+    "output_tokens": 39,
+    "latency_ms": 2152
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

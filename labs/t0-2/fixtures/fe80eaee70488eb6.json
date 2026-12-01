@@ -1,0 +1,26 @@
+{
+  "key": "fe80eaee70488eb6",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Your PDF reports cut off the last column."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket can be classified as a \"Software/Interface Issue\". \n\nBased on the description, it seems that the PDF reports are not displaying all the columns, which could be due to a formatting or display issue within the software or application used to generate the reports. This issue might affect the usability",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 35,
+    "output_tokens": 60,
+    "latency_ms": 3181
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

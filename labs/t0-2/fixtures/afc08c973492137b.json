@@ -1,0 +1,26 @@
+{
+  "key": "afc08c973492137b",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Is there a way to get a printed copy of the user manual?"
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket can be classified as a \"Software/Documentation\" issue. \n\nBased on the information provided, the urgency of this ticket is not clear. If the user needs a printed copy urgently for a critical task or if the user manual is essential for understanding a complex system, then it could be",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 40,
+    "output_tokens": 60,
+    "latency_ms": 2614
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

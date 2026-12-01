@@ -1,0 +1,26 @@
+{
+  "key": "45aca83871eaa378",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "We're switching to a competitor, how do we stop the auto-renewal?"
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as \"Billing and Subscription Management.\" \n\nBased on the content of the ticket, it does not appear to be urgent. The customer is seeking information on how to manage their subscription, specifically to stop auto-renewal. This is a common issue that can be addressed in",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 43,
+    "output_tokens": 60,
+    "latency_ms": 3155
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

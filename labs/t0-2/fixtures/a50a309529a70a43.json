@@ -1,0 +1,26 @@
+{
+  "key": "a50a309529a70a43",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please downgrade us from Pro to Basic, and don't renew Pro."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a change request. It is not urgent as it pertains to a change in service level rather than an immediate issue that requires immediate attention. However, the request should be handled promptly to avoid any disruption in service.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 40,
+    "output_tokens": 51,
+    "latency_ms": 2630
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "key": "274ab80767706690",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Your API returns 500 errors for every request since 9am. Production is down!"
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as urgent. The issue is affecting production and causing downtime, which can lead to significant business disruptions. The API returning 500 errors since 9am indicates a serious problem that needs immediate attention to resolve.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 46,
+    "output_tokens": 50,
+    "latency_ms": 6678
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

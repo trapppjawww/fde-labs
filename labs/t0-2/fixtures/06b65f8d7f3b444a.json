@@ -1,0 +1,26 @@
+{
+  "key": "06b65f8d7f3b444a",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please update the billing address on our account to 12 King St."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket can be classified as a standard issue rather than an urgent one. The task of updating the billing address on an account is important but not necessarily time-sensitive. However, if the address update is required for a payment processing issue or if it involves a change in delivery details for an ongoing service",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 41,
+    "output_tokens": 60,
+    "latency_ms": 2898
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

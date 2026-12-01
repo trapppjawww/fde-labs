@@ -1,0 +1,18 @@
+{
+  "_note": "Three described workloads. Before computing anything, write your predicted monthly USD for each into predictions.json (python predict.py helps). The harness checks you were within 20%.",
+  "price": {"input_per_mtok": 0.10, "output_per_mtok": 0.50, "cached_input_per_mtok": 0.01},
+  "workloads": {
+    "support-bot": {
+      "description": "A support assistant handles 2,000 conversations a day for 30 days. Each request sends a 1,200-token system prompt plus 300 tokens of conversation, and the reply is about 250 tokens. The system prompt is stable, so it hits the prompt cache (1,200 of 1,500 input tokens cached).",
+      "requests_per_day": 2000, "days": 30, "input_tokens": 1500, "output_tokens": 250, "cached_fraction": 0.8
+    },
+    "doc-summaries": {
+      "description": "A nightly job summarises 400 contracts a day for 30 days. Each contract is about 12,000 tokens in and a 600-token summary out. Every document is different, so nothing is cached.",
+      "requests_per_day": 400, "days": 30, "input_tokens": 12000, "output_tokens": 600, "cached_fraction": 0.0
+    },
+    "agent-loop": {
+      "description": "An internal agent runs 150 tasks a day for 22 working days. Each task makes 12 model calls; the average call sends 6,000 input tokens (half of it a repeated prefix that is cached) and gets 400 tokens back. Treat each call as a request.",
+      "requests_per_day": 1800, "days": 22, "input_tokens": 6000, "output_tokens": 400, "cached_fraction": 0.5
+    }
+  }
+}

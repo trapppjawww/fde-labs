@@ -1,0 +1,10 @@
+{
+  "id": "t0-1",
+  "title": "Tokens, cost and sampling",
+  "modules": ["0.1"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: recorded mode, Python 3.13; recordings made on Ollama qwen2.5:3b (local, $0)",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0", "local": "$0", "live_estimate": "40 tiny calls: well under $0.01 on a small model"}
+}

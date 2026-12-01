@@ -1,0 +1,26 @@
+{
+  "key": "52f813d2d884f73c",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "My card was declined but I can see the charge pending on my bank statement."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a billing issue. Whether it is urgent depends on the specific details, such as the amount of the charge, the frequency of such issues, and the customer's immediate financial situation. If the charge is for a significant amount or if the customer is experiencing repeated issues,",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 42,
+    "output_tokens": 60,
+    "latency_ms": 2814
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

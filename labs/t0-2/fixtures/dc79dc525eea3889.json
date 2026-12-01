@@ -1,0 +1,26 @@
+{
+  "key": "dc79dc525eea3889",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Payments page shows a blank screen and customers can't check out. Losing sales every minute."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as urgent. The issue with the payments page not working and customers being unable to check out is directly impacting sales, which is a critical situation that requires immediate attention to prevent further loss.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 44,
+    "output_tokens": 44,
+    "latency_ms": 2458
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "key": "08f69b15939ef8da",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "How do I enable two-factor authentication?"
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket can be classified as a \"User Assistance\" request. \n\nRegarding urgency, it depends on the specific context. If the user needs to enable two-factor authentication immediately for security reasons (e.g., due to a recent security breach notification), then it would be considered urgent. Otherwise, it",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 34,
+    "output_tokens": 60,
+    "latency_ms": 3056
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

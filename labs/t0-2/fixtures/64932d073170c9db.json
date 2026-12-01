@@ -1,0 +1,26 @@
+{
+  "key": "64932d073170c9db",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are your support hours over the holidays?"
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket can be classified as a general inquiry about support hours. It is not urgent as it does not involve a critical issue that requires immediate attention. However, the timing of the inquiry (during the holidays) might affect the response time, but it is not necessarily urgent.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 35,
+    "output_tokens": 57,
+    "latency_ms": 2843
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

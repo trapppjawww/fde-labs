@@ -1,0 +1,26 @@
+{
+  "key": "0b8170ef94c13c16",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Do you have an office in Toronto? I'd like to visit."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as \"Customer Inquiry\" rather than a technical support issue. It is not urgent as it does not concern any malfunction or failure of a system or product. It is a request for information regarding a physical location.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 40,
+    "output_tokens": 49,
+    "latency_ms": 2657
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

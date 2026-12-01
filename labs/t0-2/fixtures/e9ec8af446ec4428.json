@@ -1,0 +1,26 @@
+{
+  "key": "e9ec8af446ec4428",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The CSV import silently drops rows with accented characters."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "**Classification:** Technical Issue  \n**Urgency:** Medium\n\nThis issue seems to be related to a software or database functionality that improperly handles accented characters in CSV files, leading to data loss. While it's not an immediate threat to system stability, it can cause data integrity issues and affect the",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 37,
+    "output_tokens": 60,
+    "latency_ms": 3334
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

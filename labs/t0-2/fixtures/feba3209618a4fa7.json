@@ -1,0 +1,26 @@
+{
+  "key": "feba3209618a4fa7",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "How do I add a recovery phone number?"
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket can be classified as a general user assistance request. It does not appear to be urgent as it pertains to a standard user operation rather than a system malfunction or data loss situation.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 35,
+    "output_tokens": 40,
+    "latency_ms": 2122
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

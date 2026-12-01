@@ -1,0 +1,26 @@
+{
+  "key": "f905b0ced34726ff",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Love the new dashboard, great job!"
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket can be classified as non-urgent. The message \"Love the new dashboard, great job!\" is a positive feedback and does not require immediate attention or action.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 34,
+    "output_tokens": 36,
+    "latency_ms": 1967
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

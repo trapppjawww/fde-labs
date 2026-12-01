@@ -1,0 +1,26 @@
+{
+  "key": "45d8b2c597458b1f",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The app crashes every time I open the reports tab on Android 14."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a technical issue related to application performance. Given that the app crashes every time the user tries to open the reports tab on Android 14, it is important to address this issue promptly to ensure the user's ability to use the application is not compromised. Therefore,",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 42,
+    "output_tokens": 60,
+    "latency_ms": 3591
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

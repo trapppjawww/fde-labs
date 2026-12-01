@@ -1,0 +1,26 @@
+{
+  "key": "adbc7801930d0265",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Our SSO login fails with 'invalid audience' for all 300 employees since this morning."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a High priority/urgent issue. The SSO login failure affecting 300 employees is critical and could lead to significant disruptions in their work processes. Immediate attention is required to resolve this issue as soon as possible.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 47,
+    "output_tokens": 52,
+    "latency_ms": 2505
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

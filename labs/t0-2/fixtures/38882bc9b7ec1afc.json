@@ -1,0 +1,26 @@
+{
+  "key": "38882bc9b7ec1afc",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "URGENT: our whole team is locked out and we have a customer demo in 30 minutes."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as urgent. It involves critical operational issues (team locked out) that are directly impacting a scheduled event (customer demo), which requires immediate attention to prevent further delays or complications.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 48,
+    "output_tokens": 42,
+    "latency_ms": 3645
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

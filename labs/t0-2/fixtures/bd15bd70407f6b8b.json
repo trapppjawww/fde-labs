@@ -1,0 +1,26 @@
+{
+  "key": "bd15bd70407f6b8b",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please terminate our contract when it ends in June."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a routine request rather than an urgent one. The action of terminating a contract is not an emergency and can be scheduled for when the contract actually ends in June. However, if there are specific reasons or consequences that need to be addressed immediately (such as financial implications or",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 36,
+    "output_tokens": 60,
+    "latency_ms": 3422
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

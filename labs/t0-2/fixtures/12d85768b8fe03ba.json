@@ -1,0 +1,26 @@
+{
+  "key": "12d85768b8fe03ba",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The export button does nothing in Safari."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a functionality issue related to a web browser (specifically Safari). \n\nBased on the description, it does not seem to be an urgent issue. However, if the user is unable to perform their work due to this issue, it could be considered a high priority issue",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 34,
+    "output_tokens": 60,
+    "latency_ms": 2816
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

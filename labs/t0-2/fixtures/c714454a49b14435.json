@@ -1,0 +1,26 @@
+{
+  "key": "c714454a49b14435",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Search results take 40 seconds to load."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a \"Performance Issue\". \n\nBased on the information provided, it seems like the search results are taking an unusually long time to load, which could be impacting user experience. However, without more details such as the specific application or system affected, I cannot determine if this",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 36,
+    "output_tokens": 60,
+    "latency_ms": 2941
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "key": "a81a988374f7692b",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Webhooks stopped firing after we rotated our signing secret."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a configuration issue or a technical problem related to webhooks. It is not necessarily urgent unless the service relies on these webhooks for critical operations, in which case it would be considered urgent. Otherwise, it can be categorized as non-urgent.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 37,
+    "output_tokens": 57,
+    "latency_ms": 2908
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

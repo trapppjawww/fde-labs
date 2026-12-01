@@ -1,0 +1,30 @@
+{"id": "dev-01", "ticket": "I was charged twice for my March invoice. Please refund the duplicate.", "category": "billing", "urgent": false}
+{"id": "dev-02", "ticket": "The app crashes every time I open the reports tab on Android 14.", "category": "technical", "urgent": false}
+{"id": "dev-03", "ticket": "How do I change the email address on my account?", "category": "account", "urgent": false}
+{"id": "dev-04", "ticket": "Please cancel my subscription at the end of this billing period.", "category": "cancellation", "urgent": false}
+{"id": "dev-05", "ticket": "Do you have an office in Toronto? I'd like to visit.", "category": "other", "urgent": false}
+{"id": "dev-06", "ticket": "URGENT: our whole team is locked out and we have a customer demo in 30 minutes.", "category": "account", "urgent": true}
+{"id": "dev-07", "ticket": "Your API returns 500 errors for every request since 9am. Production is down!", "category": "technical", "urgent": true}
+{"id": "dev-08", "ticket": "Can I get an invoice with our VAT number on it?", "category": "billing", "urgent": false}
+{"id": "dev-09", "ticket": "I want to close my account and delete all my data.", "category": "cancellation", "urgent": false}
+{"id": "dev-10", "ticket": "The export button does nothing in Safari.", "category": "technical", "urgent": false}
+{"id": "dev-11", "ticket": "My card was declined but I can see the charge pending on my bank statement.", "category": "billing", "urgent": false}
+{"id": "dev-12", "ticket": "Reset password email never arrives.", "category": "account", "urgent": false}
+{"id": "dev-13", "ticket": "We're switching to a competitor, how do we stop the auto-renewal?", "category": "cancellation", "urgent": false}
+{"id": "dev-14", "ticket": "Love the new dashboard, great job!", "category": "other", "urgent": false}
+{"id": "dev-15", "ticket": "Someone logged into my account from another country. Please lock it now.", "category": "account", "urgent": true}
+{"id": "dev-16", "ticket": "Webhooks stopped firing after we rotated our signing secret.", "category": "technical", "urgent": false}
+{"id": "dev-17", "ticket": "Why did my bill go up from $49 to $79 this month?", "category": "billing", "urgent": false}
+{"id": "dev-18", "ticket": "Please downgrade us from Pro to Basic, and don't renew Pro.", "category": "billing", "urgent": false}
+{"id": "dev-19", "ticket": "Data sync has been failing all night and our warehouse is shipping wrong orders right now.", "category": "technical", "urgent": true}
+{"id": "dev-20", "ticket": "Can you add two more seats to our plan?", "category": "billing", "urgent": false}
+{"id": "dev-21", "ticket": "How do I enable two-factor authentication?", "category": "account", "urgent": false}
+{"id": "dev-22", "ticket": "Do you offer a discount for nonprofits?", "category": "billing", "urgent": false}
+{"id": "dev-23", "ticket": "I need to transfer ownership of the workspace to my colleague before I leave on Friday.", "category": "account", "urgent": false}
+{"id": "dev-24", "ticket": "The mobile app logs me out every few minutes.", "category": "technical", "urgent": false}
+{"id": "dev-25", "ticket": "Cancel immediately. I was charged after I asked to cancel last month and I want that refunded.", "category": "cancellation", "urgent": false}
+{"id": "dev-26", "ticket": "Is there a way to get a printed copy of the user manual?", "category": "other", "urgent": false}
+{"id": "dev-27", "ticket": "Our SSO login fails with 'invalid audience' for all 300 employees since this morning.", "category": "account", "urgent": true}
+{"id": "dev-28", "ticket": "The CSV import silently drops rows with accented characters.", "category": "technical", "urgent": false}
+{"id": "dev-29", "ticket": "Please update the billing address on our account to 12 King St.", "category": "billing", "urgent": false}
+{"id": "dev-30", "ticket": "What are your support hours over the holidays?", "category": "other", "urgent": false}

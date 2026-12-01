@@ -1,0 +1,9 @@
+# t0-1 changelog
+
+Last verified: 2026-12-01, locally (recorded mode; Python 3.13). GitHub Actions run pending (CI workflow not pushed yet).
+
+## t0-1-v1 — 2026-12-01
+- Cost model to build (`starter/costs.py`): token estimate, per-call cost with prompt caching, monthly workload cost.
+- Three described workloads + `predict.py` for the predict-within-20% assessment.
+- `variance.py`: 20 runs at temperature 0.0 and 1.0, distinct-output count, token spread, SVG chart.
+- Recordings are real: Ollama `qwen2.5:3b` on CPU, recorded 2026-12-01 (note: even temperature 0 gave 2 distinct answers in 20).

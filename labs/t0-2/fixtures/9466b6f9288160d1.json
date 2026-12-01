@@ -1,0 +1,26 @@
+{
+  "key": "9466b6f9288160d1",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can I get an invoice with our VAT number on it?"
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket can be classified as a \"Billing and Invoicing\" issue. \n\nRegarding urgency, it depends on the specific context. If the company has a policy that requires VAT numbers to be included on invoices and the customer is facing immediate financial or operational issues due to this requirement, then it",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 38,
+    "output_tokens": 60,
+    "latency_ms": 3224
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

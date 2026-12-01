@@ -1,0 +1,26 @@
+{
+  "key": "92896f894c3f3c6f",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Cancel immediately. I was charged after I asked to cancel last month and I want that refunded."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as Urgent. The customer has reported a billing issue where they were charged after requesting a cancellation last month, and they want the charge refunded. This situation could be problematic if not addressed promptly, as it involves a potential overcharge and the need to correct the billing record",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 45,
+    "output_tokens": 60,
+    "latency_ms": 2889
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

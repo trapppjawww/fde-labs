@@ -1,0 +1,26 @@
+{
+  "key": "01e53bc161195e69",
+  "request": {
+    "system": "You triage customer support tickets for a software company.\nThe user message is one support ticket. Classify it and decide whether it is urgent.\n\nCategories (pick exactly one):\n- billing: charges, refunds, invoices, prices, plan changes, seats, payment methods, billing address\n- technical: bugs, errors, crashes, outages, slowness, integrations, imports/exports\n- account: login, passwords, 2FA, SSO, security of the account, profile and ownership changes\n- cancellation: cancelling, closing, ending, not renewing, or terminating the service or a trial\n- other: anything else (questions about the company, feedback, hiring, hours)\n\nurgent is true only if the ticket describes harm happening now or within hours: production down,\nmany users blocked, a security incident, money being lost, or an explicit hard deadline today.\nOtherwise urgent is false.\n\nOutput contract: reply with ONE line of JSON and nothing else, no code fences, no explanation:\n{\"category\": \"<billing|technical|account|cancellation|other>\", \"urgent\": <true|false>}\n\nExamples:\nTicket: My invoice shows the wrong company name.\n{\"category\": \"billing\", \"urgent\": false}\nTicket: Everyone in our company gets \"access denied\" at login since 8am and we can't work.\n{\"category\": \"account\", \"urgent\": true}",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The export button does nothing in Safari."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "{\"category\": \"technical\", \"urgent\": false}",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 306,
+    "output_tokens": 12,
+    "latency_ms": 641
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

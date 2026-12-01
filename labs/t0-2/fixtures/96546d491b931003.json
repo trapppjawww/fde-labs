@@ -1,0 +1,26 @@
+{
+  "key": "96546d491b931003",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I was charged twice for my March invoice. Please refund the duplicate."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a billing issue. Based on the details provided, it does not appear to be urgent. However, the customer is experiencing a problem with their invoice, which requires prompt attention to resolve the issue.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 40,
+    "output_tokens": 47,
+    "latency_ms": 3089
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

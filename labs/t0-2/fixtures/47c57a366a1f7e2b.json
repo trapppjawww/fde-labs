@@ -1,0 +1,26 @@
+{
+  "key": "47c57a366a1f7e2b",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "How do I change the email address on my account?"
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket can be classified as a \"Account Management\" issue. \n\nWhether it is urgent depends on the context. If the email address change is needed for security reasons (e.g., due to a phishing attempt or unauthorized access), then it would be considered urgent. Otherwise, it is not necessarily",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 37,
+    "output_tokens": 60,
+    "latency_ms": 2986
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "key": "f53fea5046a34065",
+  "request": {
+    "system": "You are a product marketer. Answer with the name only.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Suggest one name for a coffee shop run by robots."
+      }
+    ],
+    "max_tokens": 20,
+    "temperature": 1.0
+  },
+  "responses": [
+    {
+      "text": "RoboCup Café",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 6,
+      "latency_ms": 533
+    },
+    {
+      "text": "RoboCoffeeshop",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 8,
+      "latency_ms": 588
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 414
+    },
+    {
+      "text": "RoboCupino",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 6,
+      "latency_ms": 405
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 311
+    },
+    {
+      "text": "RoboLatte",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 266
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 337
+    },
+    {
+      "text": "RoboBrewer",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 6,
+      "latency_ms": 333
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 323
+    },
+    {
+      "text": "RobotBrew Café",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 466
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 334
+    },
+    {
+      "text": "RoboLatte",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 269
+    },
+    {
+      "text": "RoboCup Café",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 6,
+      "latency_ms": 409
+    },
+    {
+      "text": "RobotCoffeeshop",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 7,
+      "latency_ms": 567
+    },
+    {
+      "text": "RoboLatte",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 330
+    },
+    {
+      "text": "RobotBrew",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 4,
+      "latency_ms": 299
+    },
+    {
+      "text": "RoboCoffeeshop",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 8,
+      "latency_ms": 631
+    },
+    {
+      "text": "Robotpresso",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 3,
+      "latency_ms": 157
+    },
+    {
+      "text": "Robotpresso",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 3,
+      "latency_ms": 251
+    },
+    {
+      "text": "RoboCup Coffee",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 6,
+      "latency_ms": 348
+    }
+  ],
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

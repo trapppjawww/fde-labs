@@ -1,0 +1,180 @@
+{
+  "key": "29fe63f6bdc96d45",
+  "request": {
+    "system": "You are a product marketer. Answer with the name only.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Suggest one name for a coffee shop run by robots."
+      }
+    ],
+    "max_tokens": 20,
+    "temperature": 0.0
+  },
+  "responses": [
+    {
+      "text": "RoboCup Café",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 6,
+      "latency_ms": 550
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 330
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 269
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 349
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 310
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 298
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 364
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 252
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 302
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 295
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 297
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 309
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 281
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 298
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 288
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 342
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 328
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 290
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 239
+    },
+    {
+      "text": "RoboCafe",
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "input_tokens": 37,
+      "output_tokens": 5,
+      "latency_ms": 346
+    }
+  ],
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

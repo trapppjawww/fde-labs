@@ -1,0 +1,26 @@
+{
+  "_note": "USD per 1M tokens, standard (on-demand) tier, read from the providers' live pricing pages on 2026-12-01. Prices change: re-check before relying on them. 'above' = long-context tier applied to the WHOLE request when input exceeds that many tokens. Hidden reasoning ('thinking') tokens are billed as output even though you don't see them; labs default to LAB_REASONING_EFFORT=low. OpenRouter bills the provider's list price per request and charges a 5.5% fee when you buy credits. Local models (ollama, lmstudio) are always $0.",
+  "_updated": "2026-12-01",
+  "_sources": {
+    "openai": "https://developers.openai.com/api/docs/pricing",
+    "anthropic": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "gemini": "https://aistudio.google.com/docs/pricing",
+    "openrouter": "https://openrouter.ai/pricing"
+  },
+  "models": {
+    "recorded-seed": {"input_per_mtok": 0.0, "output_per_mtok": 0.0},
+    "gpt-6-luna": {"input_per_mtok": 0.10, "output_per_mtok": 0.50,
+      "above": {"input_tokens": 272000, "input_per_mtok": 0.20, "output_per_mtok": 0.75}},
+    "gpt-6.1-terra": {"input_per_mtok": 1.00, "output_per_mtok": 5.00,
+      "above": {"input_tokens": 272000, "input_per_mtok": 2.00, "output_per_mtok": 7.50}},
+    "claude-haiku-5-5": {"input_per_mtok": 0.10, "output_per_mtok": 0.50,
+      "above": {"input_tokens": 100000, "input_per_mtok": 0.50, "output_per_mtok": 2.50}},
+    "claude-sonnet-5-5": {"input_per_mtok": 2.00, "output_per_mtok": 10.00},
+    "gemini-4-hydrogen": {"input_per_mtok": 1.50, "output_per_mtok": 7.50},
+    "gemini-3.1-flash-lite": {"input_per_mtok": 0.25, "output_per_mtok": 1.50},
+    "gemini-3.5-flash-lite": {"input_per_mtok": 0.30, "output_per_mtok": 2.50},
+    "anthropic/claude-haiku-5.5": {"input_per_mtok": 0.10, "output_per_mtok": 0.50,
+      "_note": "OpenRouter id. The >100K tier was not shown on OpenRouter's page; assume first-party long-context rates apply."},
+    "anthropic/claude-sonnet-5.5": {"input_per_mtok": 2.00, "output_per_mtok": 10.00, "_note": "OpenRouter id."}
+  }
+}

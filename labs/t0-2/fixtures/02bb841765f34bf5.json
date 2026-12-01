@@ -1,0 +1,26 @@
+{
+  "key": "02bb841765f34bf5",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why did my bill go up from $49 to $79 this month?"
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a billing inquiry. Whether it is considered urgent depends on the customer's perspective. If the customer feels that the increase is unreasonable or unexpected, it could be considered urgent. However, if the customer is generally satisfied with the service and just wants to understand the details,",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 43,
+    "output_tokens": 60,
+    "latency_ms": 2895
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

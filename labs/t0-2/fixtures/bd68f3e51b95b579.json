@@ -1,0 +1,26 @@
+{
+  "key": "bd68f3e51b95b579",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please cancel my subscription at the end of this billing period."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket can be classified as a standard request rather than an urgent one. The task of canceling a subscription at the end of the billing period is not time-sensitive and can be handled in the usual support workflow without any immediate action required.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 38,
+    "output_tokens": 50,
+    "latency_ms": 2870
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "key": "0e21951776e0b191",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Reset password email never arrives."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a \"User Account Issue\". \n\nBased on the description, it does not appear to be urgent. The user is simply experiencing a delay in receiving an email with a password reset link, which is a non-urgent issue. However, the user might consider contacting support",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 32,
+    "output_tokens": 60,
+    "latency_ms": 2768
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

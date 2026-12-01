@@ -1,0 +1,10 @@
+{
+  "id": "t0-2",
+  "title": "Refactor a brittle prompt, prove it with a 30-case eval",
+  "modules": ["0.2"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: recorded mode, Python 3.13; recordings made on Ollama qwen2.5:3b (local, $0)",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0 (v0 and reference only)", "local": "$0", "live_estimate": "80 short calls per full run: about $0.01 on a small model"}
+}

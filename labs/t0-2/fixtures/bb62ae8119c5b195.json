@@ -1,0 +1,26 @@
+{
+  "key": "bb62ae8119c5b195",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you add two more seats to our plan?"
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket can be classified as a request for service enhancement. It is not considered urgent unless there is a specific deadline or immediate need to accommodate more seats, in which case it would be urgent. Otherwise, it is a standard request for service modification.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 36,
+    "output_tokens": 52,
+    "latency_ms": 2406
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

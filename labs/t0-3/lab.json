@@ -1,0 +1,10 @@
+{
+  "id": "t0-3",
+  "title": "Baseline diagnostic: a REST client with retries",
+  "modules": ["0.3"],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: mock server (OpenAI-compatible + Anthropic shapes), Python 3.13; reference client also run against Ollama",
+  "python": ">=3.10",
+  "cost": {"recorded": "$0 (local mock server)", "local": "$0", "live_estimate": "try_live.py: 2 tiny calls"}
+}

@@ -1,0 +1,26 @@
+{
+  "key": "3148ed87b893146f",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are you hiring support engineers?"
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket does not appear to be related to a technical support issue or a problem that requires immediate attention. It seems to be a question about job opportunities, specifically whether the company is hiring support engineers. Therefore, it is not urgent.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 32,
+    "output_tokens": 49,
+    "latency_ms": 9209
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

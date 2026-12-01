@@ -1,0 +1,26 @@
+{
+  "key": "8f1f8eb498342c4f",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "End my trial now, I don't want to be charged."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket can be classified as a \"Billing/Subscription Issue\". \n\nBased on the content of the message, it appears to be urgent as the user is requesting to end their trial immediately to avoid being charged.",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 39,
+    "output_tokens": 44,
+    "latency_ms": 2475
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

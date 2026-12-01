@@ -1,0 +1,26 @@
+{
+  "key": "f7072b8c65f83e5c",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "The mobile app logs me out every few minutes."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a \"Software Performance Issue\". \n\nBased on the information provided, it does not appear to be urgent. However, if the app logs you out frequently, it could be a frustrating experience for the user and may indicate a significant issue that needs attention. If the app",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 36,
+    "output_tokens": 60,
+    "latency_ms": 2977
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

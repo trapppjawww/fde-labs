@@ -1,0 +1,26 @@
+{
+  "key": "7531759707943dab",
+  "request": {
+    "system": "Classify this support ticket and tell me if it's urgent.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I can't log in after changing my username."
+      }
+    ],
+    "max_tokens": 60,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "This support ticket should be classified as a user account issue. Whether it is urgent depends on the specific circumstances. If the user cannot access their account and it is for critical work or personal reasons, it could be considered urgent. Otherwise, it might not be considered urgent, but it should be addressed promptly",
+    "model": "qwen2.5:3b",
+    "provider": "ollama",
+    "input_tokens": 36,
+    "output_tokens": 60,
+    "latency_ms": 3017
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

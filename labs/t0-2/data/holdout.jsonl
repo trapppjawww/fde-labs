@@ -1,0 +1,10 @@
+{"id": "holdout-01", "ticket": "I got billed for a plan I never signed up for. Fix this today or I dispute the charge.", "category": "billing", "urgent": true}
+{"id": "holdout-02", "ticket": "Search results take 40 seconds to load.", "category": "technical", "urgent": false}
+{"id": "holdout-03", "ticket": "How do I add a recovery phone number?", "category": "account", "urgent": false}
+{"id": "holdout-04", "ticket": "End my trial now, I don't want to be charged.", "category": "cancellation", "urgent": false}
+{"id": "holdout-05", "ticket": "Are you hiring support engineers?", "category": "other", "urgent": false}
+{"id": "holdout-06", "ticket": "Payments page shows a blank screen and customers can't check out. Losing sales every minute.", "category": "technical", "urgent": true}
+{"id": "holdout-07", "ticket": "Can I pay annually instead of monthly?", "category": "billing", "urgent": false}
+{"id": "holdout-08", "ticket": "I can't log in after changing my username.", "category": "account", "urgent": false}
+{"id": "holdout-09", "ticket": "Please terminate our contract when it ends in June.", "category": "cancellation", "urgent": false}
+{"id": "holdout-10", "ticket": "Your PDF reports cut off the last column.", "category": "technical", "urgent": false}
