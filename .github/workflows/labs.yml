@@ -5,7 +5,7 @@ name: labs (recorded, $0)
 on:
   push:
     branches: [main]
-    tags: ["lab-*-v*"]
+    tags: ["*-v*"] # every lab tag: lab-0-v3, t0-1-v2, a1-v2, a2-v1, ...
   pull_request:
   workflow_dispatch:
   schedule:
