@@ -1,5 +1,5 @@
 {
-  "key": "14f7081d1be4fe74",
+  "key": "33b96df1235baee2",
   "request": {
     "system": "You read a short note about a coding-agent loop. Reply with only the short label requested. Do not add other words if you can help it.",
     "messages": [
@@ -8,17 +8,17 @@
         "content": "FICTIONAL DATA. Invented for the B1 lab. No real personal data.\nThe reference loop stops on a final answer, max turns, a lab-token budget, or an error, and it emits stream events a UI can render.\nA harness that ignores those stop conditions is not finished even if a safety cap eventually kills the run.\nQuestion: Should the harness itself enforce stop conditions? Answer STOPS or IGNORE.\n"
       }
     ],
-    "max_tokens": 40,
+    "max_tokens": 512,
     "temperature": 0.0
   },
   "response": {
-    "text": "",
+    "text": "STOPS",
     "model": "baidu/ernie-5.5-flash-preview:free",
     "provider": "openrouter",
     "input_tokens": 146,
-    "output_tokens": 40,
-    "latency_ms": 766,
-    "reasoning_tokens": 44
+    "output_tokens": 95,
+    "latency_ms": 1691,
+    "reasoning_tokens": 92
   },
   "meta": {
     "recorded_at": "2026-12-01",

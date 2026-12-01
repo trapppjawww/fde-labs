@@ -459,20 +459,42 @@ def complete(
     tools = list(tools) if tools else None
     if tool_choice not in (None, "auto", "required", "none"):
         raise LabError("tool_choice must be 'auto', 'required' or 'none'.")
+    original_max_tokens = max_tokens
+    if s.reference:
+        # Hosted :free reasoning models need a higher output cap than the short
+        # local write-up calls. Floor max_tokens from the route map. Local qwen
+        # gold does not set LAB_REFERENCE and is left unchanged.
+        lookup = "openrouter" if s.provider in ("openrouter", "recorded") else s.route(with_tools=bool(tools))
+        cap = _reasoning.reference_max_tokens(_reasoning.load_map(lab), lookup, s.model)
+        if cap is not None:
+            max_tokens = max(int(max_tokens), cap)
     key = request_key(messages, system, max_tokens, temperature, tools, tool_choice)
+    alt_key = (
+        request_key(messages, system, original_max_tokens, temperature, tools, tool_choice)
+        if original_max_tokens != max_tokens
+        else None
+    )
     prices = load_prices(lab)
     fset = s.fixture_set if fixture_set is None else fixture_set
 
+    def _fixture_path(k: str):
+        path = fixtures_dir(lab, fset) / f"{k}.json"
+        return path if path.is_file() else None
+
     replay = s.provider == "recorded"
     if not replay and s.record_missing:
-        path = fixtures_dir(lab, fset) / f"{key}.json"
-        if path.is_file():
+        path = _fixture_path(key) or ( _fixture_path(alt_key) if alt_key else None)
+        if path is not None:
             fx0 = json.loads(path.read_text(encoding="utf-8"))
             if "responses" in fx0:
                 replay = sample is not None and sample < len(fx0["responses"]) and fx0["responses"][sample] is not None
             else:
                 replay = sample is None
+            if replay and path.stem != key:
+                key = path.stem
     if replay:
+        if alt_key and not _fixture_path(key) and _fixture_path(alt_key):
+            key = alt_key
         fx = _load_fixture(lab, key, fset)
         if "responses" in fx:
             pool = [r for r in fx["responses"] if r]

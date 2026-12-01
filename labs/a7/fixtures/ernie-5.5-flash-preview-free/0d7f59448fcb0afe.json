@@ -1,5 +1,5 @@
 {
-  "key": "b1a99d79e427c61e",
+  "key": "0d7f59448fcb0afe",
   "request": {
     "system": "You read a short comparison of a single agent and a multi-agent team. Reply with only the short label requested. Do not add other words if you can help it.",
     "messages": [
@@ -8,17 +8,17 @@
         "content": "FICTIONAL DATA. Invented for the A7 lab. No real personal data.\nA chat handoff is compressed: gold names and figures are dropped, and only a short abstract survives.\nA filesystem artifact keeps the verbatim answer and a source id for the orchestrator to read.\nQuestion: How should a sub-agent return a fact the parent must cite? Answer ARTIFACTS or TELEPHONE.\n"
       }
     ],
-    "max_tokens": 40,
+    "max_tokens": 512,
     "temperature": 0.0
   },
   "response": {
-    "text": "",
+    "text": "ARTIFACTS",
     "model": "baidu/ernie-5.5-flash-preview:free",
     "provider": "openrouter",
     "input_tokens": 146,
-    "output_tokens": 40,
-    "latency_ms": 805,
-    "reasoning_tokens": 41
+    "output_tokens": 268,
+    "latency_ms": 1407,
+    "reasoning_tokens": 263
   },
   "meta": {
     "recorded_at": "2026-12-01",

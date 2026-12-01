@@ -465,6 +465,49 @@ class ProviderTests(unittest.TestCase):
         self.assertIn("No recording", str(cm.exception))
 
 
+    def test_reference_run_floors_max_tokens_for_hosted_reasoning_models(self):
+        """LAB_REFERENCE=1 raises a short max_tokens to the route map floor; qwen/local is unchanged."""
+        from labkit.reasoning import reference_max_tokens, load_map
+
+        rmap = load_map()
+        self.assertEqual(reference_max_tokens(rmap, "openrouter", "baidu/ernie-5.5-flash-preview:free"), 512)
+        self.assertEqual(reference_max_tokens(rmap, "openrouter", "google/gemma-4-31b-it:free"), 512)
+        self.assertIsNone(reference_max_tokens(rmap, "openrouter", "qwen2.5:3b"))
+        self.assertIsNone(reference_max_tokens(rmap, "local", "qwen2.5:3b"))
+
+        with StubServer() as srv:
+            s = self._settings("openrouter", srv.url, "openai", model="baidu/ernie-5.5-flash-preview:free")
+            s.reference = True
+            complete(MSG, max_tokens=40, settings=s, lab_dir=self.lab)
+            self.assertEqual(_Stub.seen[0]["body"]["max_tokens"], 512)
+        with StubServer() as srv:
+            s = self._settings("openrouter", srv.url, "openai", model="baidu/ernie-5.5-flash-preview:free")
+            complete(MSG, max_tokens=40, settings=s, lab_dir=self.lab)
+            self.assertEqual(_Stub.seen[0]["body"]["max_tokens"], 40)
+        with StubServer() as srv:
+            s = self._settings("ollama", srv.url, "openai", key="", model="qwen2.5:3b")
+            s.reference = False
+            complete(MSG, max_tokens=40, settings=s, lab_dir=self.lab)
+            self.assertEqual(_Stub.seen[0]["body"]["max_tokens"], 40)
+
+    def test_reference_replay_falls_back_to_pre_floor_fixture(self):
+        from labkit.adapter import request_key, fixtures_dir
+
+        k40 = request_key(MSG, None, 40)
+        dest = fixtures_dir(self.lab, "ernie-set")
+        dest.mkdir(parents=True)
+        (dest / f"{k40}.json").write_text(json.dumps({
+            "key": k40,
+            "request": {"system": "", "messages": MSG, "max_tokens": 40},
+            "response": {"text": "LEGACY", "model": "baidu/ernie-5.5-flash-preview:free",
+                         "provider": "openrouter", "input_tokens": 1, "output_tokens": 1, "latency_ms": 1},
+        }))
+        s = Settings(provider="recorded", model="baidu/ernie-5.5-flash-preview:free",
+                     style="recorded", lab_dir=self.lab, reference=True, fixture_set="ernie-set")
+        c = complete(MSG, max_tokens=40, settings=s, lab_dir=self.lab, fixture_set="ernie-set")
+        self.assertEqual(c.text, "LEGACY")
+
+
 class ConfigTests(unittest.TestCase):
     def test_dotenv_and_env_precedence(self):
         with tempfile.TemporaryDirectory() as d:
@@ -534,7 +577,6 @@ class ConfigTests(unittest.TestCase):
         with self.assertRaises(LabError) as ctx:
             guard_reference_run(s)
         self.assertIn("OpenRouter", str(ctx.exception))
-
 
 class SmokeAndMeasuredTests(unittest.TestCase):
     """The live smoke test is opt-in: these only check that it refuses and that dry-run sends nothing."""

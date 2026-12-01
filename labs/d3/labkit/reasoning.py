@@ -31,6 +31,24 @@ def model_entry(rmap: dict, route: str, model: str) -> dict | None:
     return models.get(model)
 
 
+def reference_max_tokens(rmap: dict, route: str, model: str, entry: dict | None = None) -> int | None:
+    """Output-token floor for LAB_REFERENCE=1 hosted runs, or None if this route has none.
+
+    A model entry's ``reference_max_tokens`` wins. Otherwise a route-level value
+    applies to OpenRouter model ids that end in ``:free``. Local qwen / Ollama
+    routes are never raised. This is a floor: complete() uses max(request, cap)
+    so short write-up calls still have room for reasoning tokens.
+    """
+    if entry is None:
+        entry = model_entry(rmap, route, model)
+    if entry and entry.get("reference_max_tokens"):
+        return int(entry["reference_max_tokens"])
+    route_cap = ((rmap.get("routes") or {}).get(route) or {}).get("reference_max_tokens")
+    if route_cap and route == "openrouter" and (model or "").endswith(":free"):
+        return int(route_cap)
+    return None
+
+
 def plan(route: str, model: str, override: str = "", lab_dir: Path | str | None = None,
          rmap: dict | None = None) -> dict:
     """Decide the effort for one call.

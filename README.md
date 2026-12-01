@@ -74,6 +74,30 @@ bash scripts/new-from-lab.sh lab-0 ~/code/my-lab-0 lab-0-v1   # exact version
 Tags are per lab: `<lab>-v<N>` (e.g. `lab-0-v1`). Each lab has a `CHANGELOG.md` with its
 last-verified date.
 
+
+## Hosted `:free` reference (optional)
+
+Official gold and CI stay on local Ollama `qwen2.5-3b` recordings, at each lab's own `max_tokens`.
+A hosted OpenRouter reference set, `ernie-5.5-flash-preview-free`, was recorded 2026-12-01 on
+`baidu/ernie-5.5-flash-preview:free` (usage 0, $0). In `LAB_REFERENCE=1`, labkit 1.3.1 floors
+`max_tokens` to 512 for this model (`reasoning.json`, `reference_max_tokens`) so a reasoning
+model has room for a visible answer. The 13 write-up answers that came back empty at the lab's
+short cap were re-recorded at that floor; answers that already succeeded at 80 or 120 tokens
+were kept. Gemma was not recorded.
+
+| Lab | qwen2.5-3b (official gold) | ernie `:free` (hosted reference) | Hosted `max_tokens` |
+|---|---|---|---|
+| a4 | 2/2 | 2/2 | 512 (re-recorded) |
+| a6 | 2/2 | 2/2 | 512 (re-recorded) |
+| a7 | 2/2 | 2/2 | 512 (re-recorded) |
+| b1 | 2/2 | 2/2 | 512 (re-recorded) |
+| b2 | 2/2 | 2/2 | 512 (re-recorded) |
+| c5 | 2/2 | 2/2 | 80 (kept) |
+| d3 | 2/2 | 2/2 | 120 (kept) |
+| d4 | 2/2 | 2/2 | 80 (kept) |
+| e2 | 2/2 | 2/2 | 512 (`holds`, re-recorded) / 80 (`violations`, kept) |
+| e3 | 2/2 | 2/2 | 512 (re-recorded) |
+
 ## Maintaining
 
 - Edit the shared adapter in `labkit/` and shared files in `template/`, then

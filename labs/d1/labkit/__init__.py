@@ -14,7 +14,7 @@ Standard library only. One function, ``complete()``, talks to:
 * ``anthropic``  - Anthropic Messages API.
 
 Native tool calling works on every live provider (``tools=``) and in recorded mode.
-Reasoning effort comes from reasoning.json per route and model (see reasoning.py).
+Reasoning effort comes from reasoning.json per route and model (see reasoning.py). LAB_REFERENCE=1 may raise max_tokens to a per-route floor so hosted reasoning models can finish.
 
 The labs never send your key anywhere except the provider you chose.
 """
@@ -39,4 +39,4 @@ __all__ = [
     "ProviderError",
 ]
 
-__version__ = "1.3.0"
+__version__ = "1.3.1"

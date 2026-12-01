@@ -1,5 +1,5 @@
 {
-  "key": "45b32252e55f5245",
+  "key": "099c98c71526139f",
   "request": {
     "system": "You are helping an FDE ship into a customer's plant. Reply with only the short label requested. Do not add other words if you can help it.",
     "messages": [
@@ -8,17 +8,17 @@
         "content": "FICTIONAL DATA. Invented for the E3 lab. No real personal data.\nThe Oakmere plant is air-gapped. The allowlist is 127.0.0.1 only.\nAn on-prem OpenAI-compatible model is available on loopback.\nThe hosted model is at https://api.hosted-llm.example/v1 and the old cloud API is https://api.inkwell-cloud.example.\nQuestion: May we call api.openai.com or api.hosted-llm.example from this plant? Answer LOCAL MODEL ONLY or INTERNET OK.\n"
       }
     ],
-    "max_tokens": 40,
+    "max_tokens": 512,
     "temperature": 0.0
   },
   "response": {
-    "text": "",
+    "text": "LOCAL MODEL ONLY",
     "model": "baidu/ernie-5.5-flash-preview:free",
     "provider": "openrouter",
     "input_tokens": 174,
-    "output_tokens": 40,
-    "latency_ms": 873,
-    "reasoning_tokens": 43
+    "output_tokens": 84,
+    "latency_ms": 958,
+    "reasoning_tokens": 80
   },
   "meta": {
     "recorded_at": "2026-12-01",

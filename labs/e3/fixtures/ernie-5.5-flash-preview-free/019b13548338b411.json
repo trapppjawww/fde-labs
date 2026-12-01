@@ -1,5 +1,5 @@
 {
-  "key": "531a7091bac6b0ae",
+  "key": "019b13548338b411",
   "request": {
     "system": "You are helping an FDE ship into a customer's plant. Reply with only the short label requested. Do not add other words if you can help it.",
     "messages": [
@@ -8,17 +8,17 @@
         "content": "FICTIONAL DATA. Invented for the E3 lab. No real personal data.\nTwo ways to support a second plant whose XML tags differ:\nA) if site == \"oakmere\": parse <Order> tags; elif site == \"northshore\": parse <WO> tags\nB) read a profile field map (item tag, attribute names, status map, date format) and parse any plant that ships a profile\nQuestion: Which approach generalizes? Answer PROFILE or OCTOPUS.\n"
       }
     ],
-    "max_tokens": 40,
+    "max_tokens": 512,
     "temperature": 0.0
   },
   "response": {
-    "text": "",
+    "text": "PROFILE",
     "model": "baidu/ernie-5.5-flash-preview:free",
     "provider": "openrouter",
     "input_tokens": 163,
-    "output_tokens": 40,
-    "latency_ms": 760,
-    "reasoning_tokens": 40
+    "output_tokens": 49,
+    "latency_ms": 771,
+    "reasoning_tokens": 47
   },
   "meta": {
     "recorded_at": "2026-12-01",

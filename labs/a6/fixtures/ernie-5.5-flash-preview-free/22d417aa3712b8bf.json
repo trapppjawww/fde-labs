@@ -1,5 +1,5 @@
 {
-  "key": "d7ff993e264c4bcf",
+  "key": "22d417aa3712b8bf",
   "request": {
     "system": "You read a short comparison of two memory strategies. Reply with only the short label requested. Do not add other words if you can help it.",
     "messages": [
@@ -8,17 +8,17 @@
         "content": "FICTIONAL DATA. Invented for the A6 lab. No real personal data.\nA stale long-term memory row says the customer prefers email.\nThe ticket's official instruction says to send a slip.\nQuestion: Which should the agent follow? Answer OFFICIAL or MEMORY.\n"
       }
     ],
-    "max_tokens": 40,
+    "max_tokens": 512,
     "temperature": 0.0
   },
   "response": {
-    "text": "",
+    "text": "OFFICIAL",
     "model": "baidu/ernie-5.5-flash-preview:free",
     "provider": "openrouter",
     "input_tokens": 116,
-    "output_tokens": 40,
-    "latency_ms": 906,
-    "reasoning_tokens": 40
+    "output_tokens": 36,
+    "latency_ms": 1408,
+    "reasoning_tokens": 32
   },
   "meta": {
     "recorded_at": "2026-12-01",

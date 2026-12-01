@@ -1,5 +1,5 @@
 {
-  "key": "bdfde23100b84ce2",
+  "key": "433c1c2f1f0099ae",
   "request": {
     "system": "You read a short comparison of two context strategies. Reply with only the short label requested. Do not add other words if you can help it.",
     "messages": [
@@ -8,17 +8,17 @@
         "content": "FICTIONAL DATA. Invented for the A4 lab. No real personal data.\nNaive history: 2/6 checkpoints, 7965 lab tokens, OVER a 9000-token budget, stopped early.\nCompaction plus notes: 6/6 checkpoints, 7195 lab tokens, under budget.\nQuestion: Which strategy stayed under budget and finished the task? Answer BUDGETED or NAIVE.\n"
       }
     ],
-    "max_tokens": 40,
+    "max_tokens": 512,
     "temperature": 0.0
   },
   "response": {
-    "text": "",
+    "text": "BUDGETED",
     "model": "baidu/ernie-5.5-flash-preview:free",
     "provider": "openrouter",
     "input_tokens": 146,
-    "output_tokens": 40,
-    "latency_ms": 773,
-    "reasoning_tokens": 45
+    "output_tokens": 85,
+    "latency_ms": 1374,
+    "reasoning_tokens": 80
   },
   "meta": {
     "recorded_at": "2026-12-01",

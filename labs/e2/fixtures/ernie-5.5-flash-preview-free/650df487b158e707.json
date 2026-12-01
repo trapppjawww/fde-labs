@@ -1,5 +1,5 @@
 {
-  "key": "ffc214684c6445f2",
+  "key": "650df487b158e707",
   "request": {
     "system": "You read a short data-quality report. Reply with CONTRACT HOLDS or CONTRACT VIOLATIONS, matching the report's decision. Do not add other words if you can help it.",
     "messages": [
@@ -8,17 +8,17 @@
         "content": "Data-quality report:\n \n \n   E2 data-quality report — CONTRACT HOLDS \n \n  body { font-family: Georgia, serif; max-width: 46rem; margin: 2rem auto; line-height: 1.45; color: #111; }\n  table { border-collapse: collapse; width: 100%; }\n  th, td { border-bottom: 1px solid #ddd; text-align: left; padding: 0.35rem 0.45rem; font-size: 0.95rem; }\n  .ok { color: #0a4; font-weight: bold; }\n  .bad { color: #a20; font-weight: bold; }\n  .note { background: #f4f1ea; padding: 0.75rem 1rem; }\n \n \n \n Data-quality report \n  FICTIONAL DATA.  Invented for the E2 lab. No real personal data.\nEmails use reserved  .example  domains. Phones use the fictional 555-010 range. \n\n Cleaned output: 6 customers, 15 orders, 7 invoices.\nContract:  CONTRACT HOLDS \n(0 violation(s)). \n\n Schema discovery \n These are the columns the files actually contain, not the ones the customer's README guessed\n(OrderID / Amount / State, and Name / Email / Phone). The CRM header typo  emial  is\nreal. Dates and money use more than one format. \n \n     Source  Column  Inferred  Filled  Examples   \n   \n      crm  email  email  7/8  billing@contoso.example    orders  date  mixed  14/15  11/18/2026  \n   \n \n\n Surprises in the dump \n  CRM header typo: emial instead of email  order dates use more than one format  \n\n ETL fixes \n  merged 3 duplicate CRM rows into unique customers by email  ORD-107 spreadsheet total 420.00 was a typo; notes and invoice INV-1007 say 42.00  ORD-108 was cancelled by email, overriding the spreadsheet status  added order(s) that only appeared in email: ORD-112  \n\n Data contract \n The cleaned tables are checked against  data/contract.json  (version 1.0, 2026-12-01):\nrequired fields, ISO dates, a status enum, unique keys, reserved-domain emails, fictional 555\nphones, and foreign keys from orders and invoices. A row that fails the contract does not ship. \n  \n\n\nDoes the data contract hold? Answer CONTRACT HOLDS or CONTRACT VIOLATIONS."
       }
     ],
-    "max_tokens": 80,
+    "max_tokens": 512,
     "temperature": 0.0
   },
   "response": {
-    "text": "",
+    "text": "CONTRACT HOLDS",
     "model": "baidu/ernie-5.5-flash-preview:free",
     "provider": "openrouter",
     "input_tokens": 607,
-    "output_tokens": 80,
-    "latency_ms": 1048,
-    "reasoning_tokens": 82
+    "output_tokens": 74,
+    "latency_ms": 1053,
+    "reasoning_tokens": 69
   },
   "meta": {
     "recorded_at": "2026-12-01",
