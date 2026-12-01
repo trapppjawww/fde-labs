@@ -1,13 +1,12 @@
 {
-  "_note": "USD per 1M tokens, standard (on-demand) tier, read from the providers' live pricing pages on 2026-12-01. Prices change: re-check before relying on them. 'above' = long-context tier applied to the WHOLE request when input exceeds that many tokens. Hidden reasoning ('thinking') tokens are billed as output even though you don't see them; labs default to LAB_REASONING_EFFORT=low. OpenRouter bills the provider's list price per request and charges a 5.5% fee when you buy credits. Local models (ollama, lmstudio) are always $0.",
+  "_note": "USD per 1M tokens, standard (on-demand) tier, read from the providers' live pricing pages on 2026-12-01. Prices change: re-check before relying on them. 'above' = long-context tier applied to the WHOLE request when prompt tokens are strictly greater than input_tokens (OpenRouter: pricing.overrides[].min_prompt_tokens). Hidden reasoning ('thinking') tokens are billed as output even though you don't see them; labkit/reasoning.json sends a low effort per model; measure real reasoning tokens with scripts/smoke_models.py or scripts/measured_cost.py. OpenRouter bills the provider list price per request and charges 5.5% (minimum $0.80) when you buy credits. Local models (ollama, lmstudio) are always $0.",
   "_updated": "2026-12-01",
   "_sources": {
     "openai": "https://developers.openai.com/api/docs/pricing",
     "anthropic": "https://platform.claude.com/docs/en/about-claude/pricing",
     "gemini": "https://aistudio.google.com/docs/pricing",
-    "openrouter": "https://openrouter.ai/pricing"
+    "openrouter": "https://openrouter.ai/api/v1/models/<id>/endpoints (per-endpoint pricing incl. overrides; /models alone is not the price table)"
   },
-  "_todo": "TODO(research): OpenRouter long-context tiers are unconfirmed. The OpenRouter ids below assume the first-party long-context tier applies (best guess); confirm before relying on long-prompt costs.",
   "models": {
     "recorded-seed": {
       "input_per_mtok": 0.0,
@@ -56,15 +55,40 @@
       "input_per_mtok": 0.3,
       "output_per_mtok": 2.5
     },
+    "openai/gpt-6-luna": {
+      "input_per_mtok": 0.1,
+      "output_per_mtok": 0.5,
+      "above": {
+        "input_tokens": 272000,
+        "input_per_mtok": 0.2,
+        "output_per_mtok": 0.75
+      },
+      "_note": "OpenRouter id; standard-tier endpoints (OpenAI, Azure, Vertex, Bedrock) checked via /endpoints 2026-12-01. OpenRouter may also list flex (half price) or priority/fast (double) endpoints; pin a provider if you need a fixed price."
+    },
+    "openai/gpt-6.1-terra": {
+      "input_per_mtok": 1.0,
+      "output_per_mtok": 5.0,
+      "above": {
+        "input_tokens": 272000,
+        "input_per_mtok": 2.0,
+        "output_per_mtok": 7.5
+      },
+      "_note": "OpenRouter id; standard-tier endpoints (OpenAI, Azure, Vertex, Bedrock) checked via /endpoints 2026-12-01. OpenRouter may also list flex (half price) or priority/fast (double) endpoints; pin a provider if you need a fixed price."
+    },
     "anthropic/claude-haiku-5.5": {
       "input_per_mtok": 0.1,
       "output_per_mtok": 0.5,
-      "_note": "OpenRouter id. The >100K tier was not shown on OpenRouter's page; assume first-party long-context rates apply."
+      "above": {
+        "input_tokens": 100000,
+        "input_per_mtok": 0.5,
+        "output_per_mtok": 2.5
+      },
+      "_note": "OpenRouter id; same price and >100K tier on every endpoint (/endpoints, 2026-12-01)."
     },
     "anthropic/claude-sonnet-5.5": {
       "input_per_mtok": 2.0,
       "output_per_mtok": 10.0,
-      "_note": "OpenRouter id."
+      "_note": "OpenRouter id; no long-context override on any endpoint (/endpoints, 2026-12-01)."
     }
   }
 }

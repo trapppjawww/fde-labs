@@ -2,7 +2,7 @@
   "id": "a1",
   "title": "Workflows vs agents: six patterns, one task, one comparison table",
   "modules": ["A1", "L.7"],
-  "version": "1",
+  "version": "2",
   "last_verified": "2026-12-01",
   "verified_with": "local run: recorded mode, Python 3.13; recordings made on Ollama qwen2.5:3b and qwen2.5:0.5b (local, $0)",
   "python": ">=3.10",

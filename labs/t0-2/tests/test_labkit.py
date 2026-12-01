@@ -26,24 +26,50 @@ class _Stub(BaseHTTPRequestHandler):
     def do_POST(self):  # noqa: N802
         body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
         type(self).seen.append({"path": self.path, "headers": {k.lower(): v for k, v in self.headers.items()}, "body": body})
+        tools = bool(body.get("tools"))
+        ok_paths = ("/chat/completions", "/messages", "/responses", ":generateContent")
         if type(self).status != 200:
             payload = type(self).error_payload or {"error": {"message": "stub error"}}
         elif self.path.endswith("/chat/completions"):
+            msg = {"role": "assistant", "content": "hi from openai-style"}
+            if tools:
+                msg = {"role": "assistant", "content": "", "tool_calls": [
+                    {"id": "c1", "type": "function", "function": {"name": "get_x", "arguments": "{\"n\": 2}"}}]}
             payload = {
                 "model": body["model"],
-                "choices": [{"message": {"role": "assistant", "content": "hi from openai-style"}}],
-                "usage": {"prompt_tokens": 11, "completion_tokens": 5},
+                "choices": [{"message": msg, "finish_reason": "tool_calls" if tools else "stop"}],
+                "usage": {"prompt_tokens": 11, "completion_tokens": 5, "completion_tokens_details": {"reasoning_tokens": 3}},
             }
+        elif self.path.endswith("/responses"):
+            out = [{"type": "reasoning", "id": "rs_1", "encrypted_content": "opaque"}]
+            if tools:
+                out.append({"type": "function_call", "id": "fc_1", "call_id": "call_9", "name": "get_x", "arguments": "{\"n\": 2}"})
+            else:
+                out.append({"type": "message", "content": [{"type": "output_text", "text": "hi from responses"}]})
+            payload = {"model": body["model"], "status": "completed", "output": out,
+                       "usage": {"input_tokens": 13, "output_tokens": 9, "output_tokens_details": {"reasoning_tokens": 4}}}
         elif self.path.endswith("/messages"):
+            content = [{"type": "text", "text": "hi from anthropic"}]
+            if tools:
+                content = [{"type": "thinking", "thinking": "", "signature": "sig"},
+                           {"type": "tool_use", "id": "tu_1", "name": "get_x", "input": {"n": 2}}]
             payload = {
                 "model": body["model"],
-                "content": [{"type": "text", "text": "hi from anthropic"}],
+                "content": content,
+                "stop_reason": "tool_use" if tools else "end_turn",
                 "usage": {"input_tokens": 12, "output_tokens": 6},
             }
+        elif self.path.endswith(":generateContent"):
+            parts = [{"text": "thinking...", "thought": True}, {"text": "hi from gemini"}]
+            if tools:
+                parts = [{"functionCall": {"name": "get_x", "args": {"n": 2}}, "thoughtSignature": "ts"}]
+            payload = {"modelVersion": "gem-stub", "candidates": [{"content": {"role": "model", "parts": parts},
+                                                                 "finishReason": "STOP"}],
+                       "usageMetadata": {"promptTokenCount": 14, "candidatesTokenCount": 4, "thoughtsTokenCount": 6}}
         else:
             payload = {"error": {"message": "no route"}}
         data = json.dumps(payload).encode()
-        self.send_response(type(self).status if self.path.endswith(("/chat/completions", "/messages")) else 404)
+        self.send_response(type(self).status if self.path.endswith(ok_paths) else 404)
         self.send_header("Content-Type", "application/json")
         self.send_header("Content-Length", str(len(data)))
         self.end_headers()
@@ -171,6 +197,178 @@ class ProviderTests(unittest.TestCase):
         self.assertAlmostEqual(estimate_cost(prices, "m", 272000, 1000), (272000 * 0.1 + 1000 * 0.5) / 1e6)
         self.assertAlmostEqual(estimate_cost(prices, "m", 272001, 1000), (272001 * 0.2 + 1000 * 0.75) / 1e6)
 
+    # ---- labkit 1.3: reasoning map, reasoning tokens, native tools
+
+    def test_reasoning_map_per_route(self):
+        cases = [
+            ("openai", "openai", "", "gpt-6-luna", "/v1/chat/completions", {"reasoning_effort": "low"}),
+            ("openai", "openai", "responses", "gpt-6.1-terra", "/v1/responses", {"reasoning": {"effort": "low"}}),
+            ("anthropic", "anthropic", "", "claude-haiku-5-5", "/v1/messages",
+             {"output_config": {"effort": "low"}, "thinking": {"type": "disabled"}}),
+            ("anthropic", "anthropic", "", "claude-sonnet-5-5", "/v1/messages",
+             {"output_config": {"effort": "low"}, "thinking": {"type": "between_tools"}}),
+            ("gemini", "gemini", "native", "gemini-3.5-flash-lite", "/v1/models/gemini-3.5-flash-lite:generateContent",
+             {"generationConfig": {"maxOutputTokens": 256, "temperature": 0.3, "thinkingConfig": {"thinkingLevel": "MINIMAL"}}}),
+            ("gemini", "gemini", "native", "gemini-4-hydrogen", "/v1/models/gemini-4-hydrogen:generateContent",
+             {"generationConfig": {"maxOutputTokens": 256, "temperature": 0.3, "thinkingConfig": {"thinkingLevel": "LOW"}}}),
+            ("gemini", "openai", "openai", "gemini-4-hydrogen", "/v1/chat/completions", {"reasoning_effort": "low"}),
+            ("openrouter", "openai", "", "anthropic/claude-sonnet-5.5", "/v1/chat/completions", {"reasoning": {"effort": "low"}}),
+            ("openrouter", "openai", "", "google/gemini-3.5-flash-lite", "/v1/chat/completions", {"reasoning": {"effort": "minimal"}}),
+        ]
+        for provider, style, api, model, path, expect in cases:
+            with StubServer() as srv:
+                s = self._settings(provider, srv.url, style, model=model)
+                s.api = api
+                complete(MSG, temperature=0.3, settings=s, lab_dir=self.lab)
+                req = _Stub.seen[0]
+            self.assertEqual(req["path"], path, model)
+            for k, v in expect.items():
+                self.assertEqual(req["body"][k], v, (provider, model, k))
+            self.assertNotIn("budget_tokens", json.dumps(req["body"]))
+            # sampling params are dropped where the model rejects them with reasoning on
+            if model.startswith(("gpt-6", "claude", "anthropic/")):
+                self.assertNotIn("temperature", req["body"], model)
+        with StubServer() as srv:  # OpenAI chat uses max_completion_tokens, not the deprecated max_tokens
+            complete(MSG, settings=self._settings("openai", srv.url, "openai", model="gpt-6-luna"), lab_dir=self.lab)
+            self.assertIn("max_completion_tokens", _Stub.seen[0]["body"])
+            self.assertNotIn("max_tokens", _Stub.seen[0]["body"])
+
+    def test_effort_none_keeps_temperature_and_high_effort_drops_thinking_off(self):
+        with StubServer() as srv:
+            s = self._settings("openai", srv.url, "openai", model="gpt-6-luna")
+            s.reasoning_effort = "none"
+            complete(MSG, temperature=0.3, settings=s, lab_dir=self.lab)
+            self.assertEqual(_Stub.seen[0]["body"]["temperature"], 0.3)
+        with StubServer() as srv:
+            s = self._settings("anthropic", srv.url, "anthropic", model="claude-haiku-5-5")
+            s.reasoning_effort = "xhigh"
+            complete(MSG, settings=s, lab_dir=self.lab)
+            self.assertNotIn("thinking", _Stub.seen[0]["body"])  # disabled is only valid at high or lower
+
+    def test_rejected_efforts_fail_before_any_call(self):
+        bad = [("openrouter", "anthropic/claude-sonnet-5.5", "none"), ("openrouter", "google/gemini-4-hydrogen", "none"),
+               ("openrouter", "google/gemini-3.5-flash-lite", "none"), ("openai", "gpt-6-luna", "minimal"),
+               ("gemini", "gemini-4-hydrogen", "minimal"), ("gemini", "gemini-3.1-flash-lite", "none")]
+        for provider, model, effort in bad:
+            s = self._settings(provider, "http://127.0.0.1:9", "gemini" if provider == "gemini" else "openai", model=model)
+            s.reasoning_effort = effort
+            with self.assertRaises(LabError, msg=(model, effort)):
+                complete(MSG, settings=s, lab_dir=self.lab)
+
+    def test_reasoning_tokens_are_read_and_billed(self):
+        (self.lab / "pricing.json").write_text(json.dumps({"models": {
+            "gemini-4-hydrogen": {"input_per_mtok": 1.0, "output_per_mtok": 10.0}}}))
+        with StubServer() as srv:
+            s = self._settings("gemini", srv.url, "gemini", model="gemini-4-hydrogen")
+            c = complete(MSG, settings=s, lab_dir=self.lab)
+        self.assertEqual(c.text, "hi from gemini")  # thought parts are not returned as text
+        self.assertEqual((c.output_tokens, c.reasoning_tokens, c.visible_output_tokens), (10, 6, 4))
+        self.assertAlmostEqual(c.cost_usd, 14 / 1e6 * 1.0 + 10 / 1e6 * 10.0)
+        self.assertEqual(c.reasoning_effort, "low")
+        with StubServer() as srv:
+            c = complete(MSG, settings=self._settings("openai", srv.url, "openai", model="gpt-6-luna"), lab_dir=self.lab)
+        self.assertEqual(c.reasoning_tokens, 3)
+        with StubServer() as srv:
+            s = self._settings("openai", srv.url, "openai", model="gpt-6-luna")
+            s.api = "responses"
+            c = complete(MSG, settings=s, lab_dir=self.lab)
+        self.assertEqual((c.text, c.reasoning_tokens), ("hi from responses", 4))
+        with StubServer() as srv:
+            c = complete(MSG, settings=self._settings("anthropic", srv.url, "anthropic", model="claude-haiku-5-5"),
+                         lab_dir=self.lab)
+        self.assertIsNone(c.reasoning_tokens)  # Anthropic folds thinking into output_tokens
+
+    def test_unknown_model_gets_provider_default(self):
+        with StubServer() as srv:
+            complete(MSG, settings=self._settings("openai", srv.url, "openai", model="some-new-model"), lab_dir=self.lab)
+            self.assertNotIn("reasoning_effort", _Stub.seen[0]["body"])
+
+    def test_tool_round_trip_on_every_route(self):
+        tools = [{"name": "get_x", "description": "Get x.", "parameters": {"type": "object",
+                  "properties": {"n": {"type": "integer"}}, "required": ["n"]}}]
+        routes = [("openai", "openai", "", "gpt-6.1-terra"), ("openrouter", "openai", "", "openai/gpt-6-luna"),
+                  ("anthropic", "anthropic", "", "claude-sonnet-5-5"), ("gemini", "gemini", "native", "gemini-4-hydrogen"),
+                  ("ollama", "openai", "", "qwen2.5:3b")]
+        for provider, style, api, model in routes:
+            with StubServer() as srv:
+                s = self._settings(provider, srv.url, style, model=model, key="" if provider == "ollama" else FAKE)
+                s.api = api
+                c1 = complete(MSG, tools=tools, settings=s, lab_dir=self.lab)
+                self.assertEqual([(t["name"], t["arguments"]) for t in c1.tool_calls], [("get_x", {"n": 2})], provider)
+                history = MSG + [c1.message, {"role": "tool", "tool_call_id": c1.tool_calls[0]["id"],
+                                              "name": "get_x", "content": "x=4"}]
+                complete(history, tools=tools, settings=s, lab_dir=self.lab)
+                first, second = _Stub.seen[0], _Stub.seen[1]
+            body = json.dumps(second["body"])
+            self.assertIn("x=4", body, provider)
+            if provider == "openai":  # auto -> Responses for tools; reasoning items go back unchanged
+                self.assertEqual(first["path"], "/v1/responses")
+                self.assertEqual(first["body"]["tools"][0]["name"], "get_x")
+                self.assertIn('"encrypted_content": "opaque"', body)
+                self.assertIn('"function_call_output"', body)
+            elif provider == "anthropic":
+                self.assertEqual(first["body"]["tools"][0]["input_schema"]["required"], ["n"])
+                self.assertIn('"type": "thinking"', body)
+                self.assertEqual(second["body"]["messages"][-1]["content"][0]["type"], "tool_result")
+            elif provider == "gemini":
+                self.assertIn("functionDeclarations", json.dumps(first["body"]))
+                self.assertIn('"thoughtSignature": "ts"', body)
+                self.assertIn("functionResponse", body)
+            else:
+                self.assertEqual(first["body"]["tools"][0]["function"]["name"], "get_x")
+                self.assertEqual(second["body"]["messages"][-1]["role"], "tool")
+
+    def test_tools_on_chat_completions_follow_model_rules(self):
+        tools = [{"name": "get_x", "description": "d", "parameters": {"type": "object", "properties": {}}}]
+        for model, effort in (("gpt-6.1-terra", ""), ("gpt-6-luna", "low")):
+            s = self._settings("openai", "http://127.0.0.1:9", "openai", model=model)
+            s.api, s.reasoning_effort = "chat", effort
+            with self.assertRaises(LabError):
+                complete(MSG, tools=tools, settings=s, lab_dir=self.lab)
+        with StubServer() as srv:
+            s = self._settings("openai", srv.url, "openai", model="gpt-6-luna")
+            s.api, s.reasoning_effort = "chat", "none"
+            c = complete(MSG, tools=tools, settings=s, lab_dir=self.lab)
+        self.assertEqual(c.route, "openai-chat")
+
+    def test_tool_calls_record_and_replay(self):
+        tools = [{"name": "get_x", "description": "d", "parameters": {"type": "object", "properties": {}}}]
+        with StubServer() as srv:
+            s = self._settings("ollama", srv.url, "openai", key="", model="qwen2.5:3b")
+            s.record = True
+            live = complete(MSG, tools=tools, settings=s, lab_dir=self.lab)
+        rec = Settings(provider="recorded", lab_dir=self.lab)
+        r = complete(MSG, tools=tools, settings=rec, lab_dir=self.lab)
+        self.assertEqual(r.tool_calls, live.tool_calls)
+        with self.assertRaises(LabError):  # tools are part of the fixture key
+            complete(MSG, settings=rec, lab_dir=self.lab)
+
+    def test_provider_state_does_not_change_fixture_key(self):
+        from labkit.adapter import request_key
+
+        a = [{"role": "assistant", "content": "x", "_anthropic_content": [{"type": "thinking"}]}]
+        self.assertEqual(request_key(a, None, 5), request_key([{"role": "assistant", "content": "x"}], None, 5))
+
+    def test_lab_api_choices(self):
+        with tempfile.TemporaryDirectory() as d:
+            s = load_settings(d, env={"LAB_PROVIDER": "gemini"})
+            self.assertEqual((s.api, s.route()), ("native", "gemini-native"))
+            self.assertTrue(s.base_url.endswith("/v1beta"))
+            s = load_settings(d, env={"LAB_PROVIDER": "gemini", "LAB_API": "openai"})
+            self.assertEqual(s.route(), "gemini-openai")
+            self.assertTrue(s.base_url.endswith("/v1beta/openai"))
+            s = load_settings(d, env={"LAB_PROVIDER": "openai"})
+            self.assertEqual((s.route(), s.route(with_tools=True)), ("openai-chat", "openai-responses"))
+            with self.assertRaises(LabError):
+                load_settings(d, env={"LAB_PROVIDER": "openai", "LAB_API": "native"})
+
+    def test_lab_reasoning_json_override(self):
+        (self.lab / "reasoning.json").write_text(json.dumps({"routes": {"openai-chat": {"models": {
+            "m-small": {"efforts": ["low", "high"], "effort": "high"}}}}}))
+        with StubServer() as srv:
+            complete(MSG, settings=self._settings("openai", srv.url, "openai"), lab_dir=self.lab)
+            self.assertEqual(_Stub.seen[0]["body"]["reasoning_effort"], "high")
+
     def test_missing_key_is_explained(self):
         s = Settings(provider="openai", model="m", base_url="http://127.0.0.1:9", api_key="",
                      key_env="OPENAI_API_KEY", style="openai", lab_dir=self.lab)
@@ -284,6 +482,49 @@ class ConfigTests(unittest.TestCase):
     def test_unknown_provider(self):
         with self.assertRaises(LabError):
             load_settings(tempfile.gettempdir(), env={"LAB_PROVIDER": "nope"})
+
+
+class SmokeAndMeasuredTests(unittest.TestCase):
+    """The live smoke test is opt-in: these only check that it refuses and that dry-run sends nothing."""
+
+    LAB = Path(__file__).resolve().parent.parent
+
+    def _run(self, *args, env=None):
+        import os
+        import subprocess
+        import sys
+
+        e = {k: v for k, v in os.environ.items() if not k.endswith("_API_KEY")}
+        e.update(env or {})
+        return subprocess.run([sys.executable, str(self.LAB / "scripts" / "smoke_models.py"), *args],
+                              capture_output=True, text=True, env=e, timeout=60)
+
+    def test_smoke_refuses_without_consent_and_in_ci(self):
+        self.assertEqual(self._run("--live").returncode, 2)
+        self.assertEqual(self._run("--live", "--yes-spend", env={"CI": "true"}).returncode, 2)
+
+    def test_smoke_dry_run_lists_every_route(self):
+        r = self._run("--dry-run")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        for route in ("openai-chat", "openai-responses", "anthropic", "gemini-native", "gemini-openai", "openrouter"):
+            self.assertIn(route, r.stdout)
+        self.assertNotIn("none", [ln.split("effort=")[1].split()[0] for ln in r.stdout.splitlines() if "effort=" in ln])
+
+    def test_measured_averages_include_reasoning(self):
+        from labkit.runlog import measured
+
+        with tempfile.TemporaryDirectory() as d:
+            Path(d, "runs").mkdir()
+            rows = [{"ok": True, "mode": "live", "provider": "gemini", "model": "g", "reasoning_effort": "low",
+                     "input_tokens": 10, "output_tokens": 30, "reasoning_tokens": 20, "cost_usd": 0.001},
+                    {"ok": True, "mode": "live", "provider": "gemini", "model": "g", "reasoning_effort": "low",
+                     "input_tokens": 20, "output_tokens": 50, "reasoning_tokens": 40, "cost_usd": 0.003},
+                    {"ok": True, "mode": "recorded", "provider": "recorded", "model": "g", "input_tokens": 1, "output_tokens": 1}]
+            Path(d, "runs", "runs.jsonl").write_text("\n".join(json.dumps(r) for r in rows) + "\n")
+            m = measured(Path(d))
+        self.assertEqual(len(m), 1)
+        self.assertEqual((m[0]["calls"], m[0]["avg_output_tokens"], m[0]["avg_reasoning_tokens"]), (2, 40.0, 30.0))
+        self.assertAlmostEqual(m[0]["avg_usd_per_call"], 0.002)
 
 
 if __name__ == "__main__":

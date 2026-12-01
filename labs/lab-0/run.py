@@ -62,6 +62,9 @@ def main(argv: list[str] | None = None) -> int:
     print(f"  mode:      {c.mode}" + (f"  (fixture {c.fixture})" if c.fixture else ""))
     print(f"  model:     {c.model}")
     print(f"  tokens:    {c.input_tokens} in / {c.output_tokens} out")
+    if c.reasoning_tokens is not None:  # billed as output even though you never see them
+        print(f"  reasoning: {c.reasoning_tokens} of those output tokens were hidden reasoning "
+              f"(effort={c.reasoning_effort or 'provider default'})")
     print(f"  cost:      {cost}")
     print(f"  latency:   {c.latency_ms} ms")
     if not args.no_log:

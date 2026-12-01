@@ -6,7 +6,8 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 **Rules these labs follow**
 - $0 by default: every lab passes in **recorded mode** with no key. CI runs recorded mode only.
 - Bring your own model. Vendor-neutral adapter (`labkit/`): OpenAI-compatible (OpenAI, OpenRouter,
-  Gemini, Ollama, LM Studio) and Anthropic Messages.
+  Gemini, Ollama, LM Studio), OpenAI Responses, Gemini generateContent and Anthropic Messages, with
+  native tool calling and a per-model reasoning-effort map (`labkit/reasoning.json`).
 - No secrets in git: `.gitignore` blocks `.env*`, `.env.example` holds placeholders only, and an
   optional gitleaks pre-commit scan catches leaks before they are committed.
 
@@ -14,12 +15,12 @@ One folder per lab under `labs/`; each folder works on its own as a template.
 
 | Lab | Module | Latest tag | Status |
 |---|---|---|---|
-| [lab-0](labs/lab-0) | L-min (L.1–L.4) | `lab-0-v2` | ready |
-| [t0-1](labs/t0-1) | 0.1 The LLM as a runtime | `t0-1-v1` | ready |
-| [t0-2](labs/t0-2) | 0.2 From prompting to context | `t0-2-v2` | ready |
-| [t0-3](labs/t0-3) | 0.3 Engineering baseline check | `t0-3-v1` | ready |
-| [l-6](labs/l-6) | L.6 Budget guardrails in your code | `l-6-v1` | ready |
-| [a1](labs/a1) | A1 Workflows vs agents (+ L.7 local models) | `a1-v1` | ready |
+| [lab-0](labs/lab-0) | L-min (L.1–L.4) | `lab-0-v3` | ready |
+| [t0-1](labs/t0-1) | 0.1 The LLM as a runtime | `t0-1-v2` | ready |
+| [t0-2](labs/t0-2) | 0.2 From prompting to context | `t0-2-v3` | ready |
+| [t0-3](labs/t0-3) | 0.3 Engineering baseline check | `t0-3-v2` | ready |
+| [l-6](labs/l-6) | L.6 Budget guardrails in your code | `l-6-v2` | ready |
+| [a1](labs/a1) | A1 Workflows vs agents (+ L.7 local models) | `a1-v2` | ready |
 | a2, e1, … | Stage 1 | – | later phase |
 
 ## Run a lab locally
@@ -52,3 +53,6 @@ last-verified date.
 - CI: `.github/workflows/labs.yml` — per lab × Python 3.10/3.12: unit tests (stub HTTP servers
   for both API styles), harness `--ci`, recorded first run, leak-drill self-test; plus a full-history
   gitleaks scan. No secrets are configured or read.
+- Live check (opt-in, never in CI, costs a few cents): in any lab, `python scripts/smoke_models.py --dry-run`
+  shows the request fields per model and route; `--live --yes-spend` makes one call each for the keys you hold
+  and logs measured input / output / reasoning tokens. Update `labkit/reasoning.json` when providers change.

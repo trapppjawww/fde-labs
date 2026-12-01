@@ -4,7 +4,7 @@
   "modules": [
     "L.6"
   ],
-  "version": "1",
+  "version": "2",
   "last_verified": "2026-12-01",
   "verified_with": "local run: mock provider + recorded mode, Python 3.13; real-model loop recorded on Ollama qwen2.5:3b (local, $0)",
   "python": ">=3.10",

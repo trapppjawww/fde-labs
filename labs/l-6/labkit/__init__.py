@@ -3,12 +3,15 @@
 Standard library only. One function, ``complete()``, talks to:
 
 * ``recorded``   - replays saved fixtures. No key, no network, $0.
-* ``openai``     - OpenAI Chat Completions.
+* ``openai``     - OpenAI Chat Completions, or the Responses API (LAB_API, and always for tools).
 * ``openrouter`` - OpenAI-compatible (OpenRouter, incl. ':free' models).
-* ``gemini``     - Gemini through its OpenAI-compatible endpoint.
+* ``gemini``     - Gemini generateContent (native), or its OpenAI-compatible endpoint (LAB_API=openai).
 * ``ollama``     - local model, OpenAI-compatible, no key.
 * ``lmstudio``   - local model, OpenAI-compatible, no key.
 * ``anthropic``  - Anthropic Messages API.
+
+Native tool calling works on every live provider (``tools=``) and in recorded mode.
+Reasoning effort comes from reasoning.json per route and model (see reasoning.py).
 
 The labs never send your key anywhere except the provider you chose.
 """
@@ -30,4 +33,4 @@ __all__ = [
     "ProviderError",
 ]
 
-__version__ = "1.2.0"
+__version__ = "1.3.0"
