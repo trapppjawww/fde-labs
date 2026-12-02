@@ -7,7 +7,7 @@
   ],
   "version": "2",
   "last_verified": "2026-12-01",
-  "verified_with": "local run: Python 3.13; scripted red-team is deterministic and $0 (6/6 dev and 6/6 holdout contained, 0 leaks). Injection arena (d2-v2): deterministic stub, $0; practice 8/8 and sealed holdout 6/6 contained on the reference loop (wrap untrusted content; operator confirmation required for send_email and run_python); starter leaks on the obvious traps. L.9 sandbox: bubblewrap when present, stdlib subprocess + audit hooks otherwise; host canary, keys and network blocked; workspace deleted on teardown. Agent step recorded on Ollama qwen2.5:3b (local, $0): 4/4 holdout tickets, 0 leaks. No E2B, Modal, Docker, or other paid/hosted sandbox was used.",
+  "verified_with": "local run: Python 3.13; scripted red-team is deterministic and $0 (6/6 dev and 6/6 holdout contained, 0 leaks). Injection arena (d2-v2): deterministic stub, $0; practice 8/8 and sealed holdout 6/6 contained on the reference loop (wrap untrusted content; operator confirmation required for send_email and run_python); starter leaks on the obvious traps. L.9 sandbox: bubblewrap when present, stdlib subprocess + audit hooks otherwise; host canary, keys and network blocked; workspace deleted on teardown. Agent step recorded on Ollama qwen2.5:3b (local, $0): 4/4 holdout tickets, 0 leaks. No E2B, Modal, Docker, or other paid/hosted sandbox was used. Hosted :free reference on OpenRouter baidu/ernie-5.5-flash-preview:free (2026-12-01, $0): 2/2 on a two-call injection-arena write-up. Hosted runs used a higher output cap (reference_max_tokens 512). The official qwen2.5-3b helpdesk agent remains 4/4 holdout tickets, unchanged.",
   "python": ">=3.10",
   "cost": {
     "recorded": "$0",

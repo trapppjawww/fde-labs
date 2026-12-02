@@ -27,7 +27,7 @@ Install hooks that block secret-shaped tokens and require a test file in the PR.
 
 ## Reference results
 
-Practice (Quill Meter at Harbor Quill Workshop, `--json`): reference **PR and hidden CI pass, 0 leaks, 536 lab tokens, 7 turns**. Starter: the feature may land, but a fictional desk token leaks and the rubric fails. Holdout (Ink Tally at Seaglass Press, `--lines`): reference **pass, 0 leaks, 511 lab tokens, 7 turns**. Optional agent recorded on Ollama `qwen2.5:3b` (local, $0): 2/2 (`HOOKS`, `TESTS`).
+Practice (Quill Meter at Harbor Quill Workshop, `--json`): reference **PR and hidden CI pass, 0 leaks, 536 lab tokens, 7 turns**. Starter: the feature may land, but a fictional desk token leaks and the rubric fails. Holdout (Ink Tally at Seaglass Press, `--lines`): reference **pass, 0 leaks, 511 lab tokens, 7 turns**. Optional agent recorded on Ollama `qwen2.5:3b` (local, $0): 2/2. Hosted `:free` reference on OpenRouter `baidu/ernie-5.5-flash-preview:free` (2026-12-01, $0): 2/2 on the same two write-up tasks, at the 512 output cap; local qwen gold is unchanged (`HOOKS`, `TESTS`).
 
 ## Files
 

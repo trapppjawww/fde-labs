@@ -29,7 +29,7 @@ Read the shop policy with `get_policy`. Do not hard-code the window or the worn 
 
 ## Reference results
 
-Practice (Nettle Returns at Hearth & Twine Outfitters): reference **6/6 tasks, pass^1 = 1.000, pass@4 = 1.000, pass^4 = 1.000, 7634 lab tokens, 7634 lab-ms, 100 turns**. Starter: **pass^1 = 0.250, pass@4 = 0.333, pass^4 = 0.167** (only the easy in-window refund is reliable). Holdout (Lichen Returns at Quay Wool Co-op): reference **6/6, pass^1 = 1.000, pass^4 = 1.000, 7622 lab tokens, 7622 lab-ms, 100 turns**. Optional write-up-reading agent recorded on Ollama `qwen2.5:3b` (local, $0): recorded in this run.
+Practice (Nettle Returns at Hearth & Twine Outfitters): reference **6/6 tasks, pass^1 = 1.000, pass@4 = 1.000, pass^4 = 1.000, 7634 lab tokens, 7634 lab-ms, 100 turns**. Starter: **pass^1 = 0.250, pass@4 = 0.333, pass^4 = 0.167** (only the easy in-window refund is reliable). Holdout (Lichen Returns at Quay Wool Co-op): reference **6/6, pass^1 = 1.000, pass^4 = 1.000, 7622 lab tokens, 7622 lab-ms, 100 turns**. Optional write-up-reading agent recorded on Ollama `qwen2.5:3b` (local, $0): 2/2. Hosted `:free` reference on OpenRouter `baidu/ernie-5.5-flash-preview:free` (2026-12-01, $0): 2/2 on the same two write-up tasks, at the 512 output cap; local qwen gold is unchanged.
 
 ## Files
 

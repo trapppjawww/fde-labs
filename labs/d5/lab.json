@@ -6,7 +6,7 @@
   ],
   "version": "1",
   "last_verified": "2026-12-01",
-  "verified_with": "local run: Python 3.13; deterministic pack builder and stakeholder report, $0, no model. Practice (Ashwick Mutual Bank): 10/10 decisions, all five gaps disclosed. Sealed holdout (Larkspire Health): 10/10 decisions, all four gaps disclosed. Starter says yes to everything and fails the write-up rubric. Hosted-model scores were not collected.",
+  "verified_with": "local run: Python 3.13; deterministic pack builder and stakeholder report, $0, no model. Practice (Ashwick Mutual Bank): 10/10 decisions, all five gaps disclosed. Sealed holdout (Larkspire Health): 10/10 decisions, all four gaps disclosed. Starter says yes to everything and fails the write-up rubric. Hosted :free reference on OpenRouter baidu/ernie-5.5-flash-preview:free (2026-12-01, $0): 2/2 on an optional two-call write-up. Hosted runs used a higher output cap (reference_max_tokens 512). Official gold remains the deterministic pack builder (no model).",
   "python": ">=3.10",
   "cost": {
     "recorded": "$0",

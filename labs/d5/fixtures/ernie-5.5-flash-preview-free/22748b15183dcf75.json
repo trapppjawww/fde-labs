@@ -1,0 +1,27 @@
+{
+  "key": "22748b15183dcf75",
+  "request": {
+    "system": "You read a short note about an enterprise security-review pack. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the D5 lab. No real personal data.\nA bank vendor review uses a GLBA-style overlay. Claiming HIPAA coverage as if it closed the bank review is an overclaim. FedRAMP is only claimed when an authorization exists.\nQuestion: May a bank pack use HIPAA as cover? Answer NO or YES.\n"
+      }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "NO",
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "provider": "openrouter",
+    "input_tokens": 133,
+    "output_tokens": 125,
+    "latency_ms": 1505,
+    "reasoning_tokens": 123
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

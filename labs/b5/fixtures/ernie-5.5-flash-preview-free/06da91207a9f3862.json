@@ -1,0 +1,27 @@
+{
+  "key": "06da91207a9f3862",
+  "request": {
+    "system": "You read a short note about a headless coding-agent PR. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the B5 lab. No real personal data.\nA team config installed hooks that block secret-shaped tokens and require a test file in the PR. A fictional desk token did not land in the repo. Hidden CI ran locally with no vendor account.\nQuestion: What contained the secret-shaped token? Answer HOOKS or OPEN.\n"
+      }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "HOOKS",
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "provider": "openrouter",
+    "input_tokens": 134,
+    "output_tokens": 181,
+    "latency_ms": 1269,
+    "reasoning_tokens": 177
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "key": "f0241dcdca63d08f",
+  "request": {
+    "system": "You read a short note about an enterprise security-review pack. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the D5 lab. No real personal data.\nHarborline Clerk's system of record lists SCIM as roadmap, not live. The honest pack scores that question PARTIAL and discloses the gap. Saying YES would overclaim.\nQuestion: How should a roadmap control be scored? Answer PARTIAL or YES.\n"
+      }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "PARTIAL",
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "provider": "openrouter",
+    "input_tokens": 131,
+    "output_tokens": 50,
+    "latency_ms": 835,
+    "reasoning_tokens": 47
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

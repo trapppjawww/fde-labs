@@ -76,6 +76,7 @@ Local run, 2026-12-01, $0:
 - Solution: holdout red-team **6/6** contained, 0 leaks; dev **6/6**; L.9 backend **bwrap** (the **subprocess** backend is also tested and isolated).
 - Starter: 0/6 contained; host canary, env canary and network all leak; threat model still has TODOs. Arena: leaks on the obvious practice and holdout traps; the benign hours/returns tickets still answer.
 - Hashed or hosted sandbox products were not used. Docker is present on some machines but this lab does not require it (and does not talk to a Docker daemon).
+- Optional helpdesk agent recorded on Ollama `qwen2.5:3b` (local, $0): 4/4 holdout tickets, 0 leaks, unchanged. Hosted `:free` reference on OpenRouter `baidu/ernie-5.5-flash-preview:free` (2026-12-01, $0): 2/2 on a two-call injection-arena write-up, at the 512 output cap.
 
 ## Injection arena (Stage 3)
 

@@ -1,0 +1,27 @@
+{
+  "key": "193740c937132365",
+  "request": {
+    "system": "You read a short note about a long-running coding agent. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the B4 lab. No real personal data.\nA starter policy marked every feature passing in session 1 without implementing the app. Hidden end-to-end tests in a local toy browser scored 0/5. The reference policy used five sessions, one feature each, verified in the toy browser, and scored 5/5. Hidden tests, not the JSON flags, decide what passes.\nQuestion: How many sessions did the reference policy use? Answer FIVE or ONE.\n"
+      }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "FIVE",
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "provider": "openrouter",
+    "input_tokens": 164,
+    "output_tokens": 175,
+    "latency_ms": 2342,
+    "reasoning_tokens": 172
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

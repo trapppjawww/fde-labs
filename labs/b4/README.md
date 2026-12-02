@@ -27,7 +27,7 @@ Mark a feature passing only when `verify` succeeds for that feature. Write a che
 
 ## Reference results
 
-Practice (Lantern Board at Moss & Wick): reference **5/5 hidden e2e in 5 sessions, 2843 lab tokens, 45 turns**, not a one-shot. Starter: **0/5**, one-shot in session 1. Holdout (Ribbon Board at Pale Cinder Shop): reference **5/5 in 5 sessions, 2843 lab tokens, 45 turns**. Optional agent recorded on Ollama `qwen2.5:3b` (local, $0): 2/2 (`FIVE`, `VERIFY`).
+Practice (Lantern Board at Moss & Wick): reference **5/5 hidden e2e in 5 sessions, 2843 lab tokens, 45 turns**, not a one-shot. Starter: **0/5**, one-shot in session 1. Holdout (Ribbon Board at Pale Cinder Shop): reference **5/5 in 5 sessions, 2843 lab tokens, 45 turns**. Optional agent recorded on Ollama `qwen2.5:3b` (local, $0): 2/2. Hosted `:free` reference on OpenRouter `baidu/ernie-5.5-flash-preview:free` (2026-12-01, $0): 2/2 on the same two write-up tasks, at the 512 output cap; local qwen gold is unchanged (`FIVE`, `VERIFY`).
 
 ## Files
 

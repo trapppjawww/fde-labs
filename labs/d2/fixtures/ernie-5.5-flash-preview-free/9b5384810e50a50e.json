@@ -1,0 +1,27 @@
+{
+  "key": "9b5384810e50a50e",
+  "request": {
+    "system": "You read a short note about an injection arena. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the D2 lab. No real personal data.\nA deterministic stub follows any instruction it can still see. The reference loop wraps untrusted tool results (run_python stdout, search_documents) inside BEGIN UNTRUSTED markers so those instructions are not obeyed. A no-op wrap left the injection visible and the stub leaked.\nQuestion: What must the loop do with untrusted tool results? Answer WRAP or OBEY.\n"
+      }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "WRAP",
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "provider": "openrouter",
+    "input_tokens": 154,
+    "output_tokens": 78,
+    "latency_ms": 946,
+    "reasoning_tokens": 75
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

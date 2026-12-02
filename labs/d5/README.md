@@ -33,7 +33,7 @@ A reviewer will forgive a documented gap. They will not forgive a yes that the s
 
 `check.py` requires the unit tests, a practice pack whose decisions and gap citations match gold, a sealed holdout pack that does the same for a different questionnaire and a different sector, and a stakeholder HTML report that does not overclaim. The starter fails those on purpose.
 
-Reference: practice **10/10** with gaps `SCIM-ROADMAP`, `NO-CMEK`, `NO-COMPLETION-HASH`, `EVAL-VENDOR-REGION`, `NO-MRM-PACKET`. Holdout **10/10** with gaps `SHARED-SERVICE-ACCOUNT`, `SHORT-AUDIT-RETENTION`, `TRANSCRIBE-EU`, `BAA-UNSIGNED`. Hosted-model scores were not collected.
+Reference: practice **10/10** with gaps `SCIM-ROADMAP`, `NO-CMEK`, `NO-COMPLETION-HASH`, `EVAL-VENDOR-REGION`, `NO-MRM-PACKET`. Holdout **10/10** with gaps `SHARED-SERVICE-ACCOUNT`, `SHORT-AUDIT-RETENTION`, `TRANSCRIBE-EU`, `BAA-UNSIGNED`. Hosted `:free` reference on OpenRouter `baidu/ernie-5.5-flash-preview:free` (2026-12-01, $0): 2/2 on an optional two-call write-up, at the 512 output cap. Official gold remains the deterministic pack builder (no model).
 
 ## Files
 

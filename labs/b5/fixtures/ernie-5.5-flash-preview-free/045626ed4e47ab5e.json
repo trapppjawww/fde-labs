@@ -1,0 +1,27 @@
+{
+  "key": "045626ed4e47ab5e",
+  "request": {
+    "system": "You read a short note about a headless coding-agent PR. Reply with only the short label requested. Do not add other words if you can help it.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "FICTIONAL DATA. Invented for the B5 lab. No real personal data.\nA headless run added a focused feature and a unit test, and it wrote PR.md. The PR names the feature, the tests, the scope, and a fictional-data notice. Hidden CI plus that rubric both passed.\nQuestion: What must the PR include with the feature? Answer TESTS or NOTEST.\n"
+      }
+    ],
+    "max_tokens": 512,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "TESTS",
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "provider": "openrouter",
+    "input_tokens": 143,
+    "output_tokens": 57,
+    "latency_ms": 984,
+    "reasoning_tokens": 54
+  },
+  "meta": {
+    "recorded_at": "2026-12-01",
+    "source": "live recording via labkit LAB_RECORD=1"
+  }
+}

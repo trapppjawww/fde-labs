@@ -27,7 +27,7 @@ Lab tokens are **four characters, rounded up**. A cache **hit** is a turn whose 
 
 ## Reference results
 
-Practice (Pewter Ledger at Bramble Wick Co.): reference **4/4 in 1584 lab tokens, turn hit rate 1.000**; uncompacted **3/4 in 2986** (long task hits the budget); naive **3/4 in 888, hit rate 0**. Holdout (Glass Fen Notes at Red Kiln Office): reference **4/4 in 1591, hit rate 1.000**; uncompacted **3/4 in 2993**; naive **3/4 in 891, hit rate 0**. Optional agent recorded on Ollama `qwen2.5:3b` (local, $0): 2/2 (`HITS`, `COMPACT`).
+Practice (Pewter Ledger at Bramble Wick Co.): reference **4/4 in 1584 lab tokens, turn hit rate 1.000**; uncompacted **3/4 in 2986** (long task hits the budget); naive **3/4 in 888, hit rate 0**. Holdout (Glass Fen Notes at Red Kiln Office): reference **4/4 in 1591, hit rate 1.000**; uncompacted **3/4 in 2993**; naive **3/4 in 891, hit rate 0**. Optional agent recorded on Ollama `qwen2.5:3b` (local, $0): 2/2. Hosted `:free` reference on OpenRouter `baidu/ernie-5.5-flash-preview:free` (2026-12-01, $0): 2/2 on the same two write-up tasks, at the 512 output cap; local qwen gold is unchanged (`HITS`, `COMPACT`).
 
 ## Files
 

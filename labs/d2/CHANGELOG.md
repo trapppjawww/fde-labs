@@ -2,6 +2,10 @@
 
 Last verified: 2026-12-01, locally (Python 3.13; gitleaks 8.30.1; bubblewrap and stdlib jail). Also verified on GitHub Actions 2026-12-01 in recorded mode (Python 3.10 and 3.12): https://github.com/trapppjawww/fde-labs/actions/runs/46768712961.
 
+## Unreleased
+
+- Hosted `:free` reference fixture set `ernie-5.5-flash-preview-free` on OpenRouter `baidu/ernie-5.5-flash-preview:free` (2026-12-01, $0): optional injection-arena write-up agent **2/2**. The official qwen2.5-3b helpdesk recordings remain 4/4 holdout tickets, unchanged. Hosted runs use a higher output cap (`reference_max_tokens` 512 in labkit 1.3.1).
+
 ## d2-v2 — 2026-12-01
 - Injection arena (Stage 3 depth): attack and defend the same fictional Initech helpdesk. Planted
   injections now live in emails, public documents and tool results. A deterministic gullible stub

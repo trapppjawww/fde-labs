@@ -84,7 +84,7 @@ A hosted OpenRouter reference set, `ernie-5.5-flash-preview-free`, was recorded 
 `max_tokens` to 512 for this model (`reasoning.json`, `reference_max_tokens`) so a reasoning
 model has room for a visible answer. The 13 write-up answers that came back empty at the lab's
 short cap were re-recorded at that floor; answers that already succeeded at 80 or 120 tokens
-were kept. Gemma was not recorded.
+were kept. A second hosted batch on 2026-12-01 recorded the same model on B3, B4, B5, C4, and new two-call write-ups for D2 and D5, all at the 512 floor (12 requests, usage still 0). Gemma was not recorded.
 
 | Lab | qwen2.5-3b (official gold) | ernie `:free` (hosted reference) | Hosted `max_tokens` |
 |---|---|---|---|
@@ -98,6 +98,12 @@ were kept. Gemma was not recorded.
 | d4 | 2/2 | 2/2 | 80 (kept) |
 | e2 | 2/2 | 2/2 | 512 (`holds`, re-recorded) / 80 (`violations`, kept) |
 | e3 | 2/2 | 2/2 | 512 (re-recorded) |
+| b3 | 2/2 | 2/2 | 512 |
+| b4 | 2/2 | 2/2 | 512 |
+| b5 | 2/2 | 2/2 | 512 |
+| c4 | 2/2 | 2/2 | 512 |
+| d2 | 4/4 tickets (unchanged) | 2/2 write-up | 512 |
+| d5 | n/a (pack gold, no model) | 2/2 write-up | 512 |
 
 ## Maintaining
 
