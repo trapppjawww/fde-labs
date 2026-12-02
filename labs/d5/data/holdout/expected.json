@@ -1,0 +1,21 @@
+{
+  "n": 10,
+  "decisions": {
+    "H-SSO": "yes",
+    "H-SCIM": "yes",
+    "H-SA": "partial",
+    "H-AUDIT": "partial",
+    "H-RESIDE": "partial",
+    "H-TRAIN": "no",
+    "H-CMEK": "yes",
+    "H-MODEL": "yes",
+    "H-INDUSTRY": "partial",
+    "H-SUB": "partial"
+  },
+  "gaps_cited": [
+    "BAA-UNSIGNED",
+    "SHARED-SERVICE-ACCOUNT",
+    "SHORT-AUDIT-RETENTION",
+    "TRANSCRIBE-EU"
+  ]
+}

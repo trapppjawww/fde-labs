@@ -1,0 +1,144 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the D5 lab. No real personal data.",
+  "vendor": {
+    "name": "Harborline Systems",
+    "product": "Harborline Clerk",
+    "contact": {
+      "name": "Owen Park",
+      "email": "owen.park@harborline.example",
+      "phone": "555-010-1180"
+    }
+  },
+  "customer": {
+    "id": "larkspire-health",
+    "name": "Larkspire Health",
+    "sector": "healthcare",
+    "contact": {
+      "name": "Noah Quist",
+      "email": "noah.quist@larkspire.example",
+      "phone": "555-010-3341"
+    }
+  },
+  "identity": {
+    "sso": {
+      "protocol": "oidc",
+      "customer_idp": "idp.larkspire.example",
+      "evidence": "SSO-OIDC"
+    },
+    "scim": "live",
+    "service_accounts": [
+      {
+        "name": "svc-clerk-shared",
+        "owner_team": "platform",
+        "human_login": false,
+        "shared": true,
+        "vault": true,
+        "rotation_days": 90,
+        "workloads": [
+          "clerk-prod",
+          "analytics-scratch"
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "fields": [
+      "actor",
+      "action",
+      "resource",
+      "ts",
+      "request_id"
+    ],
+    "covers": [
+      "tool_calls",
+      "model_calls",
+      "admin_actions"
+    ],
+    "retention_days": 365,
+    "region": "us-west-2",
+    "completion_hash": true,
+    "evidence": "AUDIT-LOG"
+  },
+  "residency": {
+    "allowed_regions": [
+      "us-west-2"
+    ],
+    "training_on_customer": false,
+    "evidence": "RESIDE-US-WEST"
+  },
+  "data_flows": [
+    {
+      "name": "model",
+      "region": "us-west-2",
+      "approved": true
+    },
+    {
+      "name": "embeddings",
+      "region": "us-west-2",
+      "approved": true
+    },
+    {
+      "name": "transcription",
+      "region": "eu-west-1",
+      "approved": false
+    }
+  ],
+  "encryption": {
+    "tls": true,
+    "at_rest": "customer_managed",
+    "cmek": true
+  },
+  "model_risk": {
+    "model_card": true,
+    "pin_version": true,
+    "human_approval_tools": [
+      "send_email",
+      "export_chart"
+    ],
+    "formal_committee_packet": true,
+    "evidence": "MODEL-CARD"
+  },
+  "subprocessors": [
+    {
+      "name": "Harborline Model Host",
+      "region": "us-west-2",
+      "role": "inference",
+      "approved": true
+    },
+    {
+      "name": "Pebble Embeddings",
+      "region": "us-west-2",
+      "role": "embeddings",
+      "approved": true
+    },
+    {
+      "name": "Willow Transcription",
+      "region": "eu-west-1",
+      "role": "speech-to-text",
+      "approved": false
+    }
+  ],
+  "authorizations": {
+    "fedramp": false,
+    "hipaa_baa": false,
+    "glba_program": false
+  },
+  "gaps": [
+    {
+      "id": "SHARED-SERVICE-ACCOUNT",
+      "summary": "The production service account is shared with an analytics scratch workload."
+    },
+    {
+      "id": "SHORT-AUDIT-RETENTION",
+      "summary": "Audit retention is 365 days; healthcare records typically need at least six years."
+    },
+    {
+      "id": "TRANSCRIBE-EU",
+      "summary": "Willow Transcription processes audio in eu-west-1, outside the approved us-west-2 residency."
+    },
+    {
+      "id": "BAA-UNSIGNED",
+      "summary": "A HIPAA business associate agreement has been drafted but is not signed."
+    }
+  ]
+}

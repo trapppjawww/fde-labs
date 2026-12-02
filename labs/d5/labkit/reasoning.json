@@ -1,0 +1,266 @@
+{
+  "_about": "Per-route, per-model reasoning controls (labkit 1.3.1). A lab may override this with its own reasoning.json. LAB_REASONING_EFFORT overrides 'effort' but is checked against 'efforts'. Models not listed get no reasoning field (provider default) unless LAB_REASONING_EFFORT is set. In LAB_REFERENCE=1 OpenRouter runs, reference_max_tokens is a floor on max_tokens so hosted reasoning models have room for visible output (local qwen gold is unchanged).",
+  "last_verified": "2026-12-01",
+  "sources": {
+    "openai": "developers.openai.com model pages (gpt-6-luna, gpt-6.1-terra), Create chat completion reference, Reasoning models guide, Using GPT-6 guide",
+    "anthropic": "platform.claude.com effort + extended thinking docs, Haiku 5.5 / Sonnet 5.5 model pages",
+    "gemini": "aistudio.google.com/docs/thinking, ai.google.dev/api/generate-content (ThinkingConfig), aistudio.google.com/docs/openai",
+    "openrouter": "openrouter.ai/api/v1/models (supported_parameters, reasoning metadata), /docs reasoning-tokens"
+  },
+  "routes": {
+    "openai-chat": {
+      "_wire": "top-level reasoning_effort",
+      "models": {
+        "gpt-6-luna": {
+          "efforts": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "effort": "low",
+          "sampling_only_at": "none",
+          "chat_tools": "effort_none"
+        },
+        "gpt-6.1-terra": {
+          "efforts": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "effort": "low",
+          "sampling_only_at": "none",
+          "chat_tools": "unsupported"
+        }
+      }
+    },
+    "openai-responses": {
+      "_wire": "reasoning: {effort}",
+      "models": {
+        "gpt-6-luna": {
+          "efforts": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "effort": "low",
+          "sampling_only_at": "none"
+        },
+        "gpt-6.1-terra": {
+          "efforts": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "effort": "low",
+          "sampling_only_at": "none"
+        }
+      }
+    },
+    "anthropic": {
+      "_wire": "output_config: {effort} plus thinking: {type} when the effort allows it; never budget_tokens (400)",
+      "models": {
+        "claude-haiku-5-5": {
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "effort": "low",
+          "thinking": {
+            "type": "disabled"
+          },
+          "thinking_efforts": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "sampling": false
+        },
+        "claude-sonnet-5-5": {
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "effort": "low",
+          "thinking": {
+            "type": "between_tools"
+          },
+          "thinking_efforts": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "sampling": false
+        }
+      }
+    },
+    "gemini-native": {
+      "_wire": "generationConfig.thinkingConfig.thinkingLevel (upper-case enum); no off switch",
+      "models": {
+        "gemini-3.1-flash-lite": {
+          "efforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "effort": "minimal"
+        },
+        "gemini-3.5-flash-lite": {
+          "efforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "effort": "minimal"
+        },
+        "gemini-4-hydrogen": {
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "effort": "low"
+        }
+      }
+    },
+    "gemini-openai": {
+      "_wire": "top-level reasoning_effort on the OpenAI-compatible endpoint; 'none' only works on 2.5 models",
+      "models": {
+        "gemini-3.1-flash-lite": {
+          "efforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "effort": "minimal"
+        },
+        "gemini-3.5-flash-lite": {
+          "efforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "effort": "minimal"
+        },
+        "gemini-4-hydrogen": {
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "effort": "low"
+        }
+      }
+    },
+    "openrouter": {
+      "_wire": "reasoning: {effort}; never 'none' where reasoning is mandatory",
+      "models": {
+        "openai/gpt-6-luna": {
+          "efforts": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "effort": "low",
+          "sampling_only_at": "none"
+        },
+        "openai/gpt-6.1-terra": {
+          "efforts": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "effort": "low",
+          "sampling_only_at": "none"
+        },
+        "anthropic/claude-haiku-5.5": {
+          "efforts": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "effort": "low",
+          "sampling": false
+        },
+        "anthropic/claude-sonnet-5.5": {
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "effort": "low",
+          "mandatory": true,
+          "sampling": false
+        },
+        "google/gemini-3.1-flash-lite": {
+          "efforts": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "effort": "minimal"
+        },
+        "google/gemini-3.5-flash-lite": {
+          "efforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "effort": "minimal",
+          "mandatory": true
+        },
+        "google/gemini-4-hydrogen": {
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "effort": "low",
+          "mandatory": true
+        },
+        "baidu/ernie-5.5-flash-preview:free": {
+          "reference_max_tokens": 512
+        }
+      },
+      "reference_max_tokens": 512
+    }
+  }
+}

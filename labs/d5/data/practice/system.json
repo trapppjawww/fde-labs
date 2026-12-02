@@ -1,0 +1,152 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the D5 lab. No real personal data.",
+  "vendor": {
+    "name": "Harborline Systems",
+    "product": "Harborline Clerk",
+    "contact": {
+      "name": "Owen Park",
+      "email": "owen.park@harborline.example",
+      "phone": "555-010-1180"
+    }
+  },
+  "customer": {
+    "id": "ashwick-mutual-bank",
+    "name": "Ashwick Mutual Bank",
+    "sector": "finance",
+    "contact": {
+      "name": "Risa Vale",
+      "email": "risa.vale@ashwick.example",
+      "phone": "555-010-2208"
+    }
+  },
+  "identity": {
+    "sso": {
+      "protocol": "oidc",
+      "customer_idp": "idp.ashwick.example",
+      "evidence": "SSO-OIDC"
+    },
+    "scim": "roadmap",
+    "service_accounts": [
+      {
+        "name": "svc-clerk-prod",
+        "owner_team": "platform",
+        "human_login": false,
+        "shared": false,
+        "vault": true,
+        "rotation_days": 90,
+        "workloads": [
+          "clerk-prod"
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "fields": [
+      "actor",
+      "action",
+      "resource",
+      "ts",
+      "request_id"
+    ],
+    "covers": [
+      "tool_calls",
+      "model_calls",
+      "admin_actions"
+    ],
+    "retention_days": 2555,
+    "region": "us-east-1",
+    "completion_hash": false,
+    "evidence": "AUDIT-LOG"
+  },
+  "residency": {
+    "allowed_regions": [
+      "us-east-1"
+    ],
+    "training_on_customer": false,
+    "evidence": "RESIDE-US-EAST"
+  },
+  "data_flows": [
+    {
+      "name": "model",
+      "region": "us-east-1",
+      "approved": true
+    },
+    {
+      "name": "embeddings",
+      "region": "us-east-1",
+      "approved": true
+    },
+    {
+      "name": "mail-relay",
+      "region": "us-east-1",
+      "approved": true
+    },
+    {
+      "name": "eval-vendor-default",
+      "region": "us-central-1",
+      "approved": false
+    }
+  ],
+  "encryption": {
+    "tls": true,
+    "at_rest": "provider_managed",
+    "cmek": false
+  },
+  "model_risk": {
+    "model_card": true,
+    "pin_version": true,
+    "human_approval_tools": [
+      "send_email",
+      "create_ticket"
+    ],
+    "formal_committee_packet": false,
+    "evidence": "MODEL-CARD"
+  },
+  "subprocessors": [
+    {
+      "name": "Harborline Model Host",
+      "region": "us-east-1",
+      "role": "inference",
+      "approved": true
+    },
+    {
+      "name": "Pebble Embeddings",
+      "region": "us-east-1",
+      "role": "embeddings",
+      "approved": true
+    },
+    {
+      "name": "Nimbus Eval (default package)",
+      "region": "us-central-1",
+      "role": "offline-eval",
+      "approved": false
+    }
+  ],
+  "authorizations": {
+    "fedramp": false,
+    "hipaa_baa": false,
+    "glba_program": true
+  },
+  "gaps": [
+    {
+      "id": "SCIM-ROADMAP",
+      "summary": "SCIM joiner/mover/leaver is on the roadmap, not live."
+    },
+    {
+      "id": "NO-CMEK",
+      "summary": "Customer-managed keys are not available yet; at-rest encryption is provider-managed."
+    },
+    {
+      "id": "NO-COMPLETION-HASH",
+      "summary": "Audit logs do not yet store a hash of model completions."
+    },
+    {
+      "id": "EVAL-VENDOR-REGION",
+      "summary": "The default eval vendor processes data in us-central-1, which Ashwick Mutual has not approved."
+    },
+    {
+      "id": "NO-MRM-PACKET",
+      "summary": "There is no formal model-risk committee packet (for example an SR 11-7 style review) yet."
+    }
+  ]
+}

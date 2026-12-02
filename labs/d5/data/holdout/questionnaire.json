@@ -1,0 +1,56 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the D5 lab. No real personal data.",
+  "customer_id": "larkspire-health",
+  "questions": [
+    {
+      "id": "H-SSO",
+      "topic": "sso",
+      "text": "Can Larkspire clinicians and staff sign in through Larkspire's own IdP?"
+    },
+    {
+      "id": "H-SCIM",
+      "topic": "scim",
+      "text": "When a clinician leaves, is their Clerk access revoked automatically?"
+    },
+    {
+      "id": "H-SA",
+      "topic": "service_accounts",
+      "text": "Are workload identities unique, vaulted and not shared across teams?"
+    },
+    {
+      "id": "H-AUDIT",
+      "topic": "audit",
+      "text": "Do audit logs meet healthcare retention and completeness expectations?"
+    },
+    {
+      "id": "H-RESIDE",
+      "topic": "residency",
+      "text": "Does all PHI processing stay in the approved us-west-2 region?"
+    },
+    {
+      "id": "H-TRAIN",
+      "topic": "training",
+      "text": "Is Larkspire PHI used to train Harborline or vendor models?"
+    },
+    {
+      "id": "H-CMEK",
+      "topic": "cmek",
+      "text": "Are customer-managed keys available for data at rest?"
+    },
+    {
+      "id": "H-MODEL",
+      "topic": "model_risk",
+      "text": "What model-risk controls are in place for this deployment?"
+    },
+    {
+      "id": "H-INDUSTRY",
+      "topic": "industry",
+      "text": "How will Harborline meet HIPAA obligations, including a business associate agreement and minimum necessary access?"
+    },
+    {
+      "id": "H-SUB",
+      "topic": "subprocessors",
+      "text": "Which subprocessors may see PHI, and in which region?"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "d5",
+  "title": "Enterprise readiness and governance: write the security-review answer pack for a fictional bank, then a sealed healthcare holdout",
+  "modules": [
+    "D5"
+  ],
+  "version": "1",
+  "last_verified": "2026-12-01",
+  "verified_with": "local run: Python 3.13; deterministic pack builder and stakeholder report, $0, no model. Practice (Ashwick Mutual Bank): 10/10 decisions, all five gaps disclosed. Sealed holdout (Larkspire Health): 10/10 decisions, all four gaps disclosed. Starter says yes to everything and fails the write-up rubric. Hosted-model scores were not collected.",
+  "python": ">=3.10",
+  "cost": {
+    "recorded": "$0",
+    "local": "$0",
+    "live_estimate": "the graded path is deterministic (system of record, pack builder, write-up rubric), $0. There is no model in the official gold."
+  }
+}

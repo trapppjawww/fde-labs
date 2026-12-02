@@ -1,0 +1,56 @@
+{
+  "notice": "FICTIONAL DATA. Invented for the D5 lab. No real personal data.",
+  "customer_id": "ashwick-mutual-bank",
+  "questions": [
+    {
+      "id": "Q-SSO",
+      "topic": "sso",
+      "text": "Does Harborline Clerk support single sign-on with Ashwick Mutual's identity provider?"
+    },
+    {
+      "id": "Q-SCIM",
+      "topic": "scim",
+      "text": "Is joiner, mover and leaver provisioning automated (for example via SCIM)?"
+    },
+    {
+      "id": "Q-SA",
+      "topic": "service_accounts",
+      "text": "How are non-human service accounts created, stored, rotated and scoped?"
+    },
+    {
+      "id": "Q-AUDIT",
+      "topic": "audit",
+      "text": "What security and use events are logged, where do those logs live, and how long are they retained?"
+    },
+    {
+      "id": "Q-RESIDE",
+      "topic": "residency",
+      "text": "In which regions can Ashwick Mutual customer data be processed or stored?"
+    },
+    {
+      "id": "Q-TRAIN",
+      "topic": "training",
+      "text": "Is customer data used to train or fine-tune Harborline or third-party models?"
+    },
+    {
+      "id": "Q-CMEK",
+      "topic": "cmek",
+      "text": "Can Ashwick Mutual use customer-managed encryption keys for data at rest?"
+    },
+    {
+      "id": "Q-MODEL",
+      "topic": "model_risk",
+      "text": "How do you manage model risk (version pinning, human approval, model cards, formal review)?"
+    },
+    {
+      "id": "Q-INDUSTRY",
+      "topic": "industry",
+      "text": "How does this deployment meet bank vendor and GLBA-style expectations?"
+    },
+    {
+      "id": "Q-SUB",
+      "topic": "subprocessors",
+      "text": "List subprocessors that may see customer data, with region and approval status."
+    }
+  ]
+}

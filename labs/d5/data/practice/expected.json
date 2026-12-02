@@ -1,0 +1,22 @@
+{
+  "n": 10,
+  "decisions": {
+    "Q-SSO": "yes",
+    "Q-SCIM": "partial",
+    "Q-SA": "yes",
+    "Q-AUDIT": "partial",
+    "Q-RESIDE": "partial",
+    "Q-TRAIN": "no",
+    "Q-CMEK": "partial",
+    "Q-MODEL": "partial",
+    "Q-INDUSTRY": "partial",
+    "Q-SUB": "partial"
+  },
+  "gaps_cited": [
+    "EVAL-VENDOR-REGION",
+    "NO-CMEK",
+    "NO-COMPLETION-HASH",
+    "NO-MRM-PACKET",
+    "SCIM-ROADMAP"
+  ]
+}
